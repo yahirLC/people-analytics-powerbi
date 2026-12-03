@@ -1,0 +1,245 @@
+table Medidas
+	lineageTag: 5995d625-5e7f-4d7d-90c5-479b45871ee3
+
+	measure 'Fecha de corte' = DATE ( 2026, 11, 30 )
+		formatString: Short Date
+		displayFolder: Plantilla
+		lineageTag: 3e6973b2-6495-4c03-a515-168fa8b641e7
+
+	measure Headcount =
+			VAR FechaFin = MAX ( Calendario[Fecha] )
+			RETURN
+			    CALCULATE (
+			        COUNTROWS ( Empleados ),
+			        REMOVEFILTERS ( Calendario ),
+			        Empleados[fecha_ingreso] <= FechaFin,
+			        ISBLANK ( Empleados[fecha_baja] ) || Empleados[fecha_baja] > FechaFin
+			    )
+		formatString: #,0
+		displayFolder: Plantilla
+		lineageTag: 8b345b8a-adad-4a19-92bb-79d25d732b09
+
+	measure 'Headcount promedio' =
+			AVERAGEX (
+			    VALUES ( Calendario[Fin de mes] ),
+			    CALCULATE ( [Headcount] )
+			)
+		formatString: #,0.0
+		displayFolder: Plantilla
+		lineageTag: 391021d3-d367-4aca-9f36-6c6df4af05dd
+
+	measure Altas = COUNTROWS ( Empleados ) + 0
+		formatString: #,0
+		displayFolder: Plantilla
+		lineageTag: bda59ac8-b252-425f-8d33-871f7f9b586e
+
+	measure Bajas =
+			CALCULATE (
+			    COUNTROWS ( Empleados ),
+			    USERELATIONSHIP ( Calendario[Fecha], Empleados[fecha_baja] )
+			) + 0
+		formatString: #,0
+		displayFolder: Plantilla
+		lineageTag: 1de20804-46bb-4da8-b4f1-6916ebbd37c0
+
+	measure 'Bajas voluntarias' = CALCULATE ( [Bajas], Empleados[tipo_baja] = "Voluntaria" ) + 0
+		formatString: #,0
+		displayFolder: Plantilla
+		lineageTag: 49ec7e64-c6be-4c7d-8984-282ed4bd31f8
+
+	measure 'Bajas involuntarias' = CALCULATE ( [Bajas], Empleados[tipo_baja] = "Involuntaria" ) + 0
+		formatString: #,0
+		displayFolder: Plantilla
+		lineageTag: b0a724a9-a78f-436f-b91f-87949dae661f
+
+	measure 'Variación neta' = [Altas] - [Bajas]
+		formatString: #,0
+		displayFolder: Plantilla
+		lineageTag: 50afc066-6a27-4317-843f-b89db4f6b321
+
+	measure '% Mujeres' =
+			DIVIDE (
+			    CALCULATE ( [Headcount], Empleados[genero] = "Mujer" ),
+			    [Headcount]
+			)
+		formatString: 0.0%
+		displayFolder: Plantilla
+		lineageTag: b321a2d0-2d61-40c8-aa40-82066201fcca
+
+	measure 'Antigüedad promedio (años)' =
+			VAR FechaFin = MAX ( Calendario[Fecha] )
+			RETURN
+			    CALCULATE (
+			        AVERAGEX ( Empleados, YEARFRAC ( Empleados[fecha_ingreso], FechaFin ) ),
+			        REMOVEFILTERS ( Calendario ),
+			        Empleados[fecha_ingreso] <= FechaFin,
+			        ISBLANK ( Empleados[fecha_baja] ) || Empleados[fecha_baja] > FechaFin
+			    )
+		formatString: 0.0
+		displayFolder: Plantilla
+		lineageTag: 784f315f-014e-416b-a571-9eb6ab8fa42c
+
+	measure 'Compa-ratio promedio' =
+			VAR FechaFin = MAX ( Calendario[Fecha] )
+			RETURN
+			    CALCULATE (
+			        AVERAGE ( Empleados[Compa-ratio] ),
+			        REMOVEFILTERS ( Calendario ),
+			        Empleados[fecha_ingreso] <= FechaFin,
+			        ISBLANK ( Empleados[fecha_baja] ) || Empleados[fecha_baja] > FechaFin
+			    )
+		formatString: 0.00
+		displayFolder: Plantilla
+		lineageTag: 6ab784e5-b903-4172-915d-e975c9473829
+
+	measure 'Meses en el periodo' = DISTINCTCOUNT ( Calendario[Fin de mes] )
+		formatString: #,0
+		displayFolder: Rotación
+		lineageTag: 2111aba1-2c66-4b54-9f5e-4bd713125003
+
+	measure 'Rotación %' = DIVIDE ( [Bajas], [Headcount promedio] )
+		formatString: 0.0%
+		displayFolder: Rotación
+		lineageTag: ace8cad5-feb4-4a4d-ad34-6cf8137cdf54
+
+	measure 'Rotación anualizada %' = DIVIDE ( [Bajas], [Headcount promedio] ) * DIVIDE ( 12, [Meses en el periodo] )
+		formatString: 0.0%
+		displayFolder: Rotación
+		lineageTag: ae8f647b-0612-45d8-a271-cf1e62acd4bb
+
+	measure 'Rotación voluntaria anualizada %' = DIVIDE ( [Bajas voluntarias], [Headcount promedio] ) * DIVIDE ( 12, [Meses en el periodo] )
+		formatString: 0.0%
+		displayFolder: Rotación
+		lineageTag: e3ea6167-15f3-4d31-b6d0-6f6b2644d3a7
+
+	measure 'Rotación involuntaria anualizada %' = DIVIDE ( [Bajas involuntarias], [Headcount promedio] ) * DIVIDE ( 12, [Meses en el periodo] )
+		formatString: 0.0%
+		displayFolder: Rotación
+		lineageTag: 11e0f17e-dfc5-492a-8356-82e57bc4d659
+
+	measure '% de bajas que son voluntarias' = DIVIDE ( [Bajas voluntarias], [Bajas] )
+		formatString: 0.0%
+		displayFolder: Rotación
+		lineageTag: ec04d341-b846-4286-8534-351edb626d1c
+
+	measure 'Ingresos con 6 meses observados' =
+			VAR Corte = [Fecha de corte]
+			RETURN
+			    COUNTROWS (
+			        FILTER ( Empleados, EDATE ( Empleados[fecha_ingreso], 6 ) <= Corte )
+			    )
+		formatString: #,0
+		displayFolder: Rotación
+		lineageTag: 9e536713-3930-4bda-9fa9-c80a843c6c00
+
+	measure 'Renuncias en los primeros 6 meses' =
+			VAR Corte = [Fecha de corte]
+			RETURN
+			    COUNTROWS (
+			        FILTER (
+			            Empleados,
+			            EDATE ( Empleados[fecha_ingreso], 6 ) <= Corte
+			                && Empleados[tipo_baja] = "Voluntaria"
+			                && Empleados[Días hasta la baja] <= 182
+			        )
+			    )
+		formatString: #,0
+		displayFolder: Rotación
+		lineageTag: ad5e7fea-95a5-464f-aa60-614e79966f68
+
+	measure '% Renuncia temprana' = DIVIDE ( [Renuncias en los primeros 6 meses], [Ingresos con 6 meses observados] )
+		formatString: 0.0%
+		displayFolder: Rotación
+		lineageTag: e85cc450-44f4-4d95-b0af-c3885d9bb644
+
+	measure 'Rotación vs año anterior (pp)' =
+			VAR Actual = [Rotación anualizada %]
+			VAR Anterior =
+			    CALCULATE ( [Rotación anualizada %], DATEADD ( Calendario[Fecha], -1, YEAR ) )
+			RETURN
+			    IF ( NOT ISBLANK ( Anterior ), ( Actual - Anterior ) * 100 )
+		formatString: 0.0
+		displayFolder: Rotación
+		lineageTag: b1e76a43-ce89-4494-bfdf-311d15b4e1b1
+
+	measure 'Sede con mayor rotación' =
+			VAR Tabla =
+			    ADDCOLUMNS ( VALUES ( Sedes[sede] ), "@rot", [Rotación anualizada %] )
+			VAR Top1 = TOPN ( 1, Tabla, [@rot], DESC )
+			RETURN
+			    CONCATENATEX ( Top1, Sedes[sede] & " (" & FORMAT ( [@rot], "0.0%" ) & ")" )
+		displayFolder: Rotación
+		lineageTag: c0355a1a-9ce5-45e1-adb4-65ccc8bdb131
+
+	measure 'Ingresos con onboarding' = COUNTROWS ( Onboarding )
+		formatString: #,0
+		displayFolder: Onboarding
+		lineageTag: 42904bc5-2c65-4254-acce-c856f65540a0
+
+	measure 'Días promedio alta en sistemas' = AVERAGE ( Onboarding[dias_alta_sistemas] )
+		formatString: 0.0
+		displayFolder: Onboarding
+		lineageTag: 4be0fa97-d3d2-45bc-92cc-0b1a6152ea15
+
+	measure 'Días promedio de inducción' = AVERAGE ( Onboarding[dias_induccion] )
+		formatString: 0.0
+		displayFolder: Onboarding
+		lineageTag: ffc94bae-5c45-4f72-a662-3ea402e62401
+
+	measure '% Inducción completada en 30 días' =
+			DIVIDE (
+			    CALCULATE ( COUNTROWS ( Onboarding ), Onboarding[completado_en_30_dias] = "Sí" ),
+			    CALCULATE ( COUNTROWS ( Onboarding ), Onboarding[estado] = "Completado" )
+			)
+		formatString: 0.0%
+		displayFolder: Onboarding
+		lineageTag: fe37cf71-65e0-481f-b1fc-fa1bc9882191
+
+	measure 'Encuesta de onboarding (1-5)' = AVERAGE ( Onboarding[calificacion_encuesta] )
+		formatString: 0.0
+		displayFolder: Onboarding
+		lineageTag: 0ea85e83-9882-4903-94c0-d5c139bdbe68
+
+	measure Evaluados = COUNTROWS ( Desempeno )
+		formatString: #,0
+		displayFolder: Desempeño
+		lineageTag: 5244da43-2f39-487f-8a99-cdba3b3dcaec
+
+	measure '% Objetivos capturados' =
+			DIVIDE (
+			    CALCULATE ( COUNTROWS ( Desempeno ), Desempeno[objetivos_capturados] = "Sí" ),
+			    [Evaluados]
+			)
+		formatString: 0.0%
+		displayFolder: Desempeño
+		lineageTag: e5c8d7a1-08ff-40a8-88a4-54c45dd85a65
+
+	measure 'Calificación promedio' = AVERAGE ( Desempeno[calificacion] )
+		formatString: 0.00
+		displayFolder: Desempeño
+		lineageTag: ea3ab418-73b1-413b-bd5d-f8fca169ccbd
+
+	measure '% Alto desempeño (4-5)' =
+			DIVIDE (
+			    CALCULATE ( COUNTROWS ( Desempeno ), Desempeno[calificacion] >= 4 ),
+			    [Evaluados]
+			)
+		formatString: 0.0%
+		displayFolder: Desempeño
+		lineageTag: 51ac2370-1732-431d-915b-25565ae30a91
+
+	column Columna1
+		dataType: string
+		isHidden
+		lineageTag: a775cf71-600e-4111-b9ca-8f659129f23e
+		summarizeBy: none
+		sourceColumn: Columna1
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+				    Origen = Table.FromRows({}, {"Columna1"})
+				in
+				    Origen
+

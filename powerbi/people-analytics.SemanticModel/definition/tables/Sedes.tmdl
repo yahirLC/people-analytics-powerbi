@@ -1,0 +1,39 @@
+table Sedes
+	lineageTag: d3879df0-ab3c-4be5-8f11-e2ef595846c2
+
+	column id_sede
+		dataType: string
+		isHidden
+		lineageTag: c9de3f47-30de-49cc-9611-17d57eb20412
+		summarizeBy: none
+		sourceColumn: id_sede
+
+	column sede
+		dataType: string
+		lineageTag: 43147734-6c73-485b-8582-ef5b950964e6
+		summarizeBy: none
+		sourceColumn: sede
+
+	column estado
+		dataType: string
+		lineageTag: 2a0c343d-b0ea-4c57-9798-82818d48f68d
+		summarizeBy: none
+		sourceColumn: estado
+
+	column tipo
+		dataType: string
+		lineageTag: 3532ad17-a268-41c5-8a59-01c4687ba7e2
+		summarizeBy: none
+		sourceColumn: tipo
+
+	partition Sedes = m
+		mode: import
+		source =
+				let
+				    Archivo = Text.TrimEnd(RutaDatos, "\") & "\sedes.csv",
+				    Origen = Csv.Document(File.Contents(Archivo), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"id_sede", type text}, {"sede", type text}, {"estado", type text}, {"tipo", type text}}, "en-US")
+				in
+				    Tipos
+

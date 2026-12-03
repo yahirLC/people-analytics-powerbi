@@ -1,0 +1,28 @@
+model Model
+	culture: es-MX
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-MX
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["RutaDatos","Empleados","Puestos","Sedes","Onboarding","Desempeno","Seguridad","Medidas"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Empleados
+ref table Puestos
+ref table Sedes
+ref table Onboarding
+ref table Desempeno
+ref table Seguridad
+ref table Calendario
+ref table Medidas
+
+ref role 'Por sede'
+
+ref cultureInfo es-MX
+

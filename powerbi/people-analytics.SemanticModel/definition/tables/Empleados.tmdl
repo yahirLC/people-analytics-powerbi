@@ -1,0 +1,192 @@
+table Empleados
+	lineageTag: ddb37905-0635-4e68-b660-063d69a90af8
+
+	column id_empleado
+		dataType: string
+		isHidden
+		lineageTag: 7da05af7-f491-404f-8e9d-e8c78fea50f5
+		summarizeBy: none
+		sourceColumn: id_empleado
+
+	column id_puesto
+		dataType: string
+		isHidden
+		lineageTag: b2de62cc-83c3-4ad2-a966-a80085fb3dc1
+		summarizeBy: none
+		sourceColumn: id_puesto
+
+	column id_sede
+		dataType: string
+		isHidden
+		lineageTag: 0deb9e77-e5fe-4581-9870-6daed2040ec3
+		summarizeBy: none
+		sourceColumn: id_sede
+
+	column genero
+		dataType: string
+		lineageTag: 68950338-c2d5-48d1-8f86-f393f4141b20
+		summarizeBy: none
+		sourceColumn: genero
+
+	column fecha_nacimiento
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: ee09895b-c5ee-4a9f-aefd-b65d0ed34a9c
+		summarizeBy: none
+		sourceColumn: fecha_nacimiento
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column escolaridad
+		dataType: string
+		lineageTag: bdcd352f-526a-49f9-af52-1925d84df870
+		summarizeBy: none
+		sourceColumn: escolaridad
+
+	column tipo_contrato_ingreso
+		dataType: string
+		lineageTag: 081889c6-4de3-4e8f-9a45-89f5ba2e5f74
+		summarizeBy: none
+		sourceColumn: tipo_contrato_ingreso
+
+	column modalidad
+		dataType: string
+		lineageTag: 84a7fe3a-c20a-411d-9844-282a89efd8e0
+		summarizeBy: none
+		sourceColumn: modalidad
+
+	column salario_mensual
+		dataType: int64
+		formatString: #,0
+		lineageTag: dbfc3e44-260d-4d38-bbf7-4310abb1baab
+		summarizeBy: sum
+		sourceColumn: salario_mensual
+
+	column fecha_ingreso
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: cbb2e43a-33be-4688-b210-38ee8545968b
+		summarizeBy: none
+		sourceColumn: fecha_ingreso
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_baja
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: af67dc5e-7411-4305-815e-6cd1d9bf045d
+		summarizeBy: none
+		sourceColumn: fecha_baja
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column tipo_baja
+		dataType: string
+		lineageTag: 8f82b1ed-6e3d-4c0a-bcfa-1aaf964ff89d
+		summarizeBy: none
+		sourceColumn: tipo_baja
+
+	column motivo_baja
+		dataType: string
+		lineageTag: 669d18a7-5491-4a5e-8af8-456f9eb8f7fe
+		summarizeBy: none
+		sourceColumn: motivo_baja
+
+	column 'Fecha referencia' = COALESCE ( Empleados[fecha_baja], DATE ( 2026, 11, 30 ) )
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 84f41a56-e68d-466f-8574-d6dc2a4020ce
+		summarizeBy: none
+
+	column Edad = INT ( YEARFRAC ( Empleados[fecha_nacimiento], Empleados[Fecha referencia] ) )
+		dataType: int64
+		formatString: 0
+		lineageTag: 7bfb0399-5fb7-4ca9-a60e-6af4bfcbcd14
+		summarizeBy: average
+
+	column 'Rango de edad' =
+			SWITCH (
+			    TRUE (),
+			    Empleados[Edad] < 25, "18 a 24",
+			    Empleados[Edad] < 35, "25 a 34",
+			    Empleados[Edad] < 45, "35 a 44",
+			    Empleados[Edad] < 55, "45 a 54",
+			    "55 o más"
+			)
+		dataType: string
+		lineageTag: cfd5bd79-803f-4223-b55e-1c7e36cf7113
+		summarizeBy: none
+
+	column 'Antigüedad (años)' = YEARFRAC ( Empleados[fecha_ingreso], Empleados[Fecha referencia] )
+		dataType: double
+		formatString: 0.0
+		lineageTag: 3281113e-e2a6-48ed-a504-695ce3cf2fce
+		summarizeBy: average
+
+	column 'Rango de antigüedad' =
+			SWITCH (
+			    TRUE (),
+			    Empleados[Antigüedad (años)] < 0.5, "1. Menos de 6 meses",
+			    Empleados[Antigüedad (años)] < 1, "2. 6 a 12 meses",
+			    Empleados[Antigüedad (años)] < 3, "3. 1 a 3 años",
+			    Empleados[Antigüedad (años)] < 5, "4. 3 a 5 años",
+			    "5. 5 años o más"
+			)
+		dataType: string
+		lineageTag: ad59288e-07c1-4550-a250-9e148133c01d
+		summarizeBy: none
+
+	column 'Días hasta la baja' =
+			IF (
+			    NOT ISBLANK ( Empleados[fecha_baja] ),
+			    DATEDIFF ( Empleados[fecha_ingreso], Empleados[fecha_baja], DAY )
+			)
+		dataType: int64
+		formatString: 0
+		lineageTag: 621225b9-b5ad-4197-afcf-c53a09cadbce
+		summarizeBy: average
+
+	column Compa-ratio =
+			DIVIDE (
+			    Empleados[salario_mensual],
+			    ( RELATED ( Puestos[salario_min] ) + RELATED ( Puestos[salario_max] ) ) / 2
+			)
+		dataType: double
+		formatString: 0.00
+		lineageTag: e76939e9-1b56-466c-bb8a-7da7a45706f7
+		summarizeBy: average
+
+	column 'Rango compa-ratio' =
+			SWITCH (
+			    TRUE (),
+			    Empleados[Compa-ratio] < 0.92, "1. Debajo de banda (< 0.92)",
+			    Empleados[Compa-ratio] <= 1.08, "2. En banda (0.92 a 1.08)",
+			    "3. Arriba de banda (> 1.08)"
+			)
+		dataType: string
+		lineageTag: 51465d45-2d80-49da-a6cd-bfe8b9598667
+		summarizeBy: none
+
+	column 'Proceso de onboarding' =
+			SWITCH (
+			    TRUE (),
+			    Empleados[fecha_ingreso] < DATE ( 2023, 1, 1 ), "Sin registro (antes de 2023)",
+			    Empleados[fecha_ingreso] < DATE ( 2025, 7, 1 ), "Anterior",
+			    "Nuevo (desde jul-2025)"
+			)
+		dataType: string
+		lineageTag: 8c602ee2-b0b4-4639-991e-7190c2ca150e
+		summarizeBy: none
+
+	partition Empleados = m
+		mode: import
+		source =
+				let
+				    Archivo = Text.TrimEnd(RutaDatos, "\") & "\empleados.csv",
+				    Origen = Csv.Document(File.Contents(Archivo), [Delimiter=",", Columns=13, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"id_empleado", type text}, {"id_puesto", type text}, {"id_sede", type text}, {"genero", type text}, {"fecha_nacimiento", type date}, {"escolaridad", type text}, {"tipo_contrato_ingreso", type text}, {"modalidad", type text}, {"salario_mensual", Int64.Type}, {"fecha_ingreso", type date}, {"fecha_baja", type date}, {"tipo_baja", type text}, {"motivo_baja", type text}}, "en-US"),
+				    Nulos = Table.ReplaceValue(Tipos, "", null, Replacer.ReplaceValue, {"tipo_baja", "motivo_baja"})
+				in
+				    Nulos
+

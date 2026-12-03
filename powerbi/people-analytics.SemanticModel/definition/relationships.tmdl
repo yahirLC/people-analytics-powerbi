@@ -1,0 +1,25 @@
+relationship c5bb68ec-5b06-4957-9f2c-e4cd43f61845
+	fromColumn: Empleados.id_puesto
+	toColumn: Puestos.id_puesto
+
+relationship 2953b75f-fe06-483a-831e-495be3c23d34
+	fromColumn: Empleados.id_sede
+	toColumn: Sedes.id_sede
+
+relationship 29f5979e-2941-4e30-816c-db42004002ba
+	fromColumn: Empleados.fecha_ingreso
+	toColumn: Calendario.Fecha
+
+relationship 4d8e2282-d1f8-43f7-8777-4cc2c0d1139e
+	isActive: false
+	fromColumn: Empleados.fecha_baja
+	toColumn: Calendario.Fecha
+
+relationship 3fe0fe7f-8f32-411d-9744-ae5961ac40c1
+	fromColumn: Onboarding.id_empleado
+	toColumn: Empleados.id_empleado
+
+relationship 5d4182ea-4ea3-4851-ba2a-d0a9ce4f9ebe
+	fromColumn: Desempeno.id_empleado
+	toColumn: Empleados.id_empleado
+

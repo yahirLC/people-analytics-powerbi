@@ -1,0 +1,11 @@
+role 'Por sede'
+	modelPermission: read
+
+	tablePermission Sedes =
+			VAR SedeUsuario =
+			    LOOKUPVALUE ( Seguridad[sede], Seguridad[correo], USERPRINCIPALNAME () )
+			RETURN
+			    SedeUsuario = "Todas" || Sedes[sede] = SedeUsuario
+
+	annotation PBI_Id = 56133d03c39b457c9d95680187afc072
+

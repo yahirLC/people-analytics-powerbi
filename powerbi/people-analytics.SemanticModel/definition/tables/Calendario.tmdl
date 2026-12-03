@@ -1,0 +1,85 @@
+table Calendario
+	lineageTag: 8c87b43d-8da3-4062-acdc-6869e89ce547
+	dataCategory: Time
+
+	column Fecha
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: e663a9e3-09ea-43e7-8757-236ca49f4c14
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Fecha]
+
+	column Año
+		dataType: int64
+		formatString: 0
+		lineageTag: d2ca4a58-3587-4c77-97c6-de267d1cf803
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Año]
+
+	column Trimestre
+		dataType: string
+		lineageTag: 83f57398-f97b-4dc8-841f-717e39826f33
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Trimestre]
+
+	column Mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 08a9817a-5dd8-400f-9b53-4b6d44f5b547
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mes]
+
+	column 'Nombre mes'
+		dataType: string
+		lineageTag: e2c83cbf-d11c-4a19-881d-e4ab8a6f2f2f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Nombre mes]
+		sortByColumn: Mes
+
+	column Año-Mes
+		dataType: string
+		lineageTag: b171e1b5-46ce-4239-a3c1-adf6e5fcdcb9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Año-Mes]
+
+	column 'Inicio de mes'
+		dataType: dateTime
+		formatString: yyyy-mm
+		lineageTag: 4d490829-3f45-4d10-a2a8-fee40a171781
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Inicio de mes]
+
+	column 'Fin de mes'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: f9e65c8d-d3b8-442b-972b-f774ecd07309
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Fin de mes]
+
+	partition Calendario = calculated
+		mode: import
+		source =
+				VAR FechaCorte = DATE ( 2026, 11, 30 )
+				VAR Inicio = DATE ( YEAR ( MIN ( Empleados[fecha_ingreso] ) ), 1, 1 )
+				VAR Fechas = SELECTCOLUMNS ( CALENDAR ( Inicio, FechaCorte ), "Fecha", [Date] )
+				RETURN
+				    ADDCOLUMNS (
+				        Fechas,
+				        "Año", YEAR ( [Fecha] ),
+				        "Trimestre", "T" & QUARTER ( [Fecha] ),
+				        "Mes", MONTH ( [Fecha] ),
+				        "Nombre mes", FORMAT ( [Fecha], "mmm", "es-MX" ),
+				        "Año-Mes", FORMAT ( [Fecha], "yyyy-mm" ),
+				        "Inicio de mes", DATE ( YEAR ( [Fecha] ), MONTH ( [Fecha] ), 1 ),
+				        "Fin de mes", MIN ( EOMONTH ( [Fecha], 0 ), FechaCorte )
+				    )
+

@@ -1,0 +1,48 @@
+table Desempeno
+	lineageTag: b3347a0c-f30b-4a73-80ed-eaa5fbc42493
+
+	column id_empleado
+		dataType: string
+		isHidden
+		lineageTag: 09e43e8d-7484-4f14-b518-9f60828b9ac7
+		summarizeBy: none
+		sourceColumn: id_empleado
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 4c165853-216c-4aa7-bb8b-9bda4cba8939
+		summarizeBy: none
+		sourceColumn: anio
+
+	column objetivos_capturados
+		dataType: string
+		lineageTag: ff758887-98d8-4858-8ab9-e312c2a67620
+		summarizeBy: none
+		sourceColumn: objetivos_capturados
+
+	column calificacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 75c0cd4f-e753-4a33-82c3-85889ff40bf1
+		summarizeBy: none
+		sourceColumn: calificacion
+
+	column etiqueta
+		dataType: string
+		lineageTag: 39941b47-ee94-4305-879d-ddd1e12bc6b2
+		summarizeBy: none
+		sourceColumn: etiqueta
+		sortByColumn: calificacion
+
+	partition Desempeno = m
+		mode: import
+		source =
+				let
+				    Archivo = Text.TrimEnd(RutaDatos, "\") & "\desempeno.csv",
+				    Origen = Csv.Document(File.Contents(Archivo), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"id_empleado", type text}, {"anio", Int64.Type}, {"objetivos_capturados", type text}, {"calificacion", Int64.Type}, {"etiqueta", type text}}, "en-US")
+				in
+				    Tipos
+

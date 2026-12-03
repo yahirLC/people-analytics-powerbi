@@ -1,0 +1,60 @@
+table Onboarding
+	lineageTag: 068c5b3b-86de-4d9b-b385-035e0c24368c
+
+	column id_empleado
+		dataType: string
+		isHidden
+		lineageTag: 961ba5c7-4957-41af-8562-aead9f412bcd
+		summarizeBy: none
+		sourceColumn: id_empleado
+
+	column proceso
+		dataType: string
+		lineageTag: 27fa3875-4395-488a-89a3-88589ce306de
+		summarizeBy: none
+		sourceColumn: proceso
+
+	column dias_alta_sistemas
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f56b7dd-f7d1-471e-989f-05d9559186b8
+		summarizeBy: average
+		sourceColumn: dias_alta_sistemas
+
+	column dias_induccion
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ded5cbb-dd5c-4b55-ab7f-1db0dc78b95d
+		summarizeBy: average
+		sourceColumn: dias_induccion
+
+	column estado
+		dataType: string
+		lineageTag: c8879db8-bf41-4e06-ab44-adbda8762c74
+		summarizeBy: none
+		sourceColumn: estado
+
+	column completado_en_30_dias
+		dataType: string
+		lineageTag: 8d36f42d-9f44-4507-bb83-f86a26b126d0
+		summarizeBy: none
+		sourceColumn: completado_en_30_dias
+
+	column calificacion_encuesta
+		dataType: int64
+		formatString: 0
+		lineageTag: b2db8737-644a-4421-909d-c5517d7673b3
+		summarizeBy: average
+		sourceColumn: calificacion_encuesta
+
+	partition Onboarding = m
+		mode: import
+		source =
+				let
+				    Archivo = Text.TrimEnd(RutaDatos, "\") & "\onboarding.csv",
+				    Origen = Csv.Document(File.Contents(Archivo), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"id_empleado", type text}, {"proceso", type text}, {"dias_alta_sistemas", Int64.Type}, {"dias_induccion", Int64.Type}, {"estado", type text}, {"completado_en_30_dias", type text}, {"calificacion_encuesta", Int64.Type}}, "en-US")
+				in
+				    Tipos
+

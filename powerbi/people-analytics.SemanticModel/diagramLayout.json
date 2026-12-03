@@ -1,0 +1,126 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 868.5962979036351,
+            "y": 311.0705782073282
+          },
+          "nodeIndex": "Medidas",
+          "nodeLineageTag": "5995d625-5e7f-4d7d-90c5-479b45871ee3",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50.061727806253032,
+            "y": 68.181227640187672
+          },
+          "nodeIndex": "Calendario",
+          "nodeLineageTag": "8c87b43d-8da3-4062-acdc-6869e89ce547",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 334.28338449338321,
+            "y": -50
+          },
+          "nodeIndex": "Desempeno",
+          "nodeLineageTag": "b3347a0c-f30b-4a73-80ed-eaa5fbc42493",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 334.20866608412211,
+            "y": 273.90910644541924
+          },
+          "nodeIndex": "Empleados",
+          "nodeLineageTag": "ddb37905-0635-4e68-b660-063d69a90af8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 419.41423258503482,
+            "y": 624.14115641465639
+          },
+          "nodeIndex": "Onboarding",
+          "nodeLineageTag": "068c5b3b-86de-4d9b-b385-035e0c24368c",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 634.59629790363488,
+            "y": 349.90147526574304
+          },
+          "nodeIndex": "Puestos",
+          "nodeLineageTag": "1ff8b6ab-c1c6-42be-afec-d6c3146b4c4d",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 493.41124475781004
+          },
+          "nodeIndex": "Sedes",
+          "nodeLineageTag": "d3879df0-ab3c-4be5-8f11-e2ef595846c2",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1152.5962979036351,
+            "y": 397.0705782073282
+          },
+          "nodeIndex": "Seguridad",
+          "nodeLineageTag": "f4504f5d-b637-415d-8317-c3ab52830394",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

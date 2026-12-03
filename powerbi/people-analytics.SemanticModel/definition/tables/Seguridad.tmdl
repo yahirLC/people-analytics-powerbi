@@ -1,0 +1,29 @@
+table Seguridad
+	isHidden
+	lineageTag: f4504f5d-b637-415d-8317-c3ab52830394
+
+	column correo
+		dataType: string
+		isHidden
+		lineageTag: 6f2093ac-d868-4160-b048-6ef04b18e28c
+		summarizeBy: none
+		sourceColumn: correo
+
+	column sede
+		dataType: string
+		isHidden
+		lineageTag: 24bbb143-0493-4d2c-9dfd-9be2bc746bd4
+		summarizeBy: none
+		sourceColumn: sede
+
+	partition Seguridad = m
+		mode: import
+		source =
+				let
+				    Archivo = Text.TrimEnd(RutaDatos, "\") & "\seguridad.csv",
+				    Origen = Csv.Document(File.Contents(Archivo), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"correo", type text}, {"sede", type text}}, "en-US")
+				in
+				    Tipos
+

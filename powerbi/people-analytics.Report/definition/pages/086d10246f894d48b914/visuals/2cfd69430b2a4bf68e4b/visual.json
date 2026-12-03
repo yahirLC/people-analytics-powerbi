@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "2cfd69430b2a4bf68e4b",
+  "position": {
+    "x": 438,
+    "y": 78,
+    "z": 500,
+    "width": 404,
+    "height": 104,
+    "tabOrder": 500
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "% Objetivos capturados"
+                }
+              },
+              "queryRef": "Medidas.% Objetivos capturados",
+              "nativeQueryRef": "% Objetivos capturados"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

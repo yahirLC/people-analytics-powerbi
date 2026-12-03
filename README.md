@@ -4,6 +4,8 @@ Dashboard de Recursos Humanos para una empresa manufacturera con 4 sedes en Méx
 
 **[▶ Ver el dashboard interactivo en el navegador](https://yahirlc.github.io/people-analytics-powerbi/)**: es la versión web del reporte, con los mismos datos y las mismas medidas. Se puede filtrar por periodo, sede y área, y no hay que instalar nada.
 
+**[📄 Reporte de Power BI en PDF](docs/people-analytics.pdf)** (4 páginas). El reporte original está en [`powerbi/people-analytics.pbip`](powerbi/people-analytics.pbip), un proyecto de Power BI Desktop en formato PBIP: se puede abrir, revisar y versionar con Git.
+
 > **Datos ficticios.** "Grupo Alimentos del Golfo" no existe. Los datos los genera [`scripts/generar_datos.mjs`](scripts/generar_datos.mjs) con una simulación mensual de altas y bajas. Se usaron datos simulados porque los datasets públicos de RH (como el de IBM) son una foto de un solo día y no permiten medir la plantilla ni la rotación a lo largo del tiempo.
 
 <!-- Capturas: cuando estén listas en docs/img/, quita este comentario.
@@ -82,7 +84,9 @@ node scripts/generar_datos.mjs                              # crea los CSV en da
 node scripts/ejecutar_sql.mjs > docs/resultados_sql.txt     # ejecuta el análisis SQL
 ```
 
-Después abre `powerbi/people-analytics.pbix` en Power BI Desktop o ármalo desde cero con la guía.
+Después abre `powerbi/people-analytics.pbip` en Power BI Desktop. Antes, cambia el parámetro `RutaDatos` (Transformar datos > Administrar parámetros) a la ruta de tu carpeta `data/` y presiona *Actualizar*. También puedes armarlo desde cero con la guía.
+
+Los ajustes visuales del reporte se aplican con `node scripts/ajustar_reporte.mjs` (cierra Power BI antes de ejecutarlo).
 
 ## Estructura
 
@@ -92,7 +96,7 @@ index.html  versión web del dashboard (GitHub Pages)
 web/        código de la versión web
 scripts/    generador de datos y ejecutor de SQL
 sql/        consultas de análisis y validación
-powerbi/    DAX del modelo, tema y archivo .pbix
+powerbi/    proyecto de Power BI (.pbip), DAX del modelo y tema
 docs/       guía de armado, resultados de SQL y capturas
 ```
 

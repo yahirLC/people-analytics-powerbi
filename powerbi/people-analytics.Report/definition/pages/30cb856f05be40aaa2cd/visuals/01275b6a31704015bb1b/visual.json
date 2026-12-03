@@ -1,0 +1,185 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "01275b6a31704015bb1b",
+  "position": {
+    "x": 20,
+    "y": 76,
+    "z": 100,
+    "width": 1240,
+    "height": 628,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Empleados"
+                    }
+                  },
+                  "Property": "id_empleado"
+                }
+              },
+              "queryRef": "Empleados.id_empleado",
+              "nativeQueryRef": "id_empleado"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Puestos"
+                    }
+                  },
+                  "Property": "puesto"
+                }
+              },
+              "queryRef": "Puestos.puesto",
+              "nativeQueryRef": "puesto"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Puestos"
+                    }
+                  },
+                  "Property": "area"
+                }
+              },
+              "queryRef": "Puestos.area",
+              "nativeQueryRef": "area"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sedes"
+                    }
+                  },
+                  "Property": "sede"
+                }
+              },
+              "queryRef": "Sedes.sede",
+              "nativeQueryRef": "sede"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Empleados"
+                    }
+                  },
+                  "Property": "fecha_ingreso"
+                }
+              },
+              "queryRef": "Empleados.fecha_ingreso",
+              "nativeQueryRef": "fecha_ingreso"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Empleados"
+                    }
+                  },
+                  "Property": "fecha_baja"
+                }
+              },
+              "queryRef": "Empleados.fecha_baja",
+              "nativeQueryRef": "fecha_baja"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Empleados"
+                    }
+                  },
+                  "Property": "tipo_baja"
+                }
+              },
+              "queryRef": "Empleados.tipo_baja",
+              "nativeQueryRef": "tipo_baja"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Empleados"
+                    }
+                  },
+                  "Property": "motivo_baja"
+                }
+              },
+              "queryRef": "Empleados.motivo_baja",
+              "nativeQueryRef": "motivo_baja"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Empleados"
+                    }
+                  },
+                  "Property": "Compa-ratio"
+                }
+              },
+              "queryRef": "Empleados.Compa-ratio",
+              "nativeQueryRef": "Compa-ratio"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Empleados"
+                    }
+                  },
+                  "Property": "Antigüedad (años)"
+                }
+              },
+              "queryRef": "Empleados.Antigüedad (años)",
+              "nativeQueryRef": "Antigüedad (años)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Detalle de plantilla y bajas'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

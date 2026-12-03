@@ -1,0 +1,53 @@
+table Puestos
+	lineageTag: 1ff8b6ab-c1c6-42be-afec-d6c3146b4c4d
+
+	column id_puesto
+		dataType: string
+		isHidden
+		lineageTag: 5a7619bf-4b68-46c1-8924-920a9d54a0ca
+		summarizeBy: none
+		sourceColumn: id_puesto
+
+	column puesto
+		dataType: string
+		lineageTag: 42983049-dc3c-48ab-86bb-36c36d12e865
+		summarizeBy: none
+		sourceColumn: puesto
+
+	column area
+		dataType: string
+		lineageTag: b741c268-eb45-4e74-9e65-8139beefd7f6
+		summarizeBy: none
+		sourceColumn: area
+
+	column nivel
+		dataType: string
+		lineageTag: d9c00d02-dc4a-47ce-89d4-323042c0b307
+		summarizeBy: none
+		sourceColumn: nivel
+
+	column salario_min
+		dataType: int64
+		formatString: #,0
+		lineageTag: c30d9f3a-5118-41b2-bbef-2ec3828c70da
+		summarizeBy: average
+		sourceColumn: salario_min
+
+	column salario_max
+		dataType: int64
+		formatString: #,0
+		lineageTag: fa5f3a20-0c28-4f51-8a56-16629091cb8b
+		summarizeBy: average
+		sourceColumn: salario_max
+
+	partition Puestos = m
+		mode: import
+		source =
+				let
+				    Archivo = Text.TrimEnd(RutaDatos, "\") & "\puestos.csv",
+				    Origen = Csv.Document(File.Contents(Archivo), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"id_puesto", type text}, {"puesto", type text}, {"area", type text}, {"nivel", type text}, {"salario_min", Int64.Type}, {"salario_max", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
