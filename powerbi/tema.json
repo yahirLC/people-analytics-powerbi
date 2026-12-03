@@ -1,0 +1,35 @@
+{
+  "name": "People Analytics · Alimentos del Golfo",
+  "dataColors": ["#1F4E79", "#2E86AB", "#F18F01", "#C73E1D", "#6A994E", "#8E7DBE", "#A3A3A3", "#3B3B3B"],
+  "foreground": "#1F2933",
+  "foregroundNeutralSecondary": "#5F6B7A",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F4F6F8",
+  "tableAccent": "#1F4E79",
+  "good": "#6A994E",
+  "neutral": "#F18F01",
+  "bad": "#C73E1D",
+  "maximum": "#1F4E79",
+  "center": "#F4F6F8",
+  "minimum": "#C73E1D",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#1F2933" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2933" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#1F4E79" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#5F6B7A" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E1E5EA" } }, "radius": 8 }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F4F6F8" } }, "transparency": 0 }]
+      }
+    }
+  }
+}

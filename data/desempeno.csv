@@ -1,0 +1,2817 @@
+﻿id_empleado,anio,objetivos_capturados,calificacion,etiqueta
+E00001,2023,No,1,No cumple
+E00002,2023,Sí,2,Cumple parcialmente
+E00003,2023,Sí,2,Cumple parcialmente
+E00004,2023,No,3,Cumple
+E00005,2023,No,4,Supera
+E00006,2023,Sí,3,Cumple
+E00008,2023,No,4,Supera
+E00009,2023,Sí,2,Cumple parcialmente
+E00010,2023,No,4,Supera
+E00011,2023,Sí,2,Cumple parcialmente
+E00012,2023,No,3,Cumple
+E00013,2023,No,2,Cumple parcialmente
+E00014,2023,No,5,Sobresaliente
+E00015,2023,No,4,Supera
+E00016,2023,No,5,Sobresaliente
+E00017,2023,No,3,Cumple
+E00018,2023,No,5,Sobresaliente
+E00019,2023,Sí,5,Sobresaliente
+E00020,2023,Sí,4,Supera
+E00022,2023,Sí,5,Sobresaliente
+E00023,2023,No,1,No cumple
+E00024,2023,No,4,Supera
+E00026,2023,No,3,Cumple
+E00027,2023,No,4,Supera
+E00028,2023,No,2,Cumple parcialmente
+E00029,2023,No,4,Supera
+E00030,2023,No,3,Cumple
+E00031,2023,Sí,4,Supera
+E00033,2023,No,2,Cumple parcialmente
+E00034,2023,Sí,1,No cumple
+E00035,2023,Sí,3,Cumple
+E00036,2023,No,2,Cumple parcialmente
+E00037,2023,No,4,Supera
+E00038,2023,No,2,Cumple parcialmente
+E00039,2023,Sí,2,Cumple parcialmente
+E00040,2023,No,3,Cumple
+E00041,2023,No,4,Supera
+E00043,2023,No,4,Supera
+E00044,2023,No,3,Cumple
+E00046,2023,Sí,3,Cumple
+E00047,2023,Sí,3,Cumple
+E00048,2023,No,2,Cumple parcialmente
+E00049,2023,No,4,Supera
+E00050,2023,No,4,Supera
+E00051,2023,No,3,Cumple
+E00052,2023,No,3,Cumple
+E00053,2023,No,2,Cumple parcialmente
+E00054,2023,Sí,3,Cumple
+E00055,2023,Sí,4,Supera
+E00056,2023,No,3,Cumple
+E00057,2023,No,4,Supera
+E00058,2023,Sí,4,Supera
+E00059,2023,Sí,4,Supera
+E00060,2023,Sí,3,Cumple
+E00061,2023,No,4,Supera
+E00062,2023,No,3,Cumple
+E00063,2023,No,3,Cumple
+E00064,2023,Sí,3,Cumple
+E00065,2023,Sí,3,Cumple
+E00066,2023,No,4,Supera
+E00067,2023,Sí,3,Cumple
+E00068,2023,No,4,Supera
+E00070,2023,Sí,4,Supera
+E00071,2023,Sí,3,Cumple
+E00072,2023,Sí,4,Supera
+E00073,2023,Sí,5,Sobresaliente
+E00074,2023,Sí,3,Cumple
+E00075,2023,No,4,Supera
+E00076,2023,Sí,2,Cumple parcialmente
+E00077,2023,No,5,Sobresaliente
+E00078,2023,No,5,Sobresaliente
+E00079,2023,No,3,Cumple
+E00081,2023,No,5,Sobresaliente
+E00082,2023,No,2,Cumple parcialmente
+E00084,2023,No,4,Supera
+E00085,2023,Sí,3,Cumple
+E00086,2023,Sí,3,Cumple
+E00087,2023,No,4,Supera
+E00088,2023,No,2,Cumple parcialmente
+E00090,2023,Sí,3,Cumple
+E00091,2023,No,4,Supera
+E00092,2023,Sí,3,Cumple
+E00093,2023,No,3,Cumple
+E00094,2023,No,5,Sobresaliente
+E00095,2023,Sí,3,Cumple
+E00096,2023,No,4,Supera
+E00097,2023,Sí,5,Sobresaliente
+E00098,2023,No,4,Supera
+E00099,2023,Sí,4,Supera
+E00100,2023,No,3,Cumple
+E00101,2023,No,2,Cumple parcialmente
+E00102,2023,No,2,Cumple parcialmente
+E00103,2023,No,3,Cumple
+E00106,2023,No,2,Cumple parcialmente
+E00107,2023,No,4,Supera
+E00109,2023,No,2,Cumple parcialmente
+E00110,2023,No,2,Cumple parcialmente
+E00111,2023,Sí,5,Sobresaliente
+E00113,2023,No,5,Sobresaliente
+E00114,2023,No,4,Supera
+E00115,2023,Sí,2,Cumple parcialmente
+E00116,2023,No,3,Cumple
+E00118,2023,No,4,Supera
+E00119,2023,Sí,3,Cumple
+E00120,2023,No,3,Cumple
+E00121,2023,Sí,4,Supera
+E00122,2023,No,2,Cumple parcialmente
+E00123,2023,No,2,Cumple parcialmente
+E00125,2023,Sí,2,Cumple parcialmente
+E00126,2023,No,3,Cumple
+E00127,2023,Sí,5,Sobresaliente
+E00130,2023,Sí,4,Supera
+E00131,2023,Sí,4,Supera
+E00132,2023,No,4,Supera
+E00133,2023,Sí,4,Supera
+E00135,2023,Sí,3,Cumple
+E00136,2023,Sí,3,Cumple
+E00137,2023,Sí,5,Sobresaliente
+E00138,2023,Sí,3,Cumple
+E00139,2023,No,3,Cumple
+E00140,2023,Sí,1,No cumple
+E00141,2023,No,4,Supera
+E00143,2023,Sí,5,Sobresaliente
+E00144,2023,No,3,Cumple
+E00146,2023,No,3,Cumple
+E00148,2023,No,4,Supera
+E00149,2023,Sí,3,Cumple
+E00150,2023,No,3,Cumple
+E00151,2023,No,4,Supera
+E00152,2023,No,3,Cumple
+E00155,2023,Sí,4,Supera
+E00156,2023,No,3,Cumple
+E00157,2023,Sí,4,Supera
+E00158,2023,No,5,Sobresaliente
+E00159,2023,No,3,Cumple
+E00160,2023,Sí,3,Cumple
+E00162,2023,No,3,Cumple
+E00164,2023,No,3,Cumple
+E00165,2023,No,4,Supera
+E00166,2023,No,4,Supera
+E00167,2023,Sí,4,Supera
+E00168,2023,Sí,3,Cumple
+E00169,2023,No,2,Cumple parcialmente
+E00170,2023,Sí,4,Supera
+E00171,2023,Sí,3,Cumple
+E00173,2023,Sí,3,Cumple
+E00174,2023,No,3,Cumple
+E00175,2023,Sí,3,Cumple
+E00176,2023,Sí,3,Cumple
+E00178,2023,No,3,Cumple
+E00179,2023,No,3,Cumple
+E00180,2023,No,3,Cumple
+E00181,2023,No,4,Supera
+E00182,2023,Sí,5,Sobresaliente
+E00183,2023,Sí,1,No cumple
+E00186,2023,Sí,4,Supera
+E00187,2023,Sí,4,Supera
+E00188,2023,No,1,No cumple
+E00189,2023,Sí,4,Supera
+E00190,2023,No,4,Supera
+E00191,2023,No,4,Supera
+E00192,2023,No,1,No cumple
+E00193,2023,No,4,Supera
+E00194,2023,Sí,3,Cumple
+E00195,2023,No,2,Cumple parcialmente
+E00196,2023,No,3,Cumple
+E00197,2023,No,2,Cumple parcialmente
+E00198,2023,Sí,3,Cumple
+E00199,2023,No,5,Sobresaliente
+E00201,2023,No,4,Supera
+E00202,2023,No,4,Supera
+E00203,2023,No,2,Cumple parcialmente
+E00204,2023,No,3,Cumple
+E00205,2023,Sí,4,Supera
+E00206,2023,Sí,5,Sobresaliente
+E00207,2023,No,3,Cumple
+E00209,2023,Sí,4,Supera
+E00210,2023,No,3,Cumple
+E00212,2023,No,4,Supera
+E00214,2023,No,4,Supera
+E00215,2023,No,3,Cumple
+E00216,2023,Sí,3,Cumple
+E00217,2023,No,3,Cumple
+E00218,2023,No,3,Cumple
+E00220,2023,Sí,5,Sobresaliente
+E00221,2023,No,3,Cumple
+E00222,2023,No,2,Cumple parcialmente
+E00223,2023,Sí,3,Cumple
+E00224,2023,No,3,Cumple
+E00225,2023,No,3,Cumple
+E00226,2023,Sí,3,Cumple
+E00227,2023,No,4,Supera
+E00228,2023,No,4,Supera
+E00229,2023,Sí,4,Supera
+E00230,2023,No,4,Supera
+E00231,2023,No,3,Cumple
+E00232,2023,Sí,3,Cumple
+E00234,2023,Sí,3,Cumple
+E00235,2023,No,3,Cumple
+E00236,2023,No,2,Cumple parcialmente
+E00238,2023,No,5,Sobresaliente
+E00239,2023,No,3,Cumple
+E00240,2023,Sí,1,No cumple
+E00241,2023,Sí,4,Supera
+E00242,2023,No,2,Cumple parcialmente
+E00243,2023,Sí,3,Cumple
+E00244,2023,Sí,3,Cumple
+E00245,2023,No,3,Cumple
+E00246,2023,No,3,Cumple
+E00247,2023,No,3,Cumple
+E00248,2023,No,2,Cumple parcialmente
+E00250,2023,Sí,2,Cumple parcialmente
+E00251,2023,Sí,3,Cumple
+E00252,2023,No,2,Cumple parcialmente
+E00253,2023,Sí,4,Supera
+E00254,2023,No,3,Cumple
+E00255,2023,Sí,3,Cumple
+E00256,2023,Sí,2,Cumple parcialmente
+E00257,2023,No,2,Cumple parcialmente
+E00258,2023,Sí,3,Cumple
+E00259,2023,No,1,No cumple
+E00260,2023,No,4,Supera
+E00261,2023,Sí,4,Supera
+E00262,2023,No,3,Cumple
+E00263,2023,Sí,4,Supera
+E00264,2023,Sí,4,Supera
+E00265,2023,Sí,5,Sobresaliente
+E00266,2023,No,4,Supera
+E00267,2023,Sí,4,Supera
+E00268,2023,Sí,3,Cumple
+E00269,2023,No,4,Supera
+E00270,2023,Sí,4,Supera
+E00271,2023,No,3,Cumple
+E00272,2023,No,1,No cumple
+E00273,2023,No,3,Cumple
+E00274,2023,No,3,Cumple
+E00275,2023,Sí,2,Cumple parcialmente
+E00276,2023,No,3,Cumple
+E00277,2023,Sí,3,Cumple
+E00278,2023,No,3,Cumple
+E00279,2023,No,5,Sobresaliente
+E00280,2023,No,2,Cumple parcialmente
+E00281,2023,No,2,Cumple parcialmente
+E00283,2023,Sí,3,Cumple
+E00284,2023,No,5,Sobresaliente
+E00285,2023,No,4,Supera
+E00286,2023,Sí,2,Cumple parcialmente
+E00287,2023,No,5,Sobresaliente
+E00288,2023,No,4,Supera
+E00290,2023,Sí,4,Supera
+E00292,2023,No,4,Supera
+E00293,2023,No,1,No cumple
+E00294,2023,No,3,Cumple
+E00295,2023,No,1,No cumple
+E00296,2023,No,3,Cumple
+E00297,2023,No,3,Cumple
+E00298,2023,Sí,4,Supera
+E00299,2023,Sí,4,Supera
+E00300,2023,No,3,Cumple
+E00301,2023,Sí,5,Sobresaliente
+E00302,2023,No,1,No cumple
+E00303,2023,No,3,Cumple
+E00304,2023,Sí,4,Supera
+E00305,2023,Sí,4,Supera
+E00306,2023,No,3,Cumple
+E00308,2023,No,3,Cumple
+E00309,2023,No,3,Cumple
+E00310,2023,Sí,5,Sobresaliente
+E00311,2023,Sí,4,Supera
+E00312,2023,No,5,Sobresaliente
+E00316,2023,No,3,Cumple
+E00317,2023,Sí,4,Supera
+E00318,2023,No,3,Cumple
+E00319,2023,No,3,Cumple
+E00320,2023,Sí,3,Cumple
+E00322,2023,No,5,Sobresaliente
+E00323,2023,No,3,Cumple
+E00324,2023,No,3,Cumple
+E00325,2023,No,2,Cumple parcialmente
+E00326,2023,Sí,4,Supera
+E00327,2023,No,3,Cumple
+E00328,2023,No,3,Cumple
+E00329,2023,No,4,Supera
+E00330,2023,No,3,Cumple
+E00331,2023,Sí,2,Cumple parcialmente
+E00332,2023,No,4,Supera
+E00333,2023,No,2,Cumple parcialmente
+E00334,2023,No,4,Supera
+E00335,2023,No,4,Supera
+E00336,2023,Sí,3,Cumple
+E00337,2023,Sí,2,Cumple parcialmente
+E00338,2023,Sí,3,Cumple
+E00339,2023,Sí,3,Cumple
+E00340,2023,Sí,3,Cumple
+E00341,2023,No,4,Supera
+E00342,2023,No,3,Cumple
+E00344,2023,No,1,No cumple
+E00345,2023,Sí,4,Supera
+E00346,2023,No,4,Supera
+E00347,2023,No,3,Cumple
+E00348,2023,Sí,3,Cumple
+E00349,2023,No,2,Cumple parcialmente
+E00351,2023,No,3,Cumple
+E00352,2023,No,4,Supera
+E00353,2023,No,4,Supera
+E00354,2023,Sí,2,Cumple parcialmente
+E00355,2023,No,4,Supera
+E00356,2023,No,4,Supera
+E00357,2023,No,3,Cumple
+E00358,2023,No,4,Supera
+E00360,2023,Sí,5,Sobresaliente
+E00361,2023,No,4,Supera
+E00362,2023,No,3,Cumple
+E00363,2023,No,4,Supera
+E00364,2023,Sí,3,Cumple
+E00365,2023,No,3,Cumple
+E00366,2023,No,4,Supera
+E00367,2023,No,2,Cumple parcialmente
+E00368,2023,Sí,4,Supera
+E00369,2023,No,3,Cumple
+E00370,2023,No,4,Supera
+E00371,2023,No,4,Supera
+E00372,2023,Sí,3,Cumple
+E00373,2023,Sí,4,Supera
+E00374,2023,No,3,Cumple
+E00375,2023,No,5,Sobresaliente
+E00376,2023,No,2,Cumple parcialmente
+E00377,2023,No,5,Sobresaliente
+E00378,2023,No,4,Supera
+E00380,2023,No,4,Supera
+E00381,2023,No,3,Cumple
+E00382,2023,Sí,4,Supera
+E00384,2023,No,2,Cumple parcialmente
+E00385,2023,Sí,3,Cumple
+E00386,2023,No,3,Cumple
+E00387,2023,Sí,3,Cumple
+E00388,2023,Sí,3,Cumple
+E00390,2023,No,4,Supera
+E00391,2023,No,4,Supera
+E00392,2023,Sí,3,Cumple
+E00393,2023,Sí,3,Cumple
+E00394,2023,No,4,Supera
+E00395,2023,No,5,Sobresaliente
+E00396,2023,No,3,Cumple
+E00397,2023,No,2,Cumple parcialmente
+E00398,2023,No,1,No cumple
+E00399,2023,No,3,Cumple
+E00401,2023,No,4,Supera
+E00402,2023,No,1,No cumple
+E00403,2023,Sí,2,Cumple parcialmente
+E00404,2023,No,3,Cumple
+E00405,2023,No,3,Cumple
+E00406,2023,No,5,Sobresaliente
+E00407,2023,No,4,Supera
+E00408,2023,Sí,4,Supera
+E00411,2023,Sí,2,Cumple parcialmente
+E00412,2023,No,4,Supera
+E00413,2023,No,3,Cumple
+E00414,2023,No,3,Cumple
+E00415,2023,No,2,Cumple parcialmente
+E00416,2023,Sí,3,Cumple
+E00417,2023,No,3,Cumple
+E00418,2023,No,2,Cumple parcialmente
+E00419,2023,No,3,Cumple
+E00420,2023,No,4,Supera
+E00421,2023,Sí,3,Cumple
+E00422,2023,Sí,3,Cumple
+E00423,2023,No,2,Cumple parcialmente
+E00424,2023,No,3,Cumple
+E00425,2023,No,5,Sobresaliente
+E00426,2023,Sí,4,Supera
+E00427,2023,No,2,Cumple parcialmente
+E00428,2023,No,4,Supera
+E00429,2023,No,4,Supera
+E00430,2023,Sí,5,Sobresaliente
+E00431,2023,Sí,4,Supera
+E00434,2023,No,1,No cumple
+E00435,2023,Sí,5,Sobresaliente
+E00436,2023,No,2,Cumple parcialmente
+E00437,2023,Sí,4,Supera
+E00438,2023,No,2,Cumple parcialmente
+E00439,2023,No,4,Supera
+E00440,2023,Sí,4,Supera
+E00441,2023,No,4,Supera
+E00442,2023,No,4,Supera
+E00443,2023,No,2,Cumple parcialmente
+E00444,2023,Sí,4,Supera
+E00446,2023,Sí,4,Supera
+E00447,2023,Sí,3,Cumple
+E00448,2023,No,4,Supera
+E00449,2023,Sí,4,Supera
+E00451,2023,No,2,Cumple parcialmente
+E00453,2023,No,2,Cumple parcialmente
+E00454,2023,No,4,Supera
+E00455,2023,No,3,Cumple
+E00457,2023,No,3,Cumple
+E00458,2023,No,3,Cumple
+E00459,2023,No,3,Cumple
+E00461,2023,Sí,2,Cumple parcialmente
+E00462,2023,Sí,3,Cumple
+E00463,2023,Sí,3,Cumple
+E00465,2023,Sí,4,Supera
+E00466,2023,No,4,Supera
+E00467,2023,No,3,Cumple
+E00468,2023,Sí,3,Cumple
+E00469,2023,No,3,Cumple
+E00470,2023,Sí,3,Cumple
+E00471,2023,No,3,Cumple
+E00472,2023,No,4,Supera
+E00473,2023,Sí,3,Cumple
+E00474,2023,No,3,Cumple
+E00475,2023,No,3,Cumple
+E00476,2023,No,2,Cumple parcialmente
+E00477,2023,Sí,3,Cumple
+E00479,2023,No,1,No cumple
+E00480,2023,Sí,3,Cumple
+E00481,2023,No,2,Cumple parcialmente
+E00482,2023,Sí,3,Cumple
+E00483,2023,No,5,Sobresaliente
+E00484,2023,Sí,5,Sobresaliente
+E00486,2023,Sí,4,Supera
+E00487,2023,No,3,Cumple
+E00488,2023,No,2,Cumple parcialmente
+E00489,2023,Sí,3,Cumple
+E00491,2023,No,4,Supera
+E00493,2023,No,3,Cumple
+E00495,2023,Sí,3,Cumple
+E00496,2023,Sí,3,Cumple
+E00497,2023,No,3,Cumple
+E00498,2023,No,3,Cumple
+E00499,2023,No,4,Supera
+E00501,2023,Sí,3,Cumple
+E00502,2023,Sí,4,Supera
+E00503,2023,No,3,Cumple
+E00504,2023,Sí,3,Cumple
+E00505,2023,No,3,Cumple
+E00506,2023,No,2,Cumple parcialmente
+E00508,2023,No,3,Cumple
+E00509,2023,Sí,4,Supera
+E00510,2023,Sí,4,Supera
+E00511,2023,Sí,2,Cumple parcialmente
+E00512,2023,No,5,Sobresaliente
+E00513,2023,Sí,5,Sobresaliente
+E00514,2023,Sí,3,Cumple
+E00515,2023,No,4,Supera
+E00517,2023,No,2,Cumple parcialmente
+E00518,2023,No,3,Cumple
+E00521,2023,No,3,Cumple
+E00523,2023,Sí,5,Sobresaliente
+E00524,2023,Sí,4,Supera
+E00525,2023,No,3,Cumple
+E00526,2023,Sí,3,Cumple
+E00527,2023,No,3,Cumple
+E00528,2023,Sí,4,Supera
+E00530,2023,No,4,Supera
+E00532,2023,No,4,Supera
+E00534,2023,Sí,4,Supera
+E00535,2023,No,4,Supera
+E00536,2023,No,4,Supera
+E00537,2023,Sí,3,Cumple
+E00538,2023,No,4,Supera
+E00539,2023,Sí,3,Cumple
+E00540,2023,Sí,3,Cumple
+E00541,2023,Sí,3,Cumple
+E00542,2023,No,3,Cumple
+E00543,2023,Sí,2,Cumple parcialmente
+E00544,2023,Sí,5,Sobresaliente
+E00545,2023,Sí,4,Supera
+E00546,2023,No,2,Cumple parcialmente
+E00547,2023,No,4,Supera
+E00548,2023,Sí,4,Supera
+E00549,2023,Sí,2,Cumple parcialmente
+E00551,2023,No,3,Cumple
+E00552,2023,No,4,Supera
+E00554,2023,No,4,Supera
+E00555,2023,No,3,Cumple
+E00556,2023,No,4,Supera
+E00557,2023,No,3,Cumple
+E00558,2023,No,2,Cumple parcialmente
+E00559,2023,Sí,3,Cumple
+E00561,2023,Sí,4,Supera
+E00562,2023,Sí,5,Sobresaliente
+E00563,2023,No,3,Cumple
+E00564,2023,Sí,5,Sobresaliente
+E00565,2023,Sí,3,Cumple
+E00567,2023,Sí,3,Cumple
+E00568,2023,Sí,3,Cumple
+E00569,2023,No,2,Cumple parcialmente
+E00570,2023,No,3,Cumple
+E00571,2023,No,2,Cumple parcialmente
+E00573,2023,No,3,Cumple
+E00574,2023,No,4,Supera
+E00575,2023,Sí,4,Supera
+E00577,2023,Sí,2,Cumple parcialmente
+E00578,2023,Sí,4,Supera
+E00579,2023,No,3,Cumple
+E00580,2023,No,3,Cumple
+E00581,2023,Sí,3,Cumple
+E00582,2023,No,4,Supera
+E00583,2023,Sí,4,Supera
+E00584,2023,Sí,2,Cumple parcialmente
+E00585,2023,No,5,Sobresaliente
+E00586,2023,Sí,3,Cumple
+E00588,2023,No,4,Supera
+E00589,2023,No,3,Cumple
+E00590,2023,No,3,Cumple
+E00592,2023,No,4,Supera
+E00593,2023,Sí,2,Cumple parcialmente
+E00594,2023,No,2,Cumple parcialmente
+E00595,2023,Sí,3,Cumple
+E00596,2023,Sí,4,Supera
+E00597,2023,No,2,Cumple parcialmente
+E00598,2023,Sí,5,Sobresaliente
+E00599,2023,No,2,Cumple parcialmente
+E00601,2023,Sí,4,Supera
+E00602,2023,No,4,Supera
+E00603,2023,No,4,Supera
+E00605,2023,No,2,Cumple parcialmente
+E00606,2023,No,3,Cumple
+E00607,2023,No,3,Cumple
+E00608,2023,No,4,Supera
+E00609,2023,No,4,Supera
+E00610,2023,No,2,Cumple parcialmente
+E00611,2023,No,4,Supera
+E00612,2023,Sí,3,Cumple
+E00613,2023,No,5,Sobresaliente
+E00614,2023,No,3,Cumple
+E00615,2023,No,3,Cumple
+E00616,2023,No,1,No cumple
+E00617,2023,No,3,Cumple
+E00618,2023,No,4,Supera
+E00619,2023,Sí,3,Cumple
+E00620,2023,No,2,Cumple parcialmente
+E00621,2023,No,4,Supera
+E00622,2023,No,4,Supera
+E00623,2023,No,4,Supera
+E00625,2023,No,3,Cumple
+E00626,2023,No,3,Cumple
+E00627,2023,No,3,Cumple
+E00628,2023,Sí,1,No cumple
+E00629,2023,Sí,4,Supera
+E00630,2023,No,3,Cumple
+E00631,2023,Sí,3,Cumple
+E00633,2023,No,3,Cumple
+E00634,2023,No,2,Cumple parcialmente
+E00635,2023,No,3,Cumple
+E00636,2023,Sí,4,Supera
+E00637,2023,Sí,3,Cumple
+E00639,2023,Sí,4,Supera
+E00640,2023,Sí,5,Sobresaliente
+E00641,2023,No,3,Cumple
+E00642,2023,No,2,Cumple parcialmente
+E00643,2023,Sí,2,Cumple parcialmente
+E00644,2023,Sí,4,Supera
+E00645,2023,No,1,No cumple
+E00646,2023,No,3,Cumple
+E00647,2023,No,3,Cumple
+E00648,2023,Sí,3,Cumple
+E00649,2023,No,4,Supera
+E00650,2023,Sí,4,Supera
+E00651,2023,Sí,3,Cumple
+E00652,2023,No,1,No cumple
+E00653,2023,No,4,Supera
+E00655,2023,No,4,Supera
+E00656,2023,No,2,Cumple parcialmente
+E00657,2023,No,5,Sobresaliente
+E00658,2023,Sí,4,Supera
+E00659,2023,No,5,Sobresaliente
+E00660,2023,No,3,Cumple
+E00661,2023,No,2,Cumple parcialmente
+E00662,2023,No,3,Cumple
+E00663,2023,No,4,Supera
+E00664,2023,No,2,Cumple parcialmente
+E00666,2023,Sí,3,Cumple
+E00667,2023,No,3,Cumple
+E00668,2023,Sí,5,Sobresaliente
+E00669,2023,No,3,Cumple
+E00670,2023,No,4,Supera
+E00671,2023,No,4,Supera
+E00672,2023,No,4,Supera
+E00673,2023,No,3,Cumple
+E00674,2023,Sí,2,Cumple parcialmente
+E00675,2023,Sí,4,Supera
+E00676,2023,No,3,Cumple
+E00677,2023,No,4,Supera
+E00678,2023,Sí,3,Cumple
+E00679,2023,No,3,Cumple
+E00680,2023,Sí,3,Cumple
+E00681,2023,No,4,Supera
+E00682,2023,No,5,Sobresaliente
+E00683,2023,Sí,5,Sobresaliente
+E00684,2023,No,2,Cumple parcialmente
+E00685,2023,No,3,Cumple
+E00686,2023,No,1,No cumple
+E00688,2023,No,3,Cumple
+E00689,2023,No,3,Cumple
+E00690,2023,Sí,4,Supera
+E00692,2023,Sí,4,Supera
+E00693,2023,No,3,Cumple
+E00694,2023,No,2,Cumple parcialmente
+E00695,2023,No,5,Sobresaliente
+E00696,2023,No,2,Cumple parcialmente
+E00697,2023,No,2,Cumple parcialmente
+E00698,2023,No,3,Cumple
+E00699,2023,No,3,Cumple
+E00700,2023,No,5,Sobresaliente
+E00701,2023,No,5,Sobresaliente
+E00702,2023,No,3,Cumple
+E00703,2023,No,4,Supera
+E00704,2023,Sí,2,Cumple parcialmente
+E00705,2023,Sí,2,Cumple parcialmente
+E00706,2023,No,4,Supera
+E00707,2023,No,5,Sobresaliente
+E00708,2023,No,2,Cumple parcialmente
+E00709,2023,Sí,5,Sobresaliente
+E00710,2023,Sí,3,Cumple
+E00711,2023,Sí,5,Sobresaliente
+E00712,2023,No,3,Cumple
+E00713,2023,No,5,Sobresaliente
+E00714,2023,No,4,Supera
+E00715,2023,No,3,Cumple
+E00716,2023,No,3,Cumple
+E00717,2023,Sí,4,Supera
+E00718,2023,No,3,Cumple
+E00720,2023,No,2,Cumple parcialmente
+E00721,2023,No,4,Supera
+E00722,2023,Sí,3,Cumple
+E00723,2023,No,3,Cumple
+E00724,2023,No,3,Cumple
+E00725,2023,No,5,Sobresaliente
+E00726,2023,No,4,Supera
+E00727,2023,No,3,Cumple
+E00730,2023,No,3,Cumple
+E00731,2023,Sí,2,Cumple parcialmente
+E00732,2023,No,4,Supera
+E00733,2023,No,4,Supera
+E00734,2023,No,4,Supera
+E00735,2023,Sí,2,Cumple parcialmente
+E00736,2023,Sí,3,Cumple
+E00737,2023,No,4,Supera
+E00738,2023,No,3,Cumple
+E00739,2023,Sí,2,Cumple parcialmente
+E00740,2023,No,3,Cumple
+E00741,2023,No,2,Cumple parcialmente
+E00742,2023,No,3,Cumple
+E00743,2023,Sí,3,Cumple
+E00744,2023,No,4,Supera
+E00745,2023,No,3,Cumple
+E00746,2023,No,4,Supera
+E00748,2023,Sí,1,No cumple
+E00749,2023,No,3,Cumple
+E00752,2023,Sí,5,Sobresaliente
+E00753,2023,No,5,Sobresaliente
+E00754,2023,No,3,Cumple
+E00755,2023,No,5,Sobresaliente
+E00757,2023,No,4,Supera
+E00758,2023,No,3,Cumple
+E00759,2023,No,4,Supera
+E00760,2023,Sí,5,Sobresaliente
+E00761,2023,No,4,Supera
+E00762,2023,No,3,Cumple
+E00763,2023,No,4,Supera
+E00764,2023,No,3,Cumple
+E00765,2023,No,3,Cumple
+E00766,2023,No,4,Supera
+E00767,2023,No,5,Sobresaliente
+E00768,2023,No,3,Cumple
+E00769,2023,Sí,3,Cumple
+E00770,2023,No,4,Supera
+E00771,2023,No,3,Cumple
+E00772,2023,No,2,Cumple parcialmente
+E00773,2023,No,3,Cumple
+E00774,2023,No,2,Cumple parcialmente
+E00775,2023,No,4,Supera
+E00776,2023,No,4,Supera
+E00777,2023,Sí,4,Supera
+E00778,2023,Sí,3,Cumple
+E00779,2023,Sí,4,Supera
+E00780,2023,No,3,Cumple
+E00781,2023,Sí,3,Cumple
+E00782,2023,No,2,Cumple parcialmente
+E00783,2023,No,3,Cumple
+E00785,2023,No,4,Supera
+E00787,2023,No,2,Cumple parcialmente
+E00788,2023,Sí,3,Cumple
+E00789,2023,No,3,Cumple
+E00790,2023,No,3,Cumple
+E00791,2023,Sí,1,No cumple
+E00793,2023,Sí,3,Cumple
+E00794,2023,No,5,Sobresaliente
+E00795,2023,No,2,Cumple parcialmente
+E00796,2023,No,2,Cumple parcialmente
+E00797,2023,No,5,Sobresaliente
+E00798,2023,No,3,Cumple
+E00799,2023,Sí,4,Supera
+E00800,2023,Sí,3,Cumple
+E00803,2023,Sí,4,Supera
+E00804,2023,Sí,3,Cumple
+E00805,2023,No,4,Supera
+E00806,2023,No,3,Cumple
+E00807,2023,No,5,Sobresaliente
+E00808,2023,Sí,4,Supera
+E00809,2023,Sí,3,Cumple
+E00810,2023,Sí,3,Cumple
+E00811,2023,No,3,Cumple
+E00812,2023,No,3,Cumple
+E00813,2023,Sí,4,Supera
+E00814,2023,Sí,3,Cumple
+E00815,2023,No,3,Cumple
+E00816,2023,No,5,Sobresaliente
+E00817,2023,Sí,3,Cumple
+E00818,2023,No,2,Cumple parcialmente
+E00819,2023,No,5,Sobresaliente
+E00820,2023,No,2,Cumple parcialmente
+E00821,2023,Sí,2,Cumple parcialmente
+E00822,2023,No,4,Supera
+E00823,2023,No,4,Supera
+E00824,2023,No,1,No cumple
+E00825,2023,No,4,Supera
+E00826,2023,Sí,2,Cumple parcialmente
+E00827,2023,No,5,Sobresaliente
+E00828,2023,No,3,Cumple
+E00829,2023,No,4,Supera
+E00830,2023,Sí,4,Supera
+E00831,2023,No,2,Cumple parcialmente
+E00832,2023,No,2,Cumple parcialmente
+E00834,2023,No,4,Supera
+E00835,2023,No,4,Supera
+E00836,2023,Sí,2,Cumple parcialmente
+E00837,2023,No,3,Cumple
+E00838,2023,No,3,Cumple
+E00839,2023,No,3,Cumple
+E00840,2023,No,5,Sobresaliente
+E00841,2023,No,5,Sobresaliente
+E00842,2023,No,4,Supera
+E00845,2023,Sí,3,Cumple
+E00846,2023,Sí,3,Cumple
+E00847,2023,No,4,Supera
+E00848,2023,No,2,Cumple parcialmente
+E00849,2023,No,5,Sobresaliente
+E00850,2023,No,5,Sobresaliente
+E00851,2023,No,3,Cumple
+E00852,2023,No,3,Cumple
+E00853,2023,Sí,4,Supera
+E00855,2023,Sí,3,Cumple
+E00857,2023,No,5,Sobresaliente
+E00858,2023,Sí,2,Cumple parcialmente
+E00859,2023,Sí,3,Cumple
+E00860,2023,No,3,Cumple
+E00861,2023,Sí,5,Sobresaliente
+E00862,2023,No,4,Supera
+E00864,2023,No,3,Cumple
+E00865,2023,Sí,3,Cumple
+E00866,2023,No,1,No cumple
+E00867,2023,Sí,3,Cumple
+E00868,2023,Sí,3,Cumple
+E00869,2023,No,2,Cumple parcialmente
+E00870,2023,No,2,Cumple parcialmente
+E00871,2023,No,3,Cumple
+E00872,2023,Sí,3,Cumple
+E00873,2023,No,3,Cumple
+E00874,2023,No,3,Cumple
+E00875,2023,No,3,Cumple
+E00876,2023,Sí,4,Supera
+E00877,2023,No,5,Sobresaliente
+E00878,2023,No,3,Cumple
+E00879,2023,No,3,Cumple
+E00880,2023,No,3,Cumple
+E00881,2023,Sí,4,Supera
+E00882,2023,Sí,2,Cumple parcialmente
+E00883,2023,Sí,3,Cumple
+E00885,2023,No,4,Supera
+E00886,2023,Sí,3,Cumple
+E00887,2023,Sí,1,No cumple
+E00888,2023,Sí,3,Cumple
+E00889,2023,No,4,Supera
+E00890,2023,Sí,4,Supera
+E00891,2023,No,3,Cumple
+E00892,2023,No,4,Supera
+E00893,2023,No,3,Cumple
+E00894,2023,Sí,3,Cumple
+E00895,2023,No,3,Cumple
+E00897,2023,No,3,Cumple
+E00898,2023,No,4,Supera
+E00899,2023,Sí,3,Cumple
+E00900,2023,Sí,4,Supera
+E00901,2023,No,2,Cumple parcialmente
+E00902,2023,No,3,Cumple
+E00903,2023,Sí,4,Supera
+E00904,2023,Sí,3,Cumple
+E00905,2023,No,5,Sobresaliente
+E00906,2023,No,4,Supera
+E00907,2023,No,4,Supera
+E00909,2023,No,5,Sobresaliente
+E00910,2023,Sí,3,Cumple
+E00911,2023,Sí,5,Sobresaliente
+E00912,2023,Sí,3,Cumple
+E00913,2023,Sí,3,Cumple
+E00914,2023,No,2,Cumple parcialmente
+E00915,2023,No,1,No cumple
+E00916,2023,No,5,Sobresaliente
+E00917,2023,Sí,4,Supera
+E00918,2023,No,5,Sobresaliente
+E00919,2023,No,2,Cumple parcialmente
+E00921,2023,Sí,5,Sobresaliente
+E00922,2023,Sí,3,Cumple
+E00925,2023,No,4,Supera
+E00927,2023,Sí,3,Cumple
+E00928,2023,No,3,Cumple
+E00929,2023,No,3,Cumple
+E00930,2023,No,2,Cumple parcialmente
+E00931,2023,No,3,Cumple
+E00932,2023,No,3,Cumple
+E00934,2023,Sí,3,Cumple
+E00935,2023,No,5,Sobresaliente
+E00936,2023,Sí,3,Cumple
+E00938,2023,Sí,1,No cumple
+E00939,2023,No,5,Sobresaliente
+E00940,2023,No,3,Cumple
+E00941,2023,No,2,Cumple parcialmente
+E00942,2023,Sí,3,Cumple
+E00944,2023,Sí,3,Cumple
+E00945,2023,No,3,Cumple
+E00946,2023,Sí,4,Supera
+E00947,2023,No,2,Cumple parcialmente
+E00948,2023,No,4,Supera
+E00949,2023,Sí,3,Cumple
+E00950,2023,No,2,Cumple parcialmente
+E00952,2023,No,3,Cumple
+E00954,2023,Sí,3,Cumple
+E00955,2023,No,1,No cumple
+E00956,2023,Sí,3,Cumple
+E00957,2023,No,2,Cumple parcialmente
+E00958,2023,Sí,3,Cumple
+E00959,2023,Sí,4,Supera
+E00961,2023,Sí,4,Supera
+E00962,2023,Sí,4,Supera
+E00963,2023,Sí,3,Cumple
+E00966,2023,Sí,4,Supera
+E00967,2023,Sí,4,Supera
+E00968,2023,No,4,Supera
+E00971,2023,No,1,No cumple
+E00972,2023,No,3,Cumple
+E00977,2023,No,3,Cumple
+E00978,2023,No,3,Cumple
+E00979,2023,No,4,Supera
+E00980,2023,No,3,Cumple
+E00981,2023,Sí,2,Cumple parcialmente
+E00983,2023,Sí,3,Cumple
+E00984,2023,No,3,Cumple
+E00985,2023,No,3,Cumple
+E00986,2023,No,3,Cumple
+E00987,2023,No,5,Sobresaliente
+E00988,2023,No,3,Cumple
+E00989,2023,No,3,Cumple
+E00990,2023,Sí,2,Cumple parcialmente
+E00992,2023,No,3,Cumple
+E00994,2023,No,3,Cumple
+E00995,2023,Sí,2,Cumple parcialmente
+E00997,2023,Sí,3,Cumple
+E00998,2023,Sí,2,Cumple parcialmente
+E00999,2023,Sí,5,Sobresaliente
+E01000,2023,No,4,Supera
+E01001,2023,No,3,Cumple
+E01003,2023,Sí,4,Supera
+E01004,2023,No,1,No cumple
+E01005,2023,No,4,Supera
+E01006,2023,Sí,2,Cumple parcialmente
+E01007,2023,Sí,3,Cumple
+E01008,2023,Sí,3,Cumple
+E01009,2023,No,4,Supera
+E01010,2023,No,4,Supera
+E01013,2023,No,4,Supera
+E01014,2023,No,3,Cumple
+E01016,2023,No,4,Supera
+E01017,2023,No,2,Cumple parcialmente
+E01018,2023,Sí,3,Cumple
+E01019,2023,No,3,Cumple
+E01020,2023,Sí,1,No cumple
+E01023,2023,Sí,3,Cumple
+E01024,2023,No,3,Cumple
+E01026,2023,Sí,3,Cumple
+E01027,2023,Sí,4,Supera
+E01028,2023,Sí,3,Cumple
+E01029,2023,Sí,3,Cumple
+E01030,2023,No,3,Cumple
+E01031,2023,No,3,Cumple
+E01033,2023,No,3,Cumple
+E01034,2023,No,3,Cumple
+E01035,2023,No,2,Cumple parcialmente
+E01036,2023,Sí,3,Cumple
+E01037,2023,No,3,Cumple
+E01038,2023,Sí,3,Cumple
+E01039,2023,Sí,3,Cumple
+E01040,2023,Sí,1,No cumple
+E01041,2023,No,3,Cumple
+E01042,2023,Sí,3,Cumple
+E01043,2023,Sí,5,Sobresaliente
+E01045,2023,No,3,Cumple
+E01046,2023,Sí,4,Supera
+E01047,2023,No,3,Cumple
+E01048,2023,Sí,3,Cumple
+E01049,2023,No,3,Cumple
+E01051,2023,Sí,3,Cumple
+E01076,2023,Sí,5,Sobresaliente
+E00001,2024,Sí,1,No cumple
+E00003,2024,No,2,Cumple parcialmente
+E00004,2024,No,3,Cumple
+E00005,2024,Sí,4,Supera
+E00006,2024,No,3,Cumple
+E00008,2024,Sí,5,Sobresaliente
+E00009,2024,Sí,2,Cumple parcialmente
+E00012,2024,Sí,4,Supera
+E00013,2024,Sí,4,Supera
+E00014,2024,Sí,5,Sobresaliente
+E00015,2024,Sí,3,Cumple
+E00016,2024,Sí,4,Supera
+E00017,2024,No,4,Supera
+E00019,2024,Sí,5,Sobresaliente
+E00020,2024,No,4,Supera
+E00022,2024,No,4,Supera
+E00023,2024,No,1,No cumple
+E00024,2024,Sí,4,Supera
+E00026,2024,Sí,3,Cumple
+E00027,2024,No,2,Cumple parcialmente
+E00028,2024,Sí,2,Cumple parcialmente
+E00029,2024,Sí,4,Supera
+E00030,2024,Sí,3,Cumple
+E00031,2024,No,4,Supera
+E00033,2024,Sí,2,Cumple parcialmente
+E00034,2024,Sí,3,Cumple
+E00035,2024,No,3,Cumple
+E00038,2024,No,3,Cumple
+E00039,2024,Sí,2,Cumple parcialmente
+E00040,2024,No,3,Cumple
+E00041,2024,No,3,Cumple
+E00043,2024,Sí,4,Supera
+E00044,2024,Sí,3,Cumple
+E00046,2024,Sí,3,Cumple
+E00047,2024,No,3,Cumple
+E00048,2024,Sí,4,Supera
+E00049,2024,Sí,4,Supera
+E00050,2024,Sí,4,Supera
+E00051,2024,No,2,Cumple parcialmente
+E00052,2024,Sí,3,Cumple
+E00053,2024,No,2,Cumple parcialmente
+E00054,2024,No,3,Cumple
+E00055,2024,No,4,Supera
+E00056,2024,No,3,Cumple
+E00057,2024,Sí,4,Supera
+E00058,2024,No,3,Cumple
+E00059,2024,No,4,Supera
+E00060,2024,No,3,Cumple
+E00061,2024,Sí,4,Supera
+E00062,2024,Sí,3,Cumple
+E00063,2024,Sí,3,Cumple
+E00064,2024,Sí,3,Cumple
+E00065,2024,Sí,4,Supera
+E00066,2024,No,4,Supera
+E00067,2024,Sí,3,Cumple
+E00070,2024,No,4,Supera
+E00072,2024,Sí,3,Cumple
+E00073,2024,Sí,5,Sobresaliente
+E00074,2024,No,3,Cumple
+E00076,2024,Sí,2,Cumple parcialmente
+E00077,2024,Sí,4,Supera
+E00078,2024,Sí,5,Sobresaliente
+E00079,2024,No,4,Supera
+E00081,2024,Sí,5,Sobresaliente
+E00082,2024,Sí,2,Cumple parcialmente
+E00084,2024,No,3,Cumple
+E00085,2024,Sí,3,Cumple
+E00087,2024,No,4,Supera
+E00088,2024,No,3,Cumple
+E00090,2024,No,3,Cumple
+E00091,2024,No,4,Supera
+E00093,2024,No,3,Cumple
+E00094,2024,No,5,Sobresaliente
+E00095,2024,Sí,2,Cumple parcialmente
+E00096,2024,No,3,Cumple
+E00097,2024,No,4,Supera
+E00098,2024,No,5,Sobresaliente
+E00099,2024,No,2,Cumple parcialmente
+E00100,2024,No,3,Cumple
+E00101,2024,No,3,Cumple
+E00102,2024,No,3,Cumple
+E00103,2024,Sí,3,Cumple
+E00107,2024,No,3,Cumple
+E00110,2024,Sí,2,Cumple parcialmente
+E00111,2024,Sí,4,Supera
+E00113,2024,Sí,4,Supera
+E00115,2024,Sí,2,Cumple parcialmente
+E00116,2024,No,3,Cumple
+E00119,2024,No,3,Cumple
+E00120,2024,No,4,Supera
+E00122,2024,Sí,3,Cumple
+E00123,2024,No,3,Cumple
+E00125,2024,No,2,Cumple parcialmente
+E00126,2024,No,3,Cumple
+E00130,2024,Sí,5,Sobresaliente
+E00132,2024,No,5,Sobresaliente
+E00135,2024,No,3,Cumple
+E00136,2024,No,4,Supera
+E00137,2024,No,5,Sobresaliente
+E00138,2024,Sí,3,Cumple
+E00139,2024,Sí,3,Cumple
+E00140,2024,No,1,No cumple
+E00141,2024,No,4,Supera
+E00143,2024,Sí,5,Sobresaliente
+E00144,2024,Sí,2,Cumple parcialmente
+E00148,2024,No,4,Supera
+E00149,2024,No,3,Cumple
+E00150,2024,Sí,2,Cumple parcialmente
+E00151,2024,Sí,5,Sobresaliente
+E00152,2024,Sí,3,Cumple
+E00155,2024,Sí,4,Supera
+E00156,2024,No,3,Cumple
+E00158,2024,Sí,4,Supera
+E00159,2024,Sí,4,Supera
+E00160,2024,Sí,3,Cumple
+E00162,2024,Sí,3,Cumple
+E00164,2024,Sí,4,Supera
+E00166,2024,Sí,4,Supera
+E00167,2024,Sí,5,Sobresaliente
+E00168,2024,Sí,3,Cumple
+E00169,2024,No,3,Cumple
+E00170,2024,No,4,Supera
+E00171,2024,Sí,3,Cumple
+E00173,2024,Sí,4,Supera
+E00175,2024,Sí,3,Cumple
+E00176,2024,No,2,Cumple parcialmente
+E00179,2024,No,4,Supera
+E00180,2024,No,3,Cumple
+E00183,2024,No,1,No cumple
+E00186,2024,No,5,Sobresaliente
+E00187,2024,No,4,Supera
+E00188,2024,No,3,Cumple
+E00189,2024,Sí,4,Supera
+E00190,2024,Sí,4,Supera
+E00192,2024,Sí,1,No cumple
+E00193,2024,Sí,4,Supera
+E00194,2024,No,3,Cumple
+E00195,2024,Sí,2,Cumple parcialmente
+E00199,2024,No,5,Sobresaliente
+E00201,2024,Sí,4,Supera
+E00202,2024,Sí,3,Cumple
+E00204,2024,Sí,3,Cumple
+E00205,2024,Sí,4,Supera
+E00207,2024,No,4,Supera
+E00209,2024,No,4,Supera
+E00210,2024,No,3,Cumple
+E00212,2024,Sí,4,Supera
+E00214,2024,Sí,4,Supera
+E00215,2024,Sí,3,Cumple
+E00216,2024,No,3,Cumple
+E00217,2024,No,3,Cumple
+E00218,2024,No,3,Cumple
+E00220,2024,Sí,5,Sobresaliente
+E00223,2024,Sí,3,Cumple
+E00224,2024,No,3,Cumple
+E00225,2024,No,4,Supera
+E00226,2024,Sí,3,Cumple
+E00227,2024,No,5,Sobresaliente
+E00228,2024,Sí,3,Cumple
+E00229,2024,No,4,Supera
+E00231,2024,Sí,3,Cumple
+E00232,2024,Sí,3,Cumple
+E00234,2024,Sí,4,Supera
+E00235,2024,No,3,Cumple
+E00236,2024,No,2,Cumple parcialmente
+E00239,2024,No,3,Cumple
+E00240,2024,No,1,No cumple
+E00241,2024,Sí,4,Supera
+E00242,2024,Sí,2,Cumple parcialmente
+E00243,2024,Sí,4,Supera
+E00245,2024,No,3,Cumple
+E00246,2024,No,3,Cumple
+E00247,2024,No,3,Cumple
+E00248,2024,No,3,Cumple
+E00250,2024,Sí,1,No cumple
+E00251,2024,No,3,Cumple
+E00252,2024,No,2,Cumple parcialmente
+E00253,2024,Sí,4,Supera
+E00254,2024,Sí,3,Cumple
+E00255,2024,No,2,Cumple parcialmente
+E00256,2024,No,3,Cumple
+E00257,2024,Sí,2,Cumple parcialmente
+E00258,2024,No,3,Cumple
+E00260,2024,Sí,3,Cumple
+E00261,2024,Sí,3,Cumple
+E00262,2024,No,5,Sobresaliente
+E00263,2024,No,3,Cumple
+E00264,2024,No,4,Supera
+E00265,2024,Sí,5,Sobresaliente
+E00268,2024,Sí,3,Cumple
+E00269,2024,Sí,4,Supera
+E00270,2024,No,4,Supera
+E00271,2024,No,3,Cumple
+E00272,2024,No,2,Cumple parcialmente
+E00273,2024,No,5,Sobresaliente
+E00274,2024,Sí,3,Cumple
+E00275,2024,No,2,Cumple parcialmente
+E00277,2024,No,3,Cumple
+E00278,2024,No,3,Cumple
+E00279,2024,No,4,Supera
+E00280,2024,Sí,3,Cumple
+E00281,2024,No,3,Cumple
+E00283,2024,Sí,3,Cumple
+E00284,2024,No,4,Supera
+E00285,2024,No,5,Sobresaliente
+E00286,2024,No,2,Cumple parcialmente
+E00287,2024,No,4,Supera
+E00288,2024,Sí,5,Sobresaliente
+E00290,2024,No,3,Cumple
+E00292,2024,No,5,Sobresaliente
+E00293,2024,Sí,1,No cumple
+E00294,2024,Sí,3,Cumple
+E00295,2024,No,1,No cumple
+E00296,2024,No,3,Cumple
+E00298,2024,No,4,Supera
+E00299,2024,No,3,Cumple
+E00300,2024,Sí,3,Cumple
+E00301,2024,Sí,5,Sobresaliente
+E00303,2024,No,4,Supera
+E00304,2024,Sí,4,Supera
+E00305,2024,No,3,Cumple
+E00306,2024,No,3,Cumple
+E00309,2024,No,5,Sobresaliente
+E00310,2024,No,5,Sobresaliente
+E00311,2024,No,2,Cumple parcialmente
+E00312,2024,No,5,Sobresaliente
+E00316,2024,No,3,Cumple
+E00317,2024,Sí,3,Cumple
+E00318,2024,No,3,Cumple
+E00319,2024,Sí,3,Cumple
+E00320,2024,No,3,Cumple
+E00322,2024,No,5,Sobresaliente
+E00323,2024,Sí,4,Supera
+E00324,2024,Sí,3,Cumple
+E00325,2024,No,3,Cumple
+E00327,2024,Sí,3,Cumple
+E00328,2024,No,2,Cumple parcialmente
+E00329,2024,Sí,4,Supera
+E00330,2024,Sí,3,Cumple
+E00332,2024,Sí,3,Cumple
+E00333,2024,No,3,Cumple
+E00334,2024,No,4,Supera
+E00335,2024,Sí,4,Supera
+E00336,2024,Sí,2,Cumple parcialmente
+E00337,2024,Sí,2,Cumple parcialmente
+E00338,2024,Sí,3,Cumple
+E00340,2024,No,3,Cumple
+E00341,2024,Sí,3,Cumple
+E00342,2024,Sí,3,Cumple
+E00344,2024,No,1,No cumple
+E00345,2024,No,4,Supera
+E00346,2024,No,3,Cumple
+E00347,2024,No,4,Supera
+E00348,2024,Sí,3,Cumple
+E00349,2024,Sí,3,Cumple
+E00351,2024,Sí,3,Cumple
+E00352,2024,No,3,Cumple
+E00353,2024,No,4,Supera
+E00354,2024,No,3,Cumple
+E00355,2024,No,4,Supera
+E00356,2024,No,3,Cumple
+E00358,2024,Sí,3,Cumple
+E00360,2024,No,4,Supera
+E00361,2024,Sí,4,Supera
+E00362,2024,Sí,3,Cumple
+E00363,2024,No,4,Supera
+E00364,2024,Sí,3,Cumple
+E00365,2024,No,3,Cumple
+E00366,2024,Sí,3,Cumple
+E00368,2024,Sí,3,Cumple
+E00369,2024,No,3,Cumple
+E00370,2024,Sí,5,Sobresaliente
+E00371,2024,Sí,4,Supera
+E00372,2024,No,3,Cumple
+E00374,2024,Sí,3,Cumple
+E00375,2024,No,5,Sobresaliente
+E00376,2024,No,3,Cumple
+E00377,2024,No,4,Supera
+E00378,2024,Sí,3,Cumple
+E00380,2024,No,4,Supera
+E00381,2024,No,3,Cumple
+E00382,2024,Sí,4,Supera
+E00384,2024,No,3,Cumple
+E00385,2024,No,3,Cumple
+E00387,2024,No,3,Cumple
+E00388,2024,Sí,3,Cumple
+E00390,2024,Sí,4,Supera
+E00391,2024,No,3,Cumple
+E00392,2024,Sí,3,Cumple
+E00394,2024,No,5,Sobresaliente
+E00395,2024,No,5,Sobresaliente
+E00396,2024,No,4,Supera
+E00397,2024,Sí,2,Cumple parcialmente
+E00398,2024,Sí,1,No cumple
+E00399,2024,No,3,Cumple
+E00401,2024,No,4,Supera
+E00402,2024,Sí,1,No cumple
+E00403,2024,Sí,3,Cumple
+E00404,2024,No,3,Cumple
+E00405,2024,Sí,3,Cumple
+E00406,2024,No,5,Sobresaliente
+E00407,2024,Sí,4,Supera
+E00408,2024,Sí,3,Cumple
+E00411,2024,No,2,Cumple parcialmente
+E00412,2024,Sí,4,Supera
+E00413,2024,Sí,3,Cumple
+E00414,2024,No,2,Cumple parcialmente
+E00415,2024,Sí,2,Cumple parcialmente
+E00416,2024,No,3,Cumple
+E00417,2024,Sí,3,Cumple
+E00419,2024,Sí,4,Supera
+E00420,2024,Sí,4,Supera
+E00421,2024,No,4,Supera
+E00424,2024,No,2,Cumple parcialmente
+E00425,2024,Sí,5,Sobresaliente
+E00426,2024,No,4,Supera
+E00428,2024,No,5,Sobresaliente
+E00429,2024,Sí,4,Supera
+E00430,2024,No,4,Supera
+E00431,2024,No,3,Cumple
+E00434,2024,Sí,1,No cumple
+E00436,2024,Sí,2,Cumple parcialmente
+E00437,2024,No,3,Cumple
+E00439,2024,Sí,4,Supera
+E00440,2024,No,4,Supera
+E00441,2024,Sí,3,Cumple
+E00442,2024,No,4,Supera
+E00443,2024,No,2,Cumple parcialmente
+E00444,2024,Sí,3,Cumple
+E00447,2024,Sí,3,Cumple
+E00448,2024,No,4,Supera
+E00449,2024,Sí,5,Sobresaliente
+E00451,2024,Sí,2,Cumple parcialmente
+E00453,2024,Sí,2,Cumple parcialmente
+E00454,2024,No,4,Supera
+E00455,2024,No,2,Cumple parcialmente
+E00457,2024,No,3,Cumple
+E00458,2024,No,4,Supera
+E00461,2024,Sí,3,Cumple
+E00462,2024,No,4,Supera
+E00467,2024,Sí,4,Supera
+E00469,2024,Sí,4,Supera
+E00470,2024,Sí,3,Cumple
+E00471,2024,No,3,Cumple
+E00472,2024,No,4,Supera
+E00473,2024,Sí,3,Cumple
+E00474,2024,No,4,Supera
+E00475,2024,Sí,3,Cumple
+E00477,2024,Sí,3,Cumple
+E00479,2024,Sí,1,No cumple
+E00480,2024,Sí,2,Cumple parcialmente
+E00481,2024,Sí,3,Cumple
+E00482,2024,Sí,3,Cumple
+E00483,2024,Sí,4,Supera
+E00486,2024,No,4,Supera
+E00488,2024,No,1,No cumple
+E00489,2024,Sí,4,Supera
+E00491,2024,Sí,3,Cumple
+E00493,2024,No,3,Cumple
+E00496,2024,Sí,2,Cumple parcialmente
+E00498,2024,No,3,Cumple
+E00499,2024,No,5,Sobresaliente
+E00501,2024,Sí,3,Cumple
+E00502,2024,No,3,Cumple
+E00504,2024,Sí,3,Cumple
+E00506,2024,Sí,3,Cumple
+E00508,2024,Sí,3,Cumple
+E00509,2024,No,4,Supera
+E00510,2024,No,4,Supera
+E00512,2024,Sí,4,Supera
+E00514,2024,No,3,Cumple
+E00515,2024,No,5,Sobresaliente
+E00517,2024,Sí,2,Cumple parcialmente
+E00518,2024,Sí,3,Cumple
+E00521,2024,Sí,3,Cumple
+E00523,2024,No,4,Supera
+E00524,2024,Sí,4,Supera
+E00525,2024,No,2,Cumple parcialmente
+E00526,2024,No,3,Cumple
+E00527,2024,No,2,Cumple parcialmente
+E00528,2024,No,4,Supera
+E00530,2024,Sí,3,Cumple
+E00532,2024,No,4,Supera
+E00534,2024,Sí,4,Supera
+E00536,2024,Sí,5,Sobresaliente
+E00537,2024,Sí,3,Cumple
+E00538,2024,No,3,Cumple
+E00539,2024,No,3,Cumple
+E00540,2024,No,3,Cumple
+E00541,2024,No,3,Cumple
+E00542,2024,No,3,Cumple
+E00543,2024,No,2,Cumple parcialmente
+E00544,2024,Sí,5,Sobresaliente
+E00546,2024,No,3,Cumple
+E00547,2024,No,3,Cumple
+E00548,2024,Sí,4,Supera
+E00549,2024,No,4,Supera
+E00552,2024,No,2,Cumple parcialmente
+E00554,2024,Sí,4,Supera
+E00555,2024,No,3,Cumple
+E00556,2024,Sí,4,Supera
+E00557,2024,No,3,Cumple
+E00558,2024,No,2,Cumple parcialmente
+E00559,2024,Sí,3,Cumple
+E00561,2024,No,5,Sobresaliente
+E00562,2024,Sí,4,Supera
+E00563,2024,Sí,3,Cumple
+E00564,2024,No,4,Supera
+E00565,2024,No,4,Supera
+E00568,2024,Sí,3,Cumple
+E00569,2024,No,3,Cumple
+E00570,2024,No,3,Cumple
+E00571,2024,Sí,3,Cumple
+E00574,2024,No,4,Supera
+E00575,2024,No,4,Supera
+E00578,2024,No,4,Supera
+E00579,2024,No,3,Cumple
+E00580,2024,No,3,Cumple
+E00581,2024,Sí,3,Cumple
+E00582,2024,Sí,3,Cumple
+E00583,2024,Sí,3,Cumple
+E00584,2024,No,2,Cumple parcialmente
+E00586,2024,No,4,Supera
+E00588,2024,No,5,Sobresaliente
+E00589,2024,No,3,Cumple
+E00590,2024,No,3,Cumple
+E00592,2024,Sí,3,Cumple
+E00593,2024,Sí,2,Cumple parcialmente
+E00594,2024,No,2,Cumple parcialmente
+E00596,2024,No,4,Supera
+E00597,2024,Sí,3,Cumple
+E00598,2024,No,4,Supera
+E00599,2024,Sí,3,Cumple
+E00601,2024,Sí,4,Supera
+E00602,2024,Sí,4,Supera
+E00603,2024,Sí,2,Cumple parcialmente
+E00605,2024,Sí,3,Cumple
+E00607,2024,No,3,Cumple
+E00608,2024,No,3,Cumple
+E00609,2024,Sí,4,Supera
+E00610,2024,No,2,Cumple parcialmente
+E00611,2024,No,4,Supera
+E00612,2024,Sí,3,Cumple
+E00613,2024,No,5,Sobresaliente
+E00614,2024,Sí,4,Supera
+E00615,2024,No,3,Cumple
+E00618,2024,Sí,3,Cumple
+E00619,2024,No,2,Cumple parcialmente
+E00620,2024,No,2,Cumple parcialmente
+E00621,2024,Sí,3,Cumple
+E00622,2024,Sí,4,Supera
+E00623,2024,No,4,Supera
+E00625,2024,No,3,Cumple
+E00626,2024,No,2,Cumple parcialmente
+E00627,2024,No,3,Cumple
+E00628,2024,Sí,2,Cumple parcialmente
+E00629,2024,No,4,Supera
+E00630,2024,No,3,Cumple
+E00631,2024,No,3,Cumple
+E00633,2024,Sí,3,Cumple
+E00635,2024,No,3,Cumple
+E00636,2024,Sí,4,Supera
+E00637,2024,Sí,3,Cumple
+E00639,2024,No,4,Supera
+E00642,2024,No,2,Cumple parcialmente
+E00643,2024,No,3,Cumple
+E00644,2024,No,4,Supera
+E00645,2024,No,1,No cumple
+E00646,2024,No,4,Supera
+E00647,2024,No,2,Cumple parcialmente
+E00648,2024,No,3,Cumple
+E00649,2024,No,4,Supera
+E00650,2024,No,5,Sobresaliente
+E00651,2024,No,3,Cumple
+E00652,2024,Sí,1,No cumple
+E00655,2024,Sí,3,Cumple
+E00656,2024,Sí,2,Cumple parcialmente
+E00657,2024,No,5,Sobresaliente
+E00658,2024,Sí,4,Supera
+E00659,2024,No,5,Sobresaliente
+E00661,2024,No,2,Cumple parcialmente
+E00662,2024,Sí,3,Cumple
+E00663,2024,No,4,Supera
+E00664,2024,Sí,3,Cumple
+E00666,2024,No,3,Cumple
+E00667,2024,No,3,Cumple
+E00669,2024,Sí,3,Cumple
+E00670,2024,Sí,4,Supera
+E00671,2024,No,3,Cumple
+E00672,2024,Sí,4,Supera
+E00673,2024,No,4,Supera
+E00674,2024,No,2,Cumple parcialmente
+E00676,2024,No,3,Cumple
+E00677,2024,Sí,3,Cumple
+E00678,2024,No,3,Cumple
+E00679,2024,Sí,3,Cumple
+E00680,2024,Sí,3,Cumple
+E00681,2024,No,4,Supera
+E00682,2024,Sí,5,Sobresaliente
+E00684,2024,Sí,2,Cumple parcialmente
+E00685,2024,Sí,3,Cumple
+E00686,2024,Sí,2,Cumple parcialmente
+E00688,2024,Sí,3,Cumple
+E00689,2024,Sí,3,Cumple
+E00690,2024,No,2,Cumple parcialmente
+E00693,2024,Sí,4,Supera
+E00694,2024,No,2,Cumple parcialmente
+E00695,2024,Sí,5,Sobresaliente
+E00696,2024,Sí,3,Cumple
+E00699,2024,Sí,3,Cumple
+E00700,2024,No,4,Supera
+E00701,2024,Sí,4,Supera
+E00702,2024,Sí,3,Cumple
+E00703,2024,Sí,4,Supera
+E00705,2024,Sí,3,Cumple
+E00706,2024,No,4,Supera
+E00707,2024,Sí,3,Cumple
+E00708,2024,Sí,1,No cumple
+E00709,2024,No,5,Sobresaliente
+E00710,2024,No,3,Cumple
+E00711,2024,Sí,5,Sobresaliente
+E00712,2024,No,3,Cumple
+E00713,2024,No,4,Supera
+E00714,2024,Sí,3,Cumple
+E00715,2024,Sí,3,Cumple
+E00716,2024,No,4,Supera
+E00717,2024,Sí,5,Sobresaliente
+E00718,2024,No,3,Cumple
+E00720,2024,Sí,3,Cumple
+E00721,2024,Sí,4,Supera
+E00722,2024,Sí,3,Cumple
+E00723,2024,No,3,Cumple
+E00724,2024,Sí,3,Cumple
+E00726,2024,No,4,Supera
+E00727,2024,Sí,3,Cumple
+E00730,2024,No,3,Cumple
+E00731,2024,No,2,Cumple parcialmente
+E00732,2024,No,4,Supera
+E00733,2024,Sí,3,Cumple
+E00735,2024,Sí,3,Cumple
+E00736,2024,No,2,Cumple parcialmente
+E00737,2024,Sí,2,Cumple parcialmente
+E00738,2024,No,4,Supera
+E00739,2024,No,1,No cumple
+E00740,2024,Sí,4,Supera
+E00741,2024,Sí,1,No cumple
+E00742,2024,Sí,4,Supera
+E00743,2024,No,2,Cumple parcialmente
+E00744,2024,No,3,Cumple
+E00746,2024,Sí,4,Supera
+E00748,2024,Sí,2,Cumple parcialmente
+E00749,2024,Sí,4,Supera
+E00753,2024,Sí,4,Supera
+E00754,2024,Sí,2,Cumple parcialmente
+E00755,2024,Sí,4,Supera
+E00757,2024,No,3,Cumple
+E00758,2024,Sí,3,Cumple
+E00759,2024,No,3,Cumple
+E00760,2024,Sí,5,Sobresaliente
+E00761,2024,No,3,Cumple
+E00762,2024,No,3,Cumple
+E00763,2024,No,4,Supera
+E00765,2024,No,3,Cumple
+E00766,2024,Sí,3,Cumple
+E00767,2024,No,5,Sobresaliente
+E00768,2024,Sí,3,Cumple
+E00769,2024,No,3,Cumple
+E00770,2024,Sí,4,Supera
+E00773,2024,No,3,Cumple
+E00775,2024,No,5,Sobresaliente
+E00776,2024,No,4,Supera
+E00777,2024,Sí,4,Supera
+E00778,2024,No,4,Supera
+E00779,2024,No,5,Sobresaliente
+E00780,2024,Sí,3,Cumple
+E00781,2024,Sí,3,Cumple
+E00782,2024,Sí,3,Cumple
+E00783,2024,Sí,3,Cumple
+E00785,2024,Sí,5,Sobresaliente
+E00787,2024,No,3,Cumple
+E00788,2024,Sí,3,Cumple
+E00789,2024,Sí,3,Cumple
+E00790,2024,No,3,Cumple
+E00791,2024,Sí,1,No cumple
+E00793,2024,Sí,3,Cumple
+E00795,2024,No,2,Cumple parcialmente
+E00796,2024,No,3,Cumple
+E00797,2024,Sí,5,Sobresaliente
+E00798,2024,No,4,Supera
+E00799,2024,No,3,Cumple
+E00800,2024,Sí,3,Cumple
+E00804,2024,Sí,3,Cumple
+E00806,2024,No,3,Cumple
+E00807,2024,No,5,Sobresaliente
+E00808,2024,No,4,Supera
+E00809,2024,No,3,Cumple
+E00810,2024,Sí,3,Cumple
+E00811,2024,No,2,Cumple parcialmente
+E00812,2024,No,3,Cumple
+E00813,2024,No,4,Supera
+E00814,2024,Sí,2,Cumple parcialmente
+E00815,2024,No,3,Cumple
+E00816,2024,Sí,5,Sobresaliente
+E00819,2024,No,5,Sobresaliente
+E00820,2024,No,3,Cumple
+E00821,2024,Sí,2,Cumple parcialmente
+E00822,2024,Sí,4,Supera
+E00823,2024,No,4,Supera
+E00824,2024,No,1,No cumple
+E00825,2024,No,4,Supera
+E00826,2024,No,2,Cumple parcialmente
+E00827,2024,Sí,4,Supera
+E00828,2024,Sí,3,Cumple
+E00829,2024,Sí,3,Cumple
+E00830,2024,No,3,Cumple
+E00831,2024,No,3,Cumple
+E00834,2024,No,4,Supera
+E00835,2024,No,4,Supera
+E00836,2024,No,3,Cumple
+E00839,2024,Sí,3,Cumple
+E00841,2024,No,4,Supera
+E00842,2024,Sí,4,Supera
+E00845,2024,No,3,Cumple
+E00847,2024,No,3,Cumple
+E00848,2024,No,2,Cumple parcialmente
+E00849,2024,Sí,5,Sobresaliente
+E00850,2024,Sí,5,Sobresaliente
+E00851,2024,No,4,Supera
+E00852,2024,Sí,2,Cumple parcialmente
+E00853,2024,No,2,Cumple parcialmente
+E00855,2024,No,3,Cumple
+E00858,2024,No,2,Cumple parcialmente
+E00859,2024,Sí,3,Cumple
+E00860,2024,Sí,3,Cumple
+E00864,2024,Sí,2,Cumple parcialmente
+E00865,2024,No,2,Cumple parcialmente
+E00866,2024,No,3,Cumple
+E00869,2024,Sí,3,Cumple
+E00870,2024,Sí,2,Cumple parcialmente
+E00872,2024,Sí,3,Cumple
+E00873,2024,No,3,Cumple
+E00874,2024,No,3,Cumple
+E00875,2024,Sí,3,Cumple
+E00876,2024,Sí,4,Supera
+E00877,2024,Sí,5,Sobresaliente
+E00878,2024,Sí,3,Cumple
+E00880,2024,No,4,Supera
+E00881,2024,No,3,Cumple
+E00882,2024,No,3,Cumple
+E00883,2024,No,3,Cumple
+E00885,2024,Sí,2,Cumple parcialmente
+E00886,2024,Sí,4,Supera
+E00887,2024,Sí,2,Cumple parcialmente
+E00889,2024,Sí,5,Sobresaliente
+E00892,2024,No,3,Cumple
+E00893,2024,No,4,Supera
+E00894,2024,No,3,Cumple
+E00895,2024,Sí,3,Cumple
+E00897,2024,Sí,3,Cumple
+E00898,2024,Sí,3,Cumple
+E00899,2024,No,3,Cumple
+E00900,2024,No,5,Sobresaliente
+E00901,2024,No,1,No cumple
+E00902,2024,Sí,3,Cumple
+E00904,2024,No,3,Cumple
+E00905,2024,Sí,5,Sobresaliente
+E00906,2024,No,3,Cumple
+E00909,2024,Sí,5,Sobresaliente
+E00910,2024,Sí,3,Cumple
+E00911,2024,Sí,4,Supera
+E00913,2024,No,3,Cumple
+E00914,2024,Sí,3,Cumple
+E00916,2024,No,5,Sobresaliente
+E00918,2024,Sí,5,Sobresaliente
+E00919,2024,No,2,Cumple parcialmente
+E00921,2024,Sí,5,Sobresaliente
+E00922,2024,No,3,Cumple
+E00925,2024,Sí,3,Cumple
+E00927,2024,Sí,3,Cumple
+E00929,2024,No,3,Cumple
+E00930,2024,No,3,Cumple
+E00931,2024,No,2,Cumple parcialmente
+E00932,2024,Sí,3,Cumple
+E00934,2024,No,2,Cumple parcialmente
+E00936,2024,Sí,5,Sobresaliente
+E00938,2024,Sí,1,No cumple
+E00939,2024,No,3,Cumple
+E00940,2024,Sí,3,Cumple
+E00941,2024,No,3,Cumple
+E00942,2024,No,3,Cumple
+E00945,2024,No,4,Supera
+E00946,2024,Sí,4,Supera
+E00947,2024,No,4,Supera
+E00948,2024,No,4,Supera
+E00950,2024,No,3,Cumple
+E00954,2024,No,3,Cumple
+E00956,2024,No,3,Cumple
+E00957,2024,No,2,Cumple parcialmente
+E00958,2024,No,3,Cumple
+E00959,2024,No,4,Supera
+E00961,2024,No,3,Cumple
+E00962,2024,Sí,4,Supera
+E00963,2024,No,2,Cumple parcialmente
+E00966,2024,Sí,4,Supera
+E00967,2024,Sí,4,Supera
+E00968,2024,No,5,Sobresaliente
+E00971,2024,Sí,1,No cumple
+E00972,2024,No,3,Cumple
+E00977,2024,No,3,Cumple
+E00978,2024,Sí,3,Cumple
+E00979,2024,Sí,4,Supera
+E00980,2024,Sí,2,Cumple parcialmente
+E00981,2024,No,4,Supera
+E00983,2024,Sí,3,Cumple
+E00984,2024,No,3,Cumple
+E00985,2024,No,3,Cumple
+E00986,2024,No,3,Cumple
+E00987,2024,Sí,4,Supera
+E00988,2024,No,3,Cumple
+E00992,2024,No,3,Cumple
+E00995,2024,No,3,Cumple
+E00998,2024,Sí,4,Supera
+E01001,2024,No,3,Cumple
+E01003,2024,Sí,3,Cumple
+E01004,2024,No,1,No cumple
+E01005,2024,Sí,4,Supera
+E01006,2024,Sí,4,Supera
+E01008,2024,No,3,Cumple
+E01014,2024,Sí,4,Supera
+E01016,2024,Sí,3,Cumple
+E01017,2024,No,2,Cumple parcialmente
+E01018,2024,No,3,Cumple
+E01019,2024,Sí,3,Cumple
+E01023,2024,No,3,Cumple
+E01024,2024,No,4,Supera
+E01026,2024,No,3,Cumple
+E01027,2024,No,4,Supera
+E01029,2024,Sí,3,Cumple
+E01033,2024,No,3,Cumple
+E01034,2024,No,3,Cumple
+E01035,2024,Sí,3,Cumple
+E01037,2024,No,3,Cumple
+E01038,2024,Sí,3,Cumple
+E01039,2024,No,3,Cumple
+E01040,2024,Sí,1,No cumple
+E01041,2024,Sí,3,Cumple
+E01043,2024,No,4,Supera
+E01046,2024,Sí,5,Sobresaliente
+E01049,2024,Sí,3,Cumple
+E01051,2024,No,3,Cumple
+E01052,2024,No,3,Cumple
+E01053,2024,No,3,Cumple
+E01054,2024,No,3,Cumple
+E01057,2024,No,3,Cumple
+E01058,2024,Sí,3,Cumple
+E01059,2024,Sí,3,Cumple
+E01061,2024,No,3,Cumple
+E01062,2024,Sí,4,Supera
+E01064,2024,Sí,2,Cumple parcialmente
+E01065,2024,No,4,Supera
+E01066,2024,No,4,Supera
+E01067,2024,No,2,Cumple parcialmente
+E01070,2024,Sí,3,Cumple
+E01071,2024,No,3,Cumple
+E01073,2024,No,4,Supera
+E01075,2024,Sí,3,Cumple
+E01076,2024,Sí,5,Sobresaliente
+E01079,2024,Sí,5,Sobresaliente
+E01082,2024,No,5,Sobresaliente
+E01083,2024,Sí,3,Cumple
+E01084,2024,No,1,No cumple
+E01085,2024,No,5,Sobresaliente
+E01088,2024,No,4,Supera
+E01089,2024,No,2,Cumple parcialmente
+E01090,2024,No,3,Cumple
+E01091,2024,Sí,3,Cumple
+E01092,2024,Sí,3,Cumple
+E01093,2024,Sí,4,Supera
+E01095,2024,No,4,Supera
+E01096,2024,No,3,Cumple
+E01097,2024,No,2,Cumple parcialmente
+E01098,2024,No,4,Supera
+E01102,2024,No,5,Sobresaliente
+E01104,2024,Sí,4,Supera
+E01105,2024,No,4,Supera
+E01107,2024,Sí,4,Supera
+E01108,2024,Sí,5,Sobresaliente
+E01114,2024,No,3,Cumple
+E01117,2024,No,4,Supera
+E01118,2024,No,2,Cumple parcialmente
+E01119,2024,No,2,Cumple parcialmente
+E01121,2024,No,3,Cumple
+E01124,2024,No,5,Sobresaliente
+E01126,2024,No,4,Supera
+E01127,2024,No,3,Cumple
+E01131,2024,No,4,Supera
+E01132,2024,No,5,Sobresaliente
+E01133,2024,Sí,3,Cumple
+E01134,2024,No,3,Cumple
+E01135,2024,No,2,Cumple parcialmente
+E01136,2024,No,3,Cumple
+E01138,2024,Sí,4,Supera
+E01140,2024,No,4,Supera
+E01141,2024,Sí,3,Cumple
+E01143,2024,Sí,4,Supera
+E01145,2024,No,5,Sobresaliente
+E01146,2024,Sí,4,Supera
+E01148,2024,Sí,2,Cumple parcialmente
+E01149,2024,No,3,Cumple
+E01153,2024,No,3,Cumple
+E01154,2024,Sí,3,Cumple
+E01155,2024,No,2,Cumple parcialmente
+E01158,2024,No,3,Cumple
+E01159,2024,No,3,Cumple
+E01160,2024,Sí,2,Cumple parcialmente
+E01163,2024,Sí,3,Cumple
+E01164,2024,Sí,2,Cumple parcialmente
+E01165,2024,No,4,Supera
+E01166,2024,Sí,4,Supera
+E01168,2024,Sí,3,Cumple
+E01169,2024,No,2,Cumple parcialmente
+E01170,2024,Sí,4,Supera
+E01171,2024,Sí,3,Cumple
+E01172,2024,No,5,Sobresaliente
+E01175,2024,Sí,3,Cumple
+E01177,2024,No,3,Cumple
+E01178,2024,No,2,Cumple parcialmente
+E01181,2024,Sí,4,Supera
+E01183,2024,No,2,Cumple parcialmente
+E01184,2024,Sí,3,Cumple
+E01186,2024,Sí,4,Supera
+E01187,2024,Sí,4,Supera
+E01188,2024,Sí,3,Cumple
+E01190,2024,No,3,Cumple
+E01191,2024,Sí,3,Cumple
+E01192,2024,No,3,Cumple
+E01193,2024,Sí,5,Sobresaliente
+E01194,2024,Sí,4,Supera
+E01195,2024,No,4,Supera
+E01197,2024,No,1,No cumple
+E01198,2024,Sí,4,Supera
+E01199,2024,Sí,2,Cumple parcialmente
+E01200,2024,Sí,4,Supera
+E01203,2024,Sí,3,Cumple
+E01204,2024,Sí,5,Sobresaliente
+E01205,2024,Sí,4,Supera
+E01206,2024,No,4,Supera
+E01208,2024,Sí,3,Cumple
+E01209,2024,No,2,Cumple parcialmente
+E01211,2024,No,3,Cumple
+E01212,2024,No,1,No cumple
+E01215,2024,No,4,Supera
+E01217,2024,No,5,Sobresaliente
+E01219,2024,No,4,Supera
+E01220,2024,Sí,3,Cumple
+E01221,2024,No,5,Sobresaliente
+E01225,2024,Sí,4,Supera
+E01226,2024,No,2,Cumple parcialmente
+E01227,2024,No,5,Sobresaliente
+E01228,2024,No,3,Cumple
+E01229,2024,No,3,Cumple
+E01230,2024,No,5,Sobresaliente
+E01231,2024,No,4,Supera
+E01233,2024,Sí,2,Cumple parcialmente
+E01234,2024,Sí,2,Cumple parcialmente
+E01236,2024,No,3,Cumple
+E01237,2024,No,2,Cumple parcialmente
+E01238,2024,No,3,Cumple
+E01239,2024,No,3,Cumple
+E01241,2024,Sí,4,Supera
+E01242,2024,No,2,Cumple parcialmente
+E01243,2024,Sí,2,Cumple parcialmente
+E01245,2024,Sí,4,Supera
+E01246,2024,Sí,3,Cumple
+E01248,2024,Sí,2,Cumple parcialmente
+E01249,2024,Sí,3,Cumple
+E01250,2024,Sí,3,Cumple
+E01251,2024,Sí,2,Cumple parcialmente
+E01252,2024,No,3,Cumple
+E01253,2024,No,4,Supera
+E01254,2024,No,3,Cumple
+E01255,2024,No,4,Supera
+E01257,2024,Sí,3,Cumple
+E01258,2024,Sí,2,Cumple parcialmente
+E01259,2024,Sí,4,Supera
+E01260,2024,Sí,5,Sobresaliente
+E01261,2024,Sí,3,Cumple
+E01262,2024,No,4,Supera
+E01263,2024,No,4,Supera
+E01266,2024,No,2,Cumple parcialmente
+E01267,2024,Sí,1,No cumple
+E01268,2024,No,5,Sobresaliente
+E01269,2024,Sí,4,Supera
+E01270,2024,No,3,Cumple
+E01272,2024,No,5,Sobresaliente
+E01274,2024,No,3,Cumple
+E01275,2024,No,3,Cumple
+E01276,2024,No,4,Supera
+E01277,2024,No,3,Cumple
+E01278,2024,Sí,3,Cumple
+E01279,2024,Sí,3,Cumple
+E01282,2024,Sí,3,Cumple
+E01283,2024,No,3,Cumple
+E01284,2024,No,3,Cumple
+E01285,2024,Sí,2,Cumple parcialmente
+E01286,2024,No,4,Supera
+E01288,2024,Sí,3,Cumple
+E01289,2024,No,3,Cumple
+E01290,2024,Sí,4,Supera
+E01291,2024,No,4,Supera
+E01292,2024,No,5,Sobresaliente
+E01293,2024,No,2,Cumple parcialmente
+E01294,2024,No,2,Cumple parcialmente
+E01295,2024,No,3,Cumple
+E01296,2024,No,4,Supera
+E01297,2024,No,4,Supera
+E01298,2024,Sí,2,Cumple parcialmente
+E01299,2024,No,2,Cumple parcialmente
+E01300,2024,No,3,Cumple
+E01301,2024,No,3,Cumple
+E01302,2024,No,4,Supera
+E01305,2024,Sí,3,Cumple
+E01307,2024,Sí,5,Sobresaliente
+E01308,2024,Sí,4,Supera
+E01310,2024,No,3,Cumple
+E01311,2024,Sí,3,Cumple
+E01312,2024,Sí,1,No cumple
+E01313,2024,No,3,Cumple
+E01314,2024,Sí,4,Supera
+E01315,2024,Sí,2,Cumple parcialmente
+E01317,2024,No,3,Cumple
+E01324,2024,Sí,3,Cumple
+E01335,2024,No,3,Cumple
+E00001,2025,No,1,No cumple
+E00003,2025,Sí,2,Cumple parcialmente
+E00004,2025,No,3,Cumple
+E00005,2025,Sí,3,Cumple
+E00006,2025,Sí,3,Cumple
+E00008,2025,Sí,5,Sobresaliente
+E00009,2025,Sí,3,Cumple
+E00013,2025,No,3,Cumple
+E00014,2025,Sí,4,Supera
+E00015,2025,Sí,4,Supera
+E00016,2025,No,5,Sobresaliente
+E00017,2025,Sí,4,Supera
+E00019,2025,No,5,Sobresaliente
+E00020,2025,Sí,5,Sobresaliente
+E00023,2025,No,1,No cumple
+E00024,2025,Sí,4,Supera
+E00026,2025,Sí,2,Cumple parcialmente
+E00027,2025,Sí,3,Cumple
+E00028,2025,Sí,2,Cumple parcialmente
+E00029,2025,Sí,4,Supera
+E00030,2025,Sí,4,Supera
+E00031,2025,Sí,4,Supera
+E00033,2025,Sí,2,Cumple parcialmente
+E00034,2025,Sí,2,Cumple parcialmente
+E00035,2025,Sí,3,Cumple
+E00038,2025,Sí,2,Cumple parcialmente
+E00039,2025,Sí,2,Cumple parcialmente
+E00040,2025,Sí,3,Cumple
+E00041,2025,Sí,3,Cumple
+E00043,2025,Sí,4,Supera
+E00044,2025,No,3,Cumple
+E00046,2025,Sí,3,Cumple
+E00047,2025,Sí,3,Cumple
+E00048,2025,Sí,3,Cumple
+E00049,2025,Sí,4,Supera
+E00050,2025,Sí,5,Sobresaliente
+E00051,2025,Sí,3,Cumple
+E00052,2025,Sí,3,Cumple
+E00053,2025,Sí,1,No cumple
+E00054,2025,Sí,3,Cumple
+E00055,2025,Sí,4,Supera
+E00056,2025,Sí,3,Cumple
+E00057,2025,Sí,4,Supera
+E00058,2025,Sí,3,Cumple
+E00059,2025,Sí,4,Supera
+E00060,2025,Sí,3,Cumple
+E00061,2025,Sí,4,Supera
+E00062,2025,Sí,4,Supera
+E00063,2025,No,3,Cumple
+E00065,2025,Sí,4,Supera
+E00066,2025,Sí,5,Sobresaliente
+E00067,2025,Sí,3,Cumple
+E00070,2025,Sí,4,Supera
+E00072,2025,Sí,2,Cumple parcialmente
+E00073,2025,Sí,5,Sobresaliente
+E00074,2025,Sí,3,Cumple
+E00076,2025,No,2,Cumple parcialmente
+E00078,2025,Sí,5,Sobresaliente
+E00079,2025,Sí,4,Supera
+E00081,2025,Sí,5,Sobresaliente
+E00082,2025,No,2,Cumple parcialmente
+E00084,2025,Sí,4,Supera
+E00085,2025,Sí,3,Cumple
+E00088,2025,Sí,3,Cumple
+E00090,2025,Sí,4,Supera
+E00091,2025,Sí,4,Supera
+E00093,2025,Sí,3,Cumple
+E00094,2025,Sí,5,Sobresaliente
+E00096,2025,Sí,2,Cumple parcialmente
+E00097,2025,No,4,Supera
+E00099,2025,Sí,3,Cumple
+E00100,2025,Sí,3,Cumple
+E00101,2025,Sí,1,No cumple
+E00102,2025,Sí,3,Cumple
+E00103,2025,Sí,3,Cumple
+E00107,2025,Sí,3,Cumple
+E00111,2025,Sí,4,Supera
+E00115,2025,Sí,2,Cumple parcialmente
+E00119,2025,Sí,3,Cumple
+E00122,2025,Sí,2,Cumple parcialmente
+E00125,2025,Sí,2,Cumple parcialmente
+E00126,2025,Sí,3,Cumple
+E00130,2025,Sí,4,Supera
+E00132,2025,Sí,4,Supera
+E00135,2025,Sí,3,Cumple
+E00136,2025,Sí,4,Supera
+E00137,2025,Sí,5,Sobresaliente
+E00138,2025,Sí,3,Cumple
+E00139,2025,Sí,4,Supera
+E00140,2025,Sí,1,No cumple
+E00141,2025,Sí,5,Sobresaliente
+E00143,2025,Sí,5,Sobresaliente
+E00144,2025,Sí,3,Cumple
+E00148,2025,Sí,4,Supera
+E00149,2025,Sí,3,Cumple
+E00150,2025,Sí,3,Cumple
+E00151,2025,No,5,Sobresaliente
+E00152,2025,Sí,3,Cumple
+E00155,2025,Sí,4,Supera
+E00156,2025,Sí,3,Cumple
+E00158,2025,No,4,Supera
+E00159,2025,Sí,4,Supera
+E00160,2025,Sí,2,Cumple parcialmente
+E00162,2025,Sí,3,Cumple
+E00164,2025,Sí,3,Cumple
+E00166,2025,Sí,4,Supera
+E00167,2025,Sí,5,Sobresaliente
+E00168,2025,Sí,3,Cumple
+E00169,2025,Sí,4,Supera
+E00170,2025,No,4,Supera
+E00171,2025,Sí,3,Cumple
+E00173,2025,No,3,Cumple
+E00175,2025,Sí,4,Supera
+E00176,2025,Sí,3,Cumple
+E00179,2025,Sí,2,Cumple parcialmente
+E00180,2025,Sí,2,Cumple parcialmente
+E00183,2025,Sí,1,No cumple
+E00186,2025,Sí,5,Sobresaliente
+E00187,2025,Sí,5,Sobresaliente
+E00188,2025,Sí,2,Cumple parcialmente
+E00189,2025,Sí,4,Supera
+E00190,2025,Sí,4,Supera
+E00192,2025,Sí,1,No cumple
+E00193,2025,Sí,4,Supera
+E00194,2025,No,3,Cumple
+E00199,2025,Sí,5,Sobresaliente
+E00201,2025,No,4,Supera
+E00204,2025,Sí,3,Cumple
+E00205,2025,Sí,4,Supera
+E00207,2025,Sí,2,Cumple parcialmente
+E00209,2025,Sí,4,Supera
+E00210,2025,Sí,3,Cumple
+E00212,2025,No,4,Supera
+E00215,2025,Sí,3,Cumple
+E00217,2025,Sí,3,Cumple
+E00218,2025,Sí,3,Cumple
+E00220,2025,No,5,Sobresaliente
+E00223,2025,Sí,3,Cumple
+E00224,2025,Sí,2,Cumple parcialmente
+E00225,2025,Sí,3,Cumple
+E00226,2025,Sí,3,Cumple
+E00227,2025,Sí,5,Sobresaliente
+E00228,2025,Sí,3,Cumple
+E00231,2025,Sí,3,Cumple
+E00232,2025,Sí,3,Cumple
+E00234,2025,Sí,2,Cumple parcialmente
+E00235,2025,No,3,Cumple
+E00236,2025,Sí,3,Cumple
+E00239,2025,Sí,3,Cumple
+E00240,2025,Sí,1,No cumple
+E00241,2025,Sí,4,Supera
+E00242,2025,Sí,2,Cumple parcialmente
+E00243,2025,Sí,4,Supera
+E00245,2025,Sí,2,Cumple parcialmente
+E00247,2025,Sí,3,Cumple
+E00248,2025,Sí,3,Cumple
+E00250,2025,Sí,1,No cumple
+E00251,2025,Sí,2,Cumple parcialmente
+E00252,2025,Sí,3,Cumple
+E00253,2025,Sí,4,Supera
+E00254,2025,No,3,Cumple
+E00255,2025,Sí,2,Cumple parcialmente
+E00256,2025,Sí,3,Cumple
+E00257,2025,Sí,2,Cumple parcialmente
+E00258,2025,Sí,3,Cumple
+E00260,2025,Sí,3,Cumple
+E00261,2025,Sí,3,Cumple
+E00262,2025,Sí,5,Sobresaliente
+E00263,2025,Sí,2,Cumple parcialmente
+E00264,2025,No,4,Supera
+E00265,2025,Sí,5,Sobresaliente
+E00268,2025,Sí,3,Cumple
+E00269,2025,Sí,4,Supera
+E00270,2025,Sí,4,Supera
+E00271,2025,Sí,3,Cumple
+E00272,2025,Sí,2,Cumple parcialmente
+E00273,2025,Sí,4,Supera
+E00274,2025,No,3,Cumple
+E00275,2025,Sí,2,Cumple parcialmente
+E00277,2025,Sí,3,Cumple
+E00278,2025,Sí,3,Cumple
+E00279,2025,No,3,Cumple
+E00280,2025,No,3,Cumple
+E00283,2025,No,3,Cumple
+E00284,2025,Sí,5,Sobresaliente
+E00285,2025,Sí,5,Sobresaliente
+E00286,2025,Sí,2,Cumple parcialmente
+E00287,2025,Sí,4,Supera
+E00288,2025,Sí,4,Supera
+E00290,2025,Sí,3,Cumple
+E00292,2025,Sí,4,Supera
+E00293,2025,Sí,1,No cumple
+E00294,2025,Sí,3,Cumple
+E00295,2025,Sí,1,No cumple
+E00296,2025,No,4,Supera
+E00298,2025,Sí,5,Sobresaliente
+E00299,2025,Sí,4,Supera
+E00300,2025,Sí,3,Cumple
+E00301,2025,Sí,5,Sobresaliente
+E00304,2025,Sí,3,Cumple
+E00305,2025,Sí,4,Supera
+E00306,2025,Sí,3,Cumple
+E00309,2025,Sí,4,Supera
+E00310,2025,Sí,5,Sobresaliente
+E00311,2025,Sí,3,Cumple
+E00312,2025,Sí,5,Sobresaliente
+E00316,2025,No,3,Cumple
+E00317,2025,Sí,3,Cumple
+E00318,2025,Sí,3,Cumple
+E00319,2025,Sí,4,Supera
+E00320,2025,Sí,4,Supera
+E00322,2025,Sí,5,Sobresaliente
+E00323,2025,No,4,Supera
+E00324,2025,No,2,Cumple parcialmente
+E00325,2025,Sí,3,Cumple
+E00327,2025,Sí,4,Supera
+E00328,2025,Sí,3,Cumple
+E00330,2025,Sí,3,Cumple
+E00332,2025,Sí,2,Cumple parcialmente
+E00333,2025,Sí,3,Cumple
+E00334,2025,Sí,4,Supera
+E00335,2025,Sí,3,Cumple
+E00336,2025,Sí,3,Cumple
+E00337,2025,Sí,1,No cumple
+E00338,2025,Sí,4,Supera
+E00342,2025,Sí,3,Cumple
+E00344,2025,Sí,1,No cumple
+E00345,2025,Sí,4,Supera
+E00346,2025,Sí,3,Cumple
+E00347,2025,Sí,3,Cumple
+E00348,2025,Sí,2,Cumple parcialmente
+E00349,2025,Sí,3,Cumple
+E00351,2025,Sí,3,Cumple
+E00352,2025,Sí,4,Supera
+E00353,2025,Sí,4,Supera
+E00354,2025,Sí,3,Cumple
+E00355,2025,Sí,3,Cumple
+E00356,2025,Sí,4,Supera
+E00358,2025,No,4,Supera
+E00360,2025,Sí,4,Supera
+E00361,2025,Sí,4,Supera
+E00362,2025,Sí,4,Supera
+E00363,2025,Sí,4,Supera
+E00364,2025,Sí,3,Cumple
+E00365,2025,Sí,3,Cumple
+E00368,2025,Sí,3,Cumple
+E00369,2025,Sí,4,Supera
+E00370,2025,No,4,Supera
+E00371,2025,No,4,Supera
+E00372,2025,Sí,4,Supera
+E00374,2025,No,2,Cumple parcialmente
+E00375,2025,Sí,4,Supera
+E00376,2025,Sí,3,Cumple
+E00377,2025,Sí,5,Sobresaliente
+E00378,2025,No,3,Cumple
+E00384,2025,Sí,3,Cumple
+E00385,2025,Sí,3,Cumple
+E00387,2025,Sí,4,Supera
+E00388,2025,Sí,3,Cumple
+E00390,2025,No,3,Cumple
+E00391,2025,Sí,4,Supera
+E00392,2025,Sí,3,Cumple
+E00394,2025,Sí,4,Supera
+E00396,2025,Sí,3,Cumple
+E00397,2025,Sí,3,Cumple
+E00399,2025,Sí,2,Cumple parcialmente
+E00401,2025,Sí,3,Cumple
+E00403,2025,No,2,Cumple parcialmente
+E00404,2025,Sí,3,Cumple
+E00405,2025,Sí,2,Cumple parcialmente
+E00406,2025,No,5,Sobresaliente
+E00407,2025,No,5,Sobresaliente
+E00408,2025,Sí,3,Cumple
+E00411,2025,Sí,2,Cumple parcialmente
+E00413,2025,Sí,3,Cumple
+E00414,2025,Sí,3,Cumple
+E00415,2025,Sí,2,Cumple parcialmente
+E00417,2025,Sí,3,Cumple
+E00419,2025,Sí,2,Cumple parcialmente
+E00421,2025,Sí,3,Cumple
+E00425,2025,No,5,Sobresaliente
+E00426,2025,Sí,4,Supera
+E00428,2025,No,5,Sobresaliente
+E00429,2025,Sí,3,Cumple
+E00431,2025,Sí,3,Cumple
+E00434,2025,Sí,1,No cumple
+E00436,2025,No,2,Cumple parcialmente
+E00440,2025,Sí,4,Supera
+E00441,2025,No,3,Cumple
+E00442,2025,Sí,4,Supera
+E00447,2025,Sí,3,Cumple
+E00448,2025,Sí,4,Supera
+E00449,2025,Sí,4,Supera
+E00451,2025,Sí,2,Cumple parcialmente
+E00453,2025,Sí,2,Cumple parcialmente
+E00454,2025,Sí,4,Supera
+E00455,2025,Sí,3,Cumple
+E00457,2025,Sí,3,Cumple
+E00458,2025,Sí,4,Supera
+E00461,2025,Sí,2,Cumple parcialmente
+E00462,2025,No,3,Cumple
+E00467,2025,Sí,4,Supera
+E00470,2025,No,3,Cumple
+E00471,2025,Sí,3,Cumple
+E00472,2025,Sí,4,Supera
+E00473,2025,Sí,3,Cumple
+E00475,2025,Sí,2,Cumple parcialmente
+E00477,2025,Sí,4,Supera
+E00479,2025,Sí,1,No cumple
+E00480,2025,Sí,3,Cumple
+E00481,2025,Sí,4,Supera
+E00482,2025,Sí,3,Cumple
+E00483,2025,Sí,4,Supera
+E00486,2025,Sí,3,Cumple
+E00488,2025,Sí,2,Cumple parcialmente
+E00489,2025,Sí,4,Supera
+E00491,2025,Sí,3,Cumple
+E00496,2025,Sí,3,Cumple
+E00498,2025,Sí,3,Cumple
+E00499,2025,Sí,5,Sobresaliente
+E00501,2025,Sí,2,Cumple parcialmente
+E00504,2025,Sí,3,Cumple
+E00508,2025,Sí,3,Cumple
+E00510,2025,Sí,4,Supera
+E00512,2025,Sí,5,Sobresaliente
+E00514,2025,No,3,Cumple
+E00515,2025,Sí,5,Sobresaliente
+E00517,2025,Sí,3,Cumple
+E00518,2025,No,4,Supera
+E00521,2025,No,2,Cumple parcialmente
+E00524,2025,No,4,Supera
+E00525,2025,Sí,3,Cumple
+E00526,2025,No,3,Cumple
+E00527,2025,Sí,4,Supera
+E00530,2025,Sí,4,Supera
+E00532,2025,No,4,Supera
+E00534,2025,No,4,Supera
+E00536,2025,Sí,4,Supera
+E00537,2025,Sí,3,Cumple
+E00538,2025,Sí,3,Cumple
+E00539,2025,Sí,3,Cumple
+E00541,2025,Sí,3,Cumple
+E00542,2025,Sí,3,Cumple
+E00543,2025,Sí,1,No cumple
+E00544,2025,Sí,5,Sobresaliente
+E00546,2025,No,3,Cumple
+E00547,2025,Sí,3,Cumple
+E00548,2025,Sí,4,Supera
+E00549,2025,Sí,3,Cumple
+E00554,2025,Sí,4,Supera
+E00555,2025,Sí,3,Cumple
+E00556,2025,Sí,4,Supera
+E00557,2025,Sí,3,Cumple
+E00558,2025,Sí,2,Cumple parcialmente
+E00561,2025,No,5,Sobresaliente
+E00563,2025,Sí,3,Cumple
+E00564,2025,No,5,Sobresaliente
+E00568,2025,Sí,3,Cumple
+E00569,2025,Sí,2,Cumple parcialmente
+E00570,2025,Sí,3,Cumple
+E00571,2025,Sí,2,Cumple parcialmente
+E00574,2025,Sí,4,Supera
+E00575,2025,Sí,4,Supera
+E00578,2025,Sí,5,Sobresaliente
+E00579,2025,Sí,3,Cumple
+E00580,2025,Sí,3,Cumple
+E00581,2025,Sí,2,Cumple parcialmente
+E00582,2025,Sí,4,Supera
+E00583,2025,Sí,4,Supera
+E00584,2025,Sí,2,Cumple parcialmente
+E00586,2025,Sí,3,Cumple
+E00588,2025,Sí,4,Supera
+E00590,2025,Sí,3,Cumple
+E00592,2025,No,3,Cumple
+E00593,2025,Sí,2,Cumple parcialmente
+E00596,2025,Sí,4,Supera
+E00598,2025,No,5,Sobresaliente
+E00599,2025,Sí,4,Supera
+E00601,2025,Sí,4,Supera
+E00602,2025,Sí,4,Supera
+E00603,2025,Sí,2,Cumple parcialmente
+E00605,2025,No,3,Cumple
+E00607,2025,Sí,3,Cumple
+E00608,2025,Sí,4,Supera
+E00609,2025,No,4,Supera
+E00611,2025,Sí,4,Supera
+E00612,2025,Sí,4,Supera
+E00613,2025,Sí,5,Sobresaliente
+E00614,2025,Sí,3,Cumple
+E00615,2025,Sí,2,Cumple parcialmente
+E00618,2025,No,4,Supera
+E00619,2025,Sí,3,Cumple
+E00620,2025,Sí,3,Cumple
+E00621,2025,Sí,3,Cumple
+E00622,2025,Sí,3,Cumple
+E00623,2025,Sí,4,Supera
+E00625,2025,Sí,3,Cumple
+E00626,2025,No,3,Cumple
+E00627,2025,Sí,4,Supera
+E00628,2025,Sí,1,No cumple
+E00629,2025,Sí,4,Supera
+E00630,2025,Sí,3,Cumple
+E00631,2025,Sí,2,Cumple parcialmente
+E00633,2025,Sí,3,Cumple
+E00635,2025,Sí,3,Cumple
+E00636,2025,Sí,3,Cumple
+E00639,2025,Sí,3,Cumple
+E00642,2025,Sí,1,No cumple
+E00643,2025,Sí,3,Cumple
+E00644,2025,Sí,4,Supera
+E00645,2025,Sí,2,Cumple parcialmente
+E00647,2025,Sí,2,Cumple parcialmente
+E00648,2025,Sí,3,Cumple
+E00649,2025,Sí,4,Supera
+E00651,2025,Sí,3,Cumple
+E00652,2025,Sí,1,No cumple
+E00655,2025,Sí,4,Supera
+E00656,2025,Sí,2,Cumple parcialmente
+E00657,2025,No,4,Supera
+E00658,2025,Sí,4,Supera
+E00659,2025,Sí,5,Sobresaliente
+E00661,2025,Sí,3,Cumple
+E00662,2025,Sí,3,Cumple
+E00663,2025,Sí,4,Supera
+E00664,2025,No,3,Cumple
+E00667,2025,Sí,3,Cumple
+E00669,2025,Sí,3,Cumple
+E00670,2025,Sí,4,Supera
+E00671,2025,Sí,2,Cumple parcialmente
+E00672,2025,Sí,5,Sobresaliente
+E00673,2025,Sí,4,Supera
+E00674,2025,No,2,Cumple parcialmente
+E00676,2025,Sí,3,Cumple
+E00677,2025,No,3,Cumple
+E00679,2025,Sí,3,Cumple
+E00680,2025,Sí,3,Cumple
+E00681,2025,Sí,4,Supera
+E00682,2025,Sí,4,Supera
+E00684,2025,Sí,3,Cumple
+E00685,2025,Sí,3,Cumple
+E00686,2025,Sí,1,No cumple
+E00688,2025,Sí,3,Cumple
+E00689,2025,Sí,3,Cumple
+E00690,2025,Sí,3,Cumple
+E00694,2025,Sí,2,Cumple parcialmente
+E00695,2025,Sí,5,Sobresaliente
+E00696,2025,Sí,3,Cumple
+E00699,2025,Sí,3,Cumple
+E00700,2025,No,4,Supera
+E00701,2025,Sí,5,Sobresaliente
+E00702,2025,Sí,3,Cumple
+E00703,2025,Sí,4,Supera
+E00705,2025,Sí,3,Cumple
+E00706,2025,Sí,4,Supera
+E00707,2025,Sí,4,Supera
+E00708,2025,Sí,1,No cumple
+E00709,2025,No,5,Sobresaliente
+E00710,2025,Sí,4,Supera
+E00711,2025,Sí,5,Sobresaliente
+E00712,2025,Sí,3,Cumple
+E00713,2025,Sí,5,Sobresaliente
+E00714,2025,Sí,4,Supera
+E00715,2025,No,3,Cumple
+E00716,2025,Sí,4,Supera
+E00718,2025,Sí,2,Cumple parcialmente
+E00721,2025,No,4,Supera
+E00722,2025,Sí,3,Cumple
+E00723,2025,Sí,4,Supera
+E00724,2025,Sí,3,Cumple
+E00727,2025,No,3,Cumple
+E00731,2025,No,2,Cumple parcialmente
+E00732,2025,Sí,4,Supera
+E00733,2025,Sí,2,Cumple parcialmente
+E00735,2025,Sí,3,Cumple
+E00736,2025,Sí,2,Cumple parcialmente
+E00737,2025,Sí,3,Cumple
+E00739,2025,Sí,2,Cumple parcialmente
+E00740,2025,Sí,4,Supera
+E00742,2025,Sí,3,Cumple
+E00743,2025,Sí,3,Cumple
+E00744,2025,Sí,3,Cumple
+E00746,2025,Sí,4,Supera
+E00748,2025,Sí,2,Cumple parcialmente
+E00749,2025,Sí,4,Supera
+E00754,2025,Sí,3,Cumple
+E00755,2025,No,4,Supera
+E00757,2025,No,4,Supera
+E00758,2025,Sí,2,Cumple parcialmente
+E00759,2025,No,4,Supera
+E00760,2025,Sí,5,Sobresaliente
+E00761,2025,Sí,3,Cumple
+E00762,2025,Sí,3,Cumple
+E00763,2025,Sí,4,Supera
+E00765,2025,Sí,3,Cumple
+E00766,2025,Sí,3,Cumple
+E00767,2025,Sí,3,Cumple
+E00768,2025,No,3,Cumple
+E00769,2025,Sí,2,Cumple parcialmente
+E00770,2025,Sí,4,Supera
+E00773,2025,Sí,3,Cumple
+E00775,2025,No,4,Supera
+E00776,2025,Sí,4,Supera
+E00777,2025,Sí,4,Supera
+E00778,2025,Sí,5,Sobresaliente
+E00779,2025,Sí,4,Supera
+E00780,2025,Sí,3,Cumple
+E00781,2025,Sí,3,Cumple
+E00783,2025,Sí,3,Cumple
+E00785,2025,Sí,4,Supera
+E00787,2025,No,3,Cumple
+E00788,2025,Sí,3,Cumple
+E00789,2025,Sí,4,Supera
+E00790,2025,No,3,Cumple
+E00791,2025,No,2,Cumple parcialmente
+E00793,2025,Sí,3,Cumple
+E00795,2025,No,2,Cumple parcialmente
+E00796,2025,Sí,3,Cumple
+E00797,2025,Sí,5,Sobresaliente
+E00798,2025,No,3,Cumple
+E00799,2025,Sí,4,Supera
+E00800,2025,No,4,Supera
+E00804,2025,No,3,Cumple
+E00806,2025,Sí,3,Cumple
+E00807,2025,Sí,5,Sobresaliente
+E00810,2025,Sí,2,Cumple parcialmente
+E00811,2025,Sí,4,Supera
+E00812,2025,No,3,Cumple
+E00813,2025,Sí,4,Supera
+E00815,2025,Sí,3,Cumple
+E00816,2025,No,5,Sobresaliente
+E00819,2025,Sí,5,Sobresaliente
+E00820,2025,Sí,2,Cumple parcialmente
+E00822,2025,Sí,4,Supera
+E00823,2025,Sí,3,Cumple
+E00825,2025,No,4,Supera
+E00826,2025,Sí,3,Cumple
+E00827,2025,Sí,5,Sobresaliente
+E00828,2025,Sí,3,Cumple
+E00829,2025,Sí,4,Supera
+E00830,2025,Sí,3,Cumple
+E00831,2025,Sí,4,Supera
+E00834,2025,Sí,4,Supera
+E00835,2025,Sí,3,Cumple
+E00836,2025,Sí,2,Cumple parcialmente
+E00839,2025,Sí,3,Cumple
+E00841,2025,Sí,4,Supera
+E00842,2025,Sí,4,Supera
+E00845,2025,Sí,3,Cumple
+E00847,2025,Sí,4,Supera
+E00848,2025,No,2,Cumple parcialmente
+E00849,2025,Sí,5,Sobresaliente
+E00850,2025,Sí,4,Supera
+E00851,2025,Sí,4,Supera
+E00852,2025,Sí,4,Supera
+E00853,2025,Sí,3,Cumple
+E00855,2025,Sí,3,Cumple
+E00858,2025,Sí,2,Cumple parcialmente
+E00859,2025,Sí,4,Supera
+E00860,2025,Sí,4,Supera
+E00864,2025,Sí,3,Cumple
+E00865,2025,No,3,Cumple
+E00866,2025,No,2,Cumple parcialmente
+E00869,2025,Sí,3,Cumple
+E00870,2025,Sí,3,Cumple
+E00872,2025,Sí,3,Cumple
+E00873,2025,No,3,Cumple
+E00874,2025,Sí,3,Cumple
+E00875,2025,Sí,3,Cumple
+E00876,2025,Sí,4,Supera
+E00877,2025,Sí,5,Sobresaliente
+E00878,2025,Sí,3,Cumple
+E00880,2025,Sí,3,Cumple
+E00881,2025,Sí,3,Cumple
+E00882,2025,Sí,2,Cumple parcialmente
+E00883,2025,No,3,Cumple
+E00885,2025,Sí,3,Cumple
+E00886,2025,Sí,4,Supera
+E00887,2025,Sí,2,Cumple parcialmente
+E00889,2025,Sí,5,Sobresaliente
+E00892,2025,Sí,4,Supera
+E00893,2025,Sí,4,Supera
+E00895,2025,Sí,3,Cumple
+E00897,2025,Sí,2,Cumple parcialmente
+E00898,2025,Sí,4,Supera
+E00899,2025,Sí,2,Cumple parcialmente
+E00900,2025,Sí,5,Sobresaliente
+E00901,2025,Sí,1,No cumple
+E00902,2025,Sí,3,Cumple
+E00904,2025,Sí,3,Cumple
+E00905,2025,Sí,5,Sobresaliente
+E00906,2025,No,3,Cumple
+E00909,2025,Sí,4,Supera
+E00910,2025,No,4,Supera
+E00911,2025,Sí,5,Sobresaliente
+E00913,2025,Sí,3,Cumple
+E00914,2025,Sí,4,Supera
+E00916,2025,Sí,5,Sobresaliente
+E00918,2025,Sí,5,Sobresaliente
+E00919,2025,Sí,2,Cumple parcialmente
+E00921,2025,Sí,5,Sobresaliente
+E00922,2025,No,3,Cumple
+E00925,2025,Sí,4,Supera
+E00927,2025,Sí,3,Cumple
+E00929,2025,Sí,3,Cumple
+E00930,2025,Sí,2,Cumple parcialmente
+E00931,2025,Sí,3,Cumple
+E00932,2025,Sí,3,Cumple
+E00934,2025,Sí,3,Cumple
+E00936,2025,No,4,Supera
+E00938,2025,Sí,1,No cumple
+E00939,2025,Sí,4,Supera
+E00940,2025,Sí,3,Cumple
+E00941,2025,Sí,2,Cumple parcialmente
+E00942,2025,No,4,Supera
+E00945,2025,Sí,4,Supera
+E00946,2025,Sí,5,Sobresaliente
+E00947,2025,Sí,3,Cumple
+E00948,2025,Sí,3,Cumple
+E00950,2025,Sí,3,Cumple
+E00954,2025,Sí,3,Cumple
+E00957,2025,Sí,2,Cumple parcialmente
+E00958,2025,Sí,3,Cumple
+E00961,2025,Sí,3,Cumple
+E00962,2025,Sí,4,Supera
+E00963,2025,Sí,2,Cumple parcialmente
+E00966,2025,Sí,4,Supera
+E00967,2025,Sí,3,Cumple
+E00968,2025,Sí,5,Sobresaliente
+E00971,2025,No,1,No cumple
+E00972,2025,Sí,4,Supera
+E00977,2025,Sí,4,Supera
+E00979,2025,Sí,4,Supera
+E00980,2025,Sí,3,Cumple
+E00981,2025,Sí,3,Cumple
+E00984,2025,No,4,Supera
+E00985,2025,Sí,4,Supera
+E00986,2025,Sí,3,Cumple
+E00987,2025,Sí,4,Supera
+E00988,2025,Sí,2,Cumple parcialmente
+E00995,2025,Sí,3,Cumple
+E00998,2025,No,3,Cumple
+E01003,2025,Sí,3,Cumple
+E01004,2025,Sí,1,No cumple
+E01005,2025,Sí,4,Supera
+E01014,2025,Sí,3,Cumple
+E01016,2025,Sí,3,Cumple
+E01017,2025,Sí,2,Cumple parcialmente
+E01018,2025,Sí,3,Cumple
+E01019,2025,No,2,Cumple parcialmente
+E01023,2025,Sí,3,Cumple
+E01024,2025,Sí,3,Cumple
+E01026,2025,Sí,3,Cumple
+E01027,2025,Sí,5,Sobresaliente
+E01029,2025,Sí,4,Supera
+E01033,2025,Sí,3,Cumple
+E01034,2025,No,3,Cumple
+E01035,2025,Sí,3,Cumple
+E01037,2025,Sí,3,Cumple
+E01038,2025,Sí,3,Cumple
+E01039,2025,No,3,Cumple
+E01040,2025,Sí,2,Cumple parcialmente
+E01041,2025,Sí,3,Cumple
+E01043,2025,Sí,4,Supera
+E01046,2025,Sí,5,Sobresaliente
+E01049,2025,Sí,3,Cumple
+E01051,2025,Sí,3,Cumple
+E01052,2025,Sí,4,Supera
+E01053,2025,Sí,3,Cumple
+E01054,2025,Sí,3,Cumple
+E01057,2025,Sí,2,Cumple parcialmente
+E01058,2025,Sí,4,Supera
+E01059,2025,Sí,3,Cumple
+E01061,2025,Sí,3,Cumple
+E01064,2025,Sí,3,Cumple
+E01065,2025,Sí,4,Supera
+E01066,2025,Sí,5,Sobresaliente
+E01067,2025,Sí,1,No cumple
+E01070,2025,Sí,3,Cumple
+E01073,2025,Sí,5,Sobresaliente
+E01075,2025,Sí,3,Cumple
+E01079,2025,No,4,Supera
+E01082,2025,Sí,4,Supera
+E01083,2025,Sí,2,Cumple parcialmente
+E01084,2025,Sí,1,No cumple
+E01085,2025,Sí,5,Sobresaliente
+E01088,2025,Sí,5,Sobresaliente
+E01089,2025,Sí,2,Cumple parcialmente
+E01090,2025,Sí,3,Cumple
+E01091,2025,Sí,2,Cumple parcialmente
+E01092,2025,No,4,Supera
+E01093,2025,Sí,4,Supera
+E01095,2025,Sí,4,Supera
+E01096,2025,Sí,3,Cumple
+E01098,2025,Sí,4,Supera
+E01105,2025,Sí,5,Sobresaliente
+E01108,2025,No,5,Sobresaliente
+E01114,2025,Sí,4,Supera
+E01117,2025,No,4,Supera
+E01118,2025,Sí,2,Cumple parcialmente
+E01121,2025,Sí,3,Cumple
+E01124,2025,Sí,4,Supera
+E01127,2025,Sí,3,Cumple
+E01131,2025,No,3,Cumple
+E01132,2025,Sí,5,Sobresaliente
+E01133,2025,Sí,3,Cumple
+E01134,2025,Sí,3,Cumple
+E01135,2025,Sí,2,Cumple parcialmente
+E01136,2025,Sí,3,Cumple
+E01138,2025,Sí,4,Supera
+E01140,2025,Sí,4,Supera
+E01141,2025,Sí,3,Cumple
+E01143,2025,Sí,2,Cumple parcialmente
+E01145,2025,Sí,5,Sobresaliente
+E01146,2025,Sí,4,Supera
+E01149,2025,No,3,Cumple
+E01153,2025,Sí,4,Supera
+E01155,2025,Sí,3,Cumple
+E01158,2025,Sí,3,Cumple
+E01160,2025,Sí,3,Cumple
+E01165,2025,Sí,4,Supera
+E01166,2025,Sí,4,Supera
+E01168,2025,Sí,2,Cumple parcialmente
+E01171,2025,Sí,3,Cumple
+E01172,2025,Sí,5,Sobresaliente
+E01178,2025,Sí,2,Cumple parcialmente
+E01181,2025,Sí,5,Sobresaliente
+E01183,2025,Sí,3,Cumple
+E01184,2025,Sí,3,Cumple
+E01186,2025,Sí,4,Supera
+E01187,2025,Sí,3,Cumple
+E01188,2025,Sí,2,Cumple parcialmente
+E01190,2025,Sí,3,Cumple
+E01191,2025,Sí,4,Supera
+E01192,2025,Sí,4,Supera
+E01193,2025,Sí,5,Sobresaliente
+E01194,2025,Sí,4,Supera
+E01197,2025,Sí,2,Cumple parcialmente
+E01198,2025,Sí,4,Supera
+E01200,2025,Sí,3,Cumple
+E01204,2025,Sí,5,Sobresaliente
+E01205,2025,Sí,3,Cumple
+E01206,2025,Sí,5,Sobresaliente
+E01208,2025,Sí,3,Cumple
+E01209,2025,Sí,2,Cumple parcialmente
+E01211,2025,Sí,3,Cumple
+E01215,2025,Sí,4,Supera
+E01217,2025,Sí,5,Sobresaliente
+E01219,2025,Sí,3,Cumple
+E01220,2025,No,4,Supera
+E01221,2025,No,5,Sobresaliente
+E01225,2025,Sí,3,Cumple
+E01226,2025,Sí,2,Cumple parcialmente
+E01227,2025,Sí,5,Sobresaliente
+E01229,2025,No,4,Supera
+E01230,2025,Sí,5,Sobresaliente
+E01231,2025,Sí,4,Supera
+E01233,2025,Sí,1,No cumple
+E01234,2025,Sí,3,Cumple
+E01237,2025,Sí,1,No cumple
+E01238,2025,Sí,3,Cumple
+E01239,2025,Sí,3,Cumple
+E01241,2025,No,4,Supera
+E01242,2025,Sí,2,Cumple parcialmente
+E01243,2025,Sí,1,No cumple
+E01245,2025,Sí,3,Cumple
+E01248,2025,Sí,2,Cumple parcialmente
+E01250,2025,Sí,3,Cumple
+E01251,2025,Sí,2,Cumple parcialmente
+E01254,2025,No,4,Supera
+E01257,2025,Sí,3,Cumple
+E01258,2025,Sí,3,Cumple
+E01259,2025,No,4,Supera
+E01260,2025,Sí,5,Sobresaliente
+E01262,2025,Sí,3,Cumple
+E01263,2025,Sí,4,Supera
+E01267,2025,Sí,1,No cumple
+E01269,2025,Sí,3,Cumple
+E01270,2025,Sí,3,Cumple
+E01272,2025,Sí,3,Cumple
+E01274,2025,Sí,4,Supera
+E01276,2025,Sí,5,Sobresaliente
+E01277,2025,Sí,4,Supera
+E01278,2025,Sí,3,Cumple
+E01279,2025,Sí,3,Cumple
+E01282,2025,Sí,3,Cumple
+E01285,2025,Sí,3,Cumple
+E01290,2025,Sí,4,Supera
+E01291,2025,Sí,3,Cumple
+E01292,2025,Sí,5,Sobresaliente
+E01294,2025,Sí,2,Cumple parcialmente
+E01295,2025,Sí,3,Cumple
+E01296,2025,Sí,4,Supera
+E01297,2025,Sí,3,Cumple
+E01299,2025,Sí,3,Cumple
+E01300,2025,Sí,3,Cumple
+E01301,2025,No,3,Cumple
+E01302,2025,Sí,3,Cumple
+E01305,2025,Sí,3,Cumple
+E01307,2025,Sí,5,Sobresaliente
+E01310,2025,Sí,3,Cumple
+E01311,2025,Sí,3,Cumple
+E01312,2025,Sí,2,Cumple parcialmente
+E01313,2025,Sí,3,Cumple
+E01314,2025,Sí,4,Supera
+E01317,2025,No,3,Cumple
+E01321,2025,No,3,Cumple
+E01323,2025,Sí,5,Sobresaliente
+E01324,2025,Sí,3,Cumple
+E01329,2025,Sí,2,Cumple parcialmente
+E01333,2025,Sí,2,Cumple parcialmente
+E01334,2025,Sí,2,Cumple parcialmente
+E01335,2025,No,3,Cumple
+E01336,2025,No,4,Supera
+E01337,2025,Sí,4,Supera
+E01338,2025,Sí,3,Cumple
+E01339,2025,Sí,3,Cumple
+E01340,2025,Sí,2,Cumple parcialmente
+E01341,2025,Sí,5,Sobresaliente
+E01342,2025,Sí,3,Cumple
+E01344,2025,Sí,4,Supera
+E01345,2025,Sí,2,Cumple parcialmente
+E01347,2025,Sí,5,Sobresaliente
+E01349,2025,Sí,3,Cumple
+E01350,2025,Sí,3,Cumple
+E01351,2025,Sí,4,Supera
+E01352,2025,Sí,3,Cumple
+E01353,2025,Sí,1,No cumple
+E01356,2025,No,3,Cumple
+E01360,2025,No,3,Cumple
+E01361,2025,Sí,4,Supera
+E01362,2025,Sí,4,Supera
+E01363,2025,Sí,3,Cumple
+E01364,2025,No,4,Supera
+E01365,2025,Sí,3,Cumple
+E01366,2025,Sí,3,Cumple
+E01368,2025,Sí,1,No cumple
+E01369,2025,Sí,3,Cumple
+E01371,2025,Sí,2,Cumple parcialmente
+E01372,2025,Sí,4,Supera
+E01373,2025,Sí,4,Supera
+E01374,2025,Sí,4,Supera
+E01376,2025,Sí,4,Supera
+E01377,2025,Sí,3,Cumple
+E01380,2025,Sí,4,Supera
+E01385,2025,Sí,3,Cumple
+E01386,2025,Sí,4,Supera
+E01388,2025,Sí,4,Supera
+E01389,2025,Sí,2,Cumple parcialmente
+E01391,2025,Sí,2,Cumple parcialmente
+E01393,2025,Sí,5,Sobresaliente
+E01394,2025,Sí,4,Supera
+E01396,2025,Sí,5,Sobresaliente
+E01397,2025,Sí,3,Cumple
+E01399,2025,Sí,4,Supera
+E01401,2025,Sí,3,Cumple
+E01402,2025,Sí,2,Cumple parcialmente
+E01403,2025,Sí,5,Sobresaliente
+E01404,2025,Sí,5,Sobresaliente
+E01405,2025,Sí,3,Cumple
+E01406,2025,No,3,Cumple
+E01408,2025,Sí,3,Cumple
+E01410,2025,Sí,1,No cumple
+E01411,2025,Sí,5,Sobresaliente
+E01414,2025,No,3,Cumple
+E01415,2025,Sí,2,Cumple parcialmente
+E01416,2025,No,3,Cumple
+E01418,2025,Sí,4,Supera
+E01419,2025,Sí,4,Supera
+E01420,2025,Sí,4,Supera
+E01422,2025,Sí,5,Sobresaliente
+E01424,2025,Sí,3,Cumple
+E01426,2025,Sí,4,Supera
+E01427,2025,Sí,3,Cumple
+E01428,2025,Sí,4,Supera
+E01430,2025,Sí,1,No cumple
+E01431,2025,Sí,3,Cumple
+E01432,2025,Sí,5,Sobresaliente
+E01433,2025,Sí,1,No cumple
+E01434,2025,Sí,4,Supera
+E01435,2025,Sí,2,Cumple parcialmente
+E01436,2025,Sí,5,Sobresaliente
+E01437,2025,Sí,4,Supera
+E01441,2025,Sí,3,Cumple
+E01442,2025,Sí,3,Cumple
+E01443,2025,Sí,5,Sobresaliente
+E01444,2025,Sí,2,Cumple parcialmente
+E01447,2025,Sí,2,Cumple parcialmente
+E01448,2025,Sí,3,Cumple
+E01449,2025,Sí,4,Supera
+E01450,2025,No,5,Sobresaliente
+E01451,2025,Sí,4,Supera
+E01452,2025,No,4,Supera
+E01453,2025,Sí,4,Supera
+E01454,2025,Sí,3,Cumple
+E01455,2025,Sí,4,Supera
+E01456,2025,Sí,1,No cumple
+E01457,2025,Sí,4,Supera
+E01458,2025,Sí,3,Cumple
+E01459,2025,No,5,Sobresaliente
+E01460,2025,Sí,1,No cumple
+E01461,2025,Sí,3,Cumple
+E01463,2025,Sí,2,Cumple parcialmente
+E01465,2025,Sí,3,Cumple
+E01468,2025,No,4,Supera
+E01469,2025,Sí,3,Cumple
+E01470,2025,Sí,3,Cumple
+E01471,2025,Sí,2,Cumple parcialmente
+E01472,2025,Sí,2,Cumple parcialmente
+E01473,2025,Sí,2,Cumple parcialmente
+E01475,2025,Sí,3,Cumple
+E01476,2025,Sí,3,Cumple
+E01477,2025,Sí,2,Cumple parcialmente
+E01478,2025,Sí,3,Cumple
+E01481,2025,No,2,Cumple parcialmente
+E01482,2025,Sí,3,Cumple
+E01483,2025,Sí,3,Cumple
+E01484,2025,Sí,3,Cumple
+E01485,2025,No,4,Supera
+E01486,2025,Sí,4,Supera
+E01487,2025,Sí,3,Cumple
+E01488,2025,Sí,3,Cumple
+E01489,2025,Sí,4,Supera
+E01490,2025,Sí,3,Cumple
+E01492,2025,Sí,3,Cumple
+E01493,2025,Sí,3,Cumple
+E01494,2025,Sí,4,Supera
+E01495,2025,Sí,3,Cumple
+E01496,2025,Sí,2,Cumple parcialmente
+E01497,2025,Sí,4,Supera
+E01498,2025,Sí,3,Cumple
+E01499,2025,Sí,4,Supera
+E01501,2025,Sí,3,Cumple
+E01502,2025,Sí,2,Cumple parcialmente
+E01503,2025,Sí,3,Cumple
+E01504,2025,Sí,5,Sobresaliente
+E01507,2025,Sí,3,Cumple
+E01508,2025,Sí,3,Cumple
+E01510,2025,Sí,4,Supera
+E01513,2025,Sí,1,No cumple
+E01514,2025,Sí,4,Supera
+E01515,2025,Sí,2,Cumple parcialmente
+E01516,2025,Sí,4,Supera
+E01517,2025,Sí,4,Supera
+E01518,2025,No,3,Cumple
+E01520,2025,Sí,4,Supera
+E01521,2025,Sí,2,Cumple parcialmente
+E01522,2025,Sí,4,Supera
+E01523,2025,Sí,2,Cumple parcialmente
+E01524,2025,No,3,Cumple
+E01525,2025,Sí,5,Sobresaliente
+E01527,2025,Sí,2,Cumple parcialmente
+E01528,2025,Sí,3,Cumple
+E01529,2025,Sí,3,Cumple
+E01530,2025,Sí,4,Supera
+E01531,2025,Sí,3,Cumple
+E01532,2025,Sí,3,Cumple
+E01534,2025,Sí,1,No cumple
+E01535,2025,Sí,4,Supera
+E01536,2025,Sí,4,Supera
+E01537,2025,Sí,3,Cumple
+E01538,2025,Sí,3,Cumple
+E01539,2025,Sí,3,Cumple
+E01540,2025,Sí,3,Cumple
+E01542,2025,Sí,3,Cumple
+E01543,2025,Sí,4,Supera
+E01544,2025,Sí,4,Supera
+E01545,2025,Sí,2,Cumple parcialmente
+E01546,2025,Sí,4,Supera
+E01547,2025,No,2,Cumple parcialmente
+E01548,2025,Sí,3,Cumple
+E01549,2025,Sí,3,Cumple
+E01550,2025,Sí,3,Cumple
+E01551,2025,Sí,3,Cumple
+E01552,2025,Sí,4,Supera
+E01553,2025,Sí,5,Sobresaliente
+E01554,2025,Sí,2,Cumple parcialmente
+E01555,2025,Sí,3,Cumple
+E01556,2025,Sí,1,No cumple

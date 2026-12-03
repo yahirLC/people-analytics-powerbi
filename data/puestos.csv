@@ -1,0 +1,41 @@
+﻿id_puesto,puesto,area,nivel,salario_min,salario_max
+P01,Operador de producción,Operaciones,Operativo,9500,13500
+P02,Técnico de proceso,Operaciones,Técnico,13000,19000
+P03,Analista de producción,Operaciones,Analista,18000,28000
+P04,Supervisor de turno,Operaciones,Supervisor,26000,40000
+P05,Gerente de planta,Operaciones,Gerente,55000,90000
+P06,Ayudante de mantenimiento,Mantenimiento,Operativo,9500,13500
+P07,Técnico de mantenimiento,Mantenimiento,Técnico,13000,19000
+P08,Planeador de mantenimiento,Mantenimiento,Analista,18000,28000
+P09,Supervisor de mantenimiento,Mantenimiento,Supervisor,26000,40000
+P10,Gerente de mantenimiento,Mantenimiento,Gerente,55000,90000
+P11,Inspector de calidad,Calidad,Operativo,9500,13500
+P12,Técnico de laboratorio,Calidad,Técnico,13000,19000
+P13,Analista de calidad,Calidad,Analista,18000,28000
+P14,Supervisor de calidad,Calidad,Supervisor,26000,40000
+P15,Gerente de calidad,Calidad,Gerente,55000,90000
+P16,Almacenista,Logística,Operativo,9500,13500
+P17,Montacarguista,Logística,Técnico,13000,19000
+P18,Analista de inventarios,Logística,Analista,18000,28000
+P19,Supervisor de almacén,Logística,Supervisor,26000,40000
+P20,Gerente de logística,Logística,Gerente,55000,90000
+P21,Auxiliar de RH,Recursos Humanos,Operativo,9500,13500
+P22,Técnico de nómina,Recursos Humanos,Técnico,13000,19000
+P23,Analista de RH,Recursos Humanos,Analista,18000,28000
+P24,Coordinador de RH,Recursos Humanos,Supervisor,26000,40000
+P25,Gerente de RH,Recursos Humanos,Gerente,55000,90000
+P26,Auxiliar contable,Finanzas,Operativo,9500,13500
+P27,Técnico de cuentas por pagar,Finanzas,Técnico,13000,19000
+P28,Analista financiero,Finanzas,Analista,18000,28000
+P29,Coordinador de contabilidad,Finanzas,Supervisor,26000,40000
+P30,Gerente de finanzas,Finanzas,Gerente,55000,90000
+P31,Auxiliar de soporte,TI,Operativo,10500,14900
+P32,Técnico de soporte,TI,Técnico,14300,20900
+P33,Analista de sistemas,TI,Analista,19800,30800
+P34,Coordinador de TI,TI,Supervisor,28600,44000
+P35,Gerente de TI,TI,Gerente,60500,99000
+P36,Auxiliar comercial,Comercial,Operativo,9500,13500
+P37,Representante de ventas,Comercial,Técnico,13000,19000
+P38,Analista comercial,Comercial,Analista,18000,28000
+P39,Coordinador de ventas,Comercial,Supervisor,26000,40000
+P40,Gerente comercial,Comercial,Gerente,55000,90000

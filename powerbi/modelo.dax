@@ -1,0 +1,280 @@
+// =====================================================================
+//  People Analytics · Grupo Alimentos del Golfo (empresa ficticia)
+//  Tablas calculadas, columnas calculadas y medidas DAX del modelo.
+//  Copia cada bloque en Power BI Desktop como se indica en docs/GUIA_POWERBI.md
+// =====================================================================
+
+
+// ---------------------------------------------------------------------
+//  1. TABLA CALCULADA: Calendario
+//     Modelado > Nueva tabla
+// ---------------------------------------------------------------------
+Calendario =
+VAR FechaCorte = DATE ( 2026, 11, 30 )
+VAR Inicio = DATE ( YEAR ( MIN ( Empleados[fecha_ingreso] ) ), 1, 1 )
+VAR Fechas = SELECTCOLUMNS ( CALENDAR ( Inicio, FechaCorte ), "Fecha", [Date] )
+RETURN
+    ADDCOLUMNS (
+        Fechas,
+        "Año", YEAR ( [Fecha] ),
+        "Trimestre", "T" & QUARTER ( [Fecha] ),
+        "Mes", MONTH ( [Fecha] ),
+        "Nombre mes", FORMAT ( [Fecha], "mmm", "es-MX" ),
+        "Año-Mes", FORMAT ( [Fecha], "yyyy-mm" ),
+        "Inicio de mes", DATE ( YEAR ( [Fecha] ), MONTH ( [Fecha] ), 1 ),
+        "Fin de mes", MIN ( EOMONTH ( [Fecha], 0 ), FechaCorte )
+    )
+// Después: marca la tabla como "tabla de fechas" (columna Fecha)
+// y ordena [Nombre mes] por [Mes].
+
+
+// ---------------------------------------------------------------------
+//  2. COLUMNAS CALCULADAS en la tabla Empleados
+//     Selecciona la tabla Empleados > Nueva columna (una por bloque)
+// ---------------------------------------------------------------------
+Fecha referencia =
+// Fecha de baja si ya se fue; si sigue activo, la fecha de corte del dataset.
+COALESCE ( Empleados[fecha_baja], DATE ( 2026, 11, 30 ) )
+
+Edad =
+INT ( YEARFRAC ( Empleados[fecha_nacimiento], Empleados[Fecha referencia] ) )
+
+Rango de edad =
+SWITCH (
+    TRUE (),
+    Empleados[Edad] < 25, "18 a 24",
+    Empleados[Edad] < 35, "25 a 34",
+    Empleados[Edad] < 45, "35 a 44",
+    Empleados[Edad] < 55, "45 a 54",
+    "55 o más"
+)
+
+Antigüedad (años) =
+YEARFRAC ( Empleados[fecha_ingreso], Empleados[Fecha referencia] )
+
+Rango de antigüedad =
+SWITCH (
+    TRUE (),
+    Empleados[Antigüedad (años)] < 0.5, "1. Menos de 6 meses",
+    Empleados[Antigüedad (años)] < 1, "2. 6 a 12 meses",
+    Empleados[Antigüedad (años)] < 3, "3. 1 a 3 años",
+    Empleados[Antigüedad (años)] < 5, "4. 3 a 5 años",
+    "5. 5 años o más"
+)
+
+Días hasta la baja =
+IF (
+    NOT ISBLANK ( Empleados[fecha_baja] ),
+    DATEDIFF ( Empleados[fecha_ingreso], Empleados[fecha_baja], DAY )
+)
+
+Compa-ratio =
+// Salario contra el punto medio de la banda del puesto (1.00 = en el medio).
+DIVIDE (
+    Empleados[salario_mensual],
+    ( RELATED ( Puestos[salario_min] ) + RELATED ( Puestos[salario_max] ) ) / 2
+)
+
+Rango compa-ratio =
+SWITCH (
+    TRUE (),
+    Empleados[Compa-ratio] < 0.92, "1. Debajo de banda (< 0.92)",
+    Empleados[Compa-ratio] <= 1.08, "2. En banda (0.92 a 1.08)",
+    "3. Arriba de banda (> 1.08)"
+)
+
+Proceso de onboarding =
+SWITCH (
+    TRUE (),
+    Empleados[fecha_ingreso] < DATE ( 2023, 1, 1 ), "Sin registro (antes de 2023)",
+    Empleados[fecha_ingreso] < DATE ( 2025, 7, 1 ), "Anterior",
+    "Nuevo (desde jul-2025)"
+)
+
+
+// ---------------------------------------------------------------------
+//  3. MEDIDAS
+//     Crea una tabla vacía llamada "Medidas" (Inicio > Escribir datos > Cargar)
+//     y pon ahí todas las medidas, organizadas en carpetas de visualización.
+// ---------------------------------------------------------------------
+
+// ===== Carpeta: Plantilla =====
+
+Fecha de corte =
+DATE ( 2026, 11, 30 )
+
+Headcount =
+// Empleados activos al último día del periodo seleccionado.
+VAR FechaFin = MAX ( Calendario[Fecha] )
+RETURN
+    CALCULATE (
+        COUNTROWS ( Empleados ),
+        REMOVEFILTERS ( Calendario ),
+        Empleados[fecha_ingreso] <= FechaFin,
+        ISBLANK ( Empleados[fecha_baja] ) || Empleados[fecha_baja] > FechaFin
+    )
+
+Headcount promedio =
+// Promedio de los headcount de cierre de cada mes del periodo.
+AVERAGEX (
+    VALUES ( Calendario[Fin de mes] ),
+    CALCULATE ( [Headcount] )
+)
+
+Altas =
+// Usa la relación activa Calendario[Fecha] -> Empleados[fecha_ingreso].
+COUNTROWS ( Empleados ) + 0
+
+Bajas =
+CALCULATE (
+    COUNTROWS ( Empleados ),
+    USERELATIONSHIP ( Calendario[Fecha], Empleados[fecha_baja] )
+) + 0
+
+Bajas voluntarias =
+CALCULATE ( [Bajas], Empleados[tipo_baja] = "Voluntaria" ) + 0
+
+Bajas involuntarias =
+CALCULATE ( [Bajas], Empleados[tipo_baja] = "Involuntaria" ) + 0
+
+Variación neta =
+[Altas] - [Bajas]
+
+% Mujeres =
+DIVIDE (
+    CALCULATE ( [Headcount], Empleados[genero] = "Mujer" ),
+    [Headcount]
+)
+
+Antigüedad promedio (años) =
+VAR FechaFin = MAX ( Calendario[Fecha] )
+RETURN
+    CALCULATE (
+        AVERAGEX ( Empleados, YEARFRAC ( Empleados[fecha_ingreso], FechaFin ) ),
+        REMOVEFILTERS ( Calendario ),
+        Empleados[fecha_ingreso] <= FechaFin,
+        ISBLANK ( Empleados[fecha_baja] ) || Empleados[fecha_baja] > FechaFin
+    )
+
+Compa-ratio promedio =
+VAR FechaFin = MAX ( Calendario[Fecha] )
+RETURN
+    CALCULATE (
+        AVERAGE ( Empleados[Compa-ratio] ),
+        REMOVEFILTERS ( Calendario ),
+        Empleados[fecha_ingreso] <= FechaFin,
+        ISBLANK ( Empleados[fecha_baja] ) || Empleados[fecha_baja] > FechaFin
+    )
+
+
+// ===== Carpeta: Rotación =====
+
+Meses en el periodo =
+DISTINCTCOUNT ( Calendario[Fin de mes] )
+
+Rotación % =
+DIVIDE ( [Bajas], [Headcount promedio] )
+
+Rotación anualizada % =
+// Permite comparar periodos de distinta duración (por ejemplo, 2026 tiene 11 meses).
+DIVIDE ( [Bajas], [Headcount promedio] ) * DIVIDE ( 12, [Meses en el periodo] )
+
+Rotación voluntaria anualizada % =
+DIVIDE ( [Bajas voluntarias], [Headcount promedio] ) * DIVIDE ( 12, [Meses en el periodo] )
+
+Rotación involuntaria anualizada % =
+DIVIDE ( [Bajas involuntarias], [Headcount promedio] ) * DIVIDE ( 12, [Meses en el periodo] )
+
+% de bajas que son voluntarias =
+DIVIDE ( [Bajas voluntarias], [Bajas] )
+
+Ingresos con 6 meses observados =
+// Ingresos del periodo que ya cumplieron 6 meses a la fecha de corte.
+VAR Corte = [Fecha de corte]
+RETURN
+    COUNTROWS (
+        FILTER ( Empleados, EDATE ( Empleados[fecha_ingreso], 6 ) <= Corte )
+    )
+
+Renuncias en los primeros 6 meses =
+VAR Corte = [Fecha de corte]
+RETURN
+    COUNTROWS (
+        FILTER (
+            Empleados,
+            EDATE ( Empleados[fecha_ingreso], 6 ) <= Corte
+                && Empleados[tipo_baja] = "Voluntaria"
+                && Empleados[Días hasta la baja] <= 182
+        )
+    )
+
+% Renuncia temprana =
+// Se filtra por fecha de ingreso (relación activa), no por fecha de baja.
+DIVIDE ( [Renuncias en los primeros 6 meses], [Ingresos con 6 meses observados] )
+
+Rotación vs año anterior (pp) =
+VAR Actual = [Rotación anualizada %]
+VAR Anterior =
+    CALCULATE ( [Rotación anualizada %], DATEADD ( Calendario[Fecha], -1, YEAR ) )
+RETURN
+    IF ( NOT ISBLANK ( Anterior ), ( Actual - Anterior ) * 100 )
+
+Sede con mayor rotación =
+VAR Tabla =
+    ADDCOLUMNS ( VALUES ( Sedes[sede] ), "@rot", [Rotación anualizada %] )
+VAR Top1 = TOPN ( 1, Tabla, [@rot], DESC )
+RETURN
+    CONCATENATEX ( Top1, Sedes[sede] & " (" & FORMAT ( [@rot], "0.0%" ) & ")" )
+
+
+// ===== Carpeta: Onboarding =====
+
+Ingresos con onboarding =
+COUNTROWS ( Onboarding )
+
+Días promedio alta en sistemas =
+AVERAGE ( Onboarding[dias_alta_sistemas] )
+
+Días promedio de inducción =
+AVERAGE ( Onboarding[dias_induccion] )
+
+% Inducción completada en 30 días =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( Onboarding ), Onboarding[completado_en_30_dias] = "Sí" ),
+    CALCULATE ( COUNTROWS ( Onboarding ), Onboarding[estado] = "Completado" )
+)
+
+Encuesta de onboarding (1-5) =
+AVERAGE ( Onboarding[calificacion_encuesta] )
+
+
+// ===== Carpeta: Desempeño =====
+
+Evaluados =
+COUNTROWS ( Desempeno )
+
+% Objetivos capturados =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( Desempeno ), Desempeno[objetivos_capturados] = "Sí" ),
+    [Evaluados]
+)
+
+Calificación promedio =
+AVERAGE ( Desempeno[calificacion] )
+
+% Alto desempeño (4-5) =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( Desempeno ), Desempeno[calificacion] >= 4 ),
+    [Evaluados]
+)
+
+
+// ---------------------------------------------------------------------
+//  4. SEGURIDAD A NIVEL DE FILA (RLS dinámica)
+//     Modelado > Administrar roles > Nuevo rol "Por sede"
+//     Tabla: Sedes · Expresión DAX:
+// ---------------------------------------------------------------------
+VAR SedeUsuario =
+    LOOKUPVALUE ( Seguridad[sede], Seguridad[correo], USERPRINCIPALNAME () )
+RETURN
+    SedeUsuario = "Todas" || Sedes[sede] = SedeUsuario

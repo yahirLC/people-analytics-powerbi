@@ -1,0 +1,917 @@
+﻿id_empleado,proceso,dias_alta_sistemas,dias_induccion,estado,completado_en_30_dias,calificacion_encuesta
+E00951,Anterior,12,30,Completado,Sí,4
+E00952,Anterior,9,20,Completado,Sí,4
+E00953,Anterior,9,11,Completado,Sí,4
+E00954,Anterior,4,12,Completado,Sí,1
+E00955,Anterior,16,25,Completado,Sí,3
+E00956,Anterior,7,36,Completado,No,4
+E00957,Anterior,8,41,Completado,No,5
+E00958,Anterior,9,35,Completado,No,5
+E00959,Anterior,10,13,Completado,Sí,3
+E00960,Anterior,8,24,Completado,Sí,3
+E00961,Anterior,16,33,Completado,No,4
+E00962,Anterior,5,23,Completado,Sí,4
+E00963,Anterior,14,13,Completado,Sí,4
+E00964,Anterior,4,25,Completado,Sí,3
+E00965,Anterior,8,17,Completado,Sí,1
+E00966,Anterior,6,25,Completado,Sí,4
+E00967,Anterior,9,20,Completado,Sí,3
+E00968,Anterior,11,21,Completado,Sí,4
+E00969,Anterior,6,20,Completado,Sí,5
+E00970,Anterior,9,35,Completado,No,2
+E00971,Anterior,7,27,Completado,Sí,3
+E00972,Anterior,6,19,Completado,Sí,3
+E00973,Anterior,8,31,Completado,No,4
+E00974,Anterior,10,18,Completado,Sí,4
+E00975,Anterior,11,,Baja antes de terminar,No,
+E00976,Anterior,9,27,Completado,Sí,3
+E00977,Anterior,9,18,Completado,Sí,4
+E00978,Anterior,11,25,Completado,Sí,1
+E00979,Anterior,14,25,Completado,Sí,3
+E00980,Anterior,7,34,Completado,No,4
+E00981,Anterior,9,28,Completado,Sí,3
+E00982,Anterior,6,24,Completado,Sí,3
+E00983,Anterior,8,38,Completado,No,2
+E00984,Anterior,9,34,Completado,No,3
+E00985,Anterior,11,21,Completado,Sí,3
+E00986,Anterior,10,27,Completado,Sí,1
+E00987,Anterior,14,34,Completado,No,3
+E00988,Anterior,4,30,Completado,Sí,4
+E00989,Anterior,18,28,Completado,Sí,4
+E00990,Anterior,8,27,Completado,Sí,5
+E00991,Anterior,7,31,Completado,No,3
+E00992,Anterior,6,7,Completado,Sí,4
+E00993,Anterior,3,28,Completado,Sí,3
+E00994,Anterior,9,33,Completado,No,3
+E00995,Anterior,10,41,Completado,No,3
+E00996,Anterior,14,27,Completado,Sí,3
+E00997,Anterior,11,39,Completado,No,2
+E00998,Anterior,6,29,Completado,Sí,3
+E00999,Anterior,7,12,Completado,Sí,5
+E01000,Anterior,5,18,Completado,Sí,3
+E01001,Anterior,8,27,Completado,Sí,4
+E01002,Anterior,10,25,Completado,Sí,4
+E01003,Anterior,11,33,Completado,No,3
+E01004,Anterior,9,17,Completado,Sí,3
+E01005,Anterior,13,42,Completado,No,3
+E01006,Anterior,12,36,Completado,No,3
+E01007,Anterior,8,37,Completado,No,3
+E01008,Anterior,10,21,Completado,Sí,5
+E01009,Anterior,8,25,Completado,Sí,2
+E01010,Anterior,8,31,Completado,No,3
+E01011,Anterior,6,15,Completado,Sí,5
+E01012,Anterior,6,14,Completado,Sí,3
+E01013,Anterior,11,28,Completado,Sí,2
+E01014,Anterior,4,18,Completado,Sí,2
+E01015,Anterior,7,30,Completado,Sí,3
+E01016,Anterior,11,32,Completado,No,5
+E01017,Anterior,11,19,Completado,Sí,3
+E01018,Anterior,9,24,Completado,Sí,3
+E01019,Anterior,5,17,Completado,Sí,3
+E01020,Anterior,10,36,Completado,No,4
+E01021,Anterior,5,23,Completado,Sí,4
+E01022,Anterior,10,45,Completado,No,5
+E01023,Anterior,14,30,Completado,Sí,3
+E01024,Anterior,6,23,Completado,Sí,4
+E01025,Anterior,5,37,Completado,No,4
+E01026,Anterior,8,30,Completado,Sí,3
+E01027,Anterior,7,21,Completado,Sí,3
+E01028,Anterior,9,35,Completado,No,4
+E01029,Anterior,5,13,Completado,Sí,5
+E01030,Anterior,10,42,Completado,No,3
+E01031,Anterior,11,29,Completado,Sí,1
+E01032,Anterior,8,29,Completado,Sí,3
+E01033,Anterior,4,29,Completado,Sí,3
+E01034,Anterior,13,20,Completado,Sí,3
+E01035,Anterior,4,37,Completado,No,5
+E01036,Anterior,10,27,Completado,Sí,1
+E01037,Anterior,8,22,Completado,Sí,4
+E01038,Anterior,9,28,Completado,Sí,1
+E01039,Anterior,8,21,Completado,Sí,3
+E01040,Anterior,9,18,Completado,Sí,2
+E01041,Anterior,13,23,Completado,Sí,3
+E01042,Anterior,8,24,Completado,Sí,3
+E01043,Anterior,14,14,Completado,Sí,4
+E01044,Anterior,4,19,Completado,Sí,4
+E01045,Anterior,11,16,Completado,Sí,4
+E01046,Anterior,8,24,Completado,Sí,3
+E01047,Anterior,6,28,Completado,Sí,4
+E01048,Anterior,5,17,Completado,Sí,3
+E01049,Anterior,11,32,Completado,No,3
+E01050,Anterior,6,23,Completado,Sí,3
+E01051,Anterior,10,29,Completado,Sí,3
+E01052,Anterior,7,25,Completado,Sí,2
+E01053,Anterior,7,27,Completado,Sí,4
+E01054,Anterior,8,17,Completado,Sí,2
+E01055,Anterior,7,27,Completado,Sí,3
+E01056,Anterior,7,23,Completado,Sí,3
+E01057,Anterior,5,24,Completado,Sí,4
+E01058,Anterior,10,14,Completado,Sí,3
+E01059,Anterior,9,24,Completado,Sí,5
+E01060,Anterior,9,23,Completado,Sí,4
+E01061,Anterior,11,31,Completado,No,3
+E01062,Anterior,10,22,Completado,Sí,1
+E01063,Anterior,12,32,Completado,No,2
+E01064,Anterior,7,25,Completado,Sí,2
+E01065,Anterior,8,30,Completado,Sí,3
+E01066,Anterior,11,32,Completado,No,5
+E01067,Anterior,10,27,Completado,Sí,4
+E01068,Anterior,13,30,Completado,Sí,3
+E01069,Anterior,12,35,Completado,No,4
+E01070,Anterior,4,14,Completado,Sí,3
+E01071,Anterior,10,17,Completado,Sí,2
+E01072,Anterior,12,,Baja antes de terminar,No,
+E01073,Anterior,9,28,Completado,Sí,3
+E01074,Anterior,11,16,Completado,Sí,1
+E01075,Anterior,11,38,Completado,No,3
+E01076,Anterior,6,34,Completado,No,3
+E01077,Anterior,9,28,Completado,Sí,3
+E01078,Anterior,13,21,Completado,Sí,3
+E01079,Anterior,10,11,Completado,Sí,4
+E01080,Anterior,5,25,Completado,Sí,3
+E01081,Anterior,12,17,Completado,Sí,3
+E01082,Anterior,4,9,Completado,Sí,3
+E01083,Anterior,8,12,Completado,Sí,2
+E01084,Anterior,8,22,Completado,Sí,3
+E01085,Anterior,11,42,Completado,No,1
+E01086,Anterior,12,23,Completado,Sí,3
+E01087,Anterior,11,30,Completado,Sí,3
+E01088,Anterior,5,32,Completado,No,4
+E01089,Anterior,13,22,Completado,Sí,3
+E01090,Anterior,8,39,Completado,No,3
+E01091,Anterior,5,22,Completado,Sí,3
+E01092,Anterior,12,29,Completado,Sí,3
+E01093,Anterior,9,34,Completado,No,3
+E01094,Anterior,6,,Baja antes de terminar,No,
+E01095,Anterior,11,36,Completado,No,2
+E01096,Anterior,5,32,Completado,No,1
+E01097,Anterior,11,23,Completado,Sí,3
+E01098,Anterior,5,15,Completado,Sí,4
+E01099,Anterior,2,25,Completado,Sí,4
+E01100,Anterior,4,25,Completado,Sí,4
+E01101,Anterior,18,18,Completado,Sí,4
+E01102,Anterior,8,28,Completado,Sí,3
+E01103,Anterior,11,23,Completado,Sí,1
+E01104,Anterior,13,20,Completado,Sí,5
+E01105,Anterior,11,22,Completado,Sí,4
+E01106,Anterior,7,20,Completado,Sí,4
+E01107,Anterior,6,27,Completado,Sí,2
+E01108,Anterior,9,40,Completado,No,4
+E01109,Anterior,10,19,Completado,Sí,3
+E01110,Anterior,9,11,Completado,Sí,4
+E01111,Anterior,8,28,Completado,Sí,2
+E01112,Anterior,13,31,Completado,No,4
+E01113,Anterior,9,28,Completado,Sí,3
+E01114,Anterior,10,20,Completado,Sí,4
+E01115,Anterior,15,35,Completado,No,4
+E01116,Anterior,9,22,Completado,Sí,3
+E01117,Anterior,13,28,Completado,Sí,2
+E01118,Anterior,10,36,Completado,No,4
+E01119,Anterior,8,18,Completado,Sí,3
+E01120,Anterior,11,8,Completado,Sí,3
+E01121,Anterior,11,32,Completado,No,4
+E01122,Anterior,6,29,Completado,Sí,5
+E01123,Anterior,8,22,Completado,Sí,4
+E01124,Anterior,9,20,Completado,Sí,3
+E01125,Anterior,9,24,Completado,Sí,5
+E01126,Anterior,12,30,Completado,Sí,4
+E01127,Anterior,4,18,Completado,Sí,4
+E01128,Anterior,11,23,Completado,Sí,3
+E01129,Anterior,6,32,Completado,No,3
+E01130,Anterior,7,19,Completado,Sí,2
+E01131,Anterior,11,22,Completado,Sí,1
+E01132,Anterior,15,34,Completado,No,3
+E01133,Anterior,6,14,Completado,Sí,4
+E01134,Anterior,4,22,Completado,Sí,4
+E01135,Anterior,9,34,Completado,No,4
+E01136,Anterior,9,25,Completado,Sí,4
+E01137,Anterior,13,37,Completado,No,4
+E01138,Anterior,7,19,Completado,Sí,2
+E01139,Anterior,9,23,Completado,Sí,3
+E01140,Anterior,8,24,Completado,Sí,3
+E01141,Anterior,8,27,Completado,Sí,4
+E01142,Anterior,10,25,Completado,Sí,3
+E01143,Anterior,12,32,Completado,No,3
+E01144,Anterior,14,36,Completado,No,1
+E01145,Anterior,14,28,Completado,Sí,2
+E01146,Anterior,10,23,Completado,Sí,3
+E01147,Anterior,9,40,Completado,No,2
+E01148,Anterior,13,25,Completado,Sí,4
+E01149,Anterior,13,18,Completado,Sí,4
+E01150,Anterior,11,24,Completado,Sí,4
+E01151,Anterior,3,29,Completado,Sí,4
+E01152,Anterior,6,14,Completado,Sí,5
+E01153,Anterior,4,34,Completado,No,4
+E01154,Anterior,12,13,Completado,Sí,4
+E01155,Anterior,8,17,Completado,Sí,4
+E01156,Anterior,5,36,Completado,No,3
+E01157,Anterior,8,39,Completado,No,1
+E01158,Anterior,3,40,Completado,No,4
+E01159,Anterior,16,32,Completado,No,4
+E01160,Anterior,8,34,Completado,No,5
+E01161,Anterior,11,30,Completado,Sí,4
+E01162,Anterior,6,22,Completado,Sí,5
+E01163,Anterior,8,22,Completado,Sí,3
+E01164,Anterior,8,39,Completado,No,4
+E01165,Anterior,4,13,Completado,Sí,4
+E01166,Anterior,3,23,Completado,Sí,3
+E01167,Anterior,14,23,Completado,Sí,2
+E01168,Anterior,9,25,Completado,Sí,4
+E01169,Anterior,9,34,Completado,No,3
+E01170,Anterior,4,26,Completado,Sí,2
+E01171,Anterior,9,21,Completado,Sí,3
+E01172,Anterior,8,36,Completado,No,4
+E01173,Anterior,15,36,Completado,No,3
+E01174,Anterior,10,9,Completado,Sí,3
+E01175,Anterior,8,32,Completado,No,3
+E01176,Anterior,8,27,Completado,Sí,4
+E01177,Anterior,4,27,Completado,Sí,4
+E01178,Anterior,10,20,Completado,Sí,3
+E01179,Anterior,8,28,Completado,Sí,4
+E01180,Anterior,7,26,Completado,Sí,4
+E01181,Anterior,8,37,Completado,No,3
+E01182,Anterior,6,21,Completado,Sí,5
+E01183,Anterior,1,20,Completado,Sí,2
+E01184,Anterior,8,22,Completado,Sí,3
+E01185,Anterior,7,7,Completado,Sí,3
+E01186,Anterior,4,35,Completado,No,5
+E01187,Anterior,4,36,Completado,No,4
+E01188,Anterior,9,38,Completado,No,3
+E01189,Anterior,5,22,Completado,Sí,4
+E01190,Anterior,5,23,Completado,Sí,5
+E01191,Anterior,7,27,Completado,Sí,3
+E01192,Anterior,8,26,Completado,Sí,4
+E01193,Anterior,9,38,Completado,No,3
+E01194,Anterior,8,10,Completado,Sí,2
+E01195,Anterior,7,22,Completado,Sí,3
+E01196,Anterior,9,39,Completado,No,5
+E01197,Anterior,10,28,Completado,Sí,2
+E01198,Anterior,7,28,Completado,Sí,3
+E01199,Anterior,10,26,Completado,Sí,4
+E01200,Anterior,6,13,Completado,Sí,2
+E01201,Anterior,5,14,Completado,Sí,4
+E01202,Anterior,10,15,Completado,Sí,4
+E01203,Anterior,11,24,Completado,Sí,3
+E01204,Anterior,2,23,Completado,Sí,3
+E01205,Anterior,10,30,Completado,Sí,3
+E01206,Anterior,14,18,Completado,Sí,5
+E01207,Anterior,10,24,Completado,Sí,4
+E01208,Anterior,7,30,Completado,Sí,5
+E01209,Anterior,9,18,Completado,Sí,1
+E01210,Anterior,6,23,Completado,Sí,5
+E01211,Anterior,7,13,Completado,Sí,4
+E01212,Anterior,9,26,Completado,Sí,4
+E01213,Anterior,12,30,Completado,Sí,5
+E01214,Anterior,8,20,Completado,Sí,4
+E01215,Anterior,14,35,Completado,No,3
+E01216,Anterior,5,33,Completado,No,4
+E01217,Anterior,9,24,Completado,Sí,3
+E01218,Anterior,9,25,Completado,Sí,1
+E01219,Anterior,10,26,Completado,Sí,3
+E01220,Anterior,11,29,Completado,Sí,4
+E01221,Anterior,10,24,Completado,Sí,3
+E01222,Anterior,10,,Baja antes de terminar,No,
+E01223,Anterior,12,27,Completado,Sí,1
+E01224,Anterior,11,24,Completado,Sí,4
+E01225,Anterior,15,31,Completado,No,3
+E01226,Anterior,6,29,Completado,Sí,3
+E01227,Anterior,9,32,Completado,No,3
+E01228,Anterior,10,29,Completado,Sí,1
+E01229,Anterior,8,26,Completado,Sí,4
+E01230,Anterior,8,30,Completado,Sí,3
+E01231,Anterior,9,18,Completado,Sí,5
+E01232,Anterior,9,29,Completado,Sí,3
+E01233,Anterior,10,14,Completado,Sí,4
+E01234,Anterior,7,23,Completado,Sí,1
+E01235,Anterior,6,19,Completado,Sí,4
+E01236,Anterior,8,26,Completado,Sí,4
+E01237,Anterior,8,13,Completado,Sí,4
+E01238,Anterior,12,24,Completado,Sí,2
+E01239,Anterior,8,18,Completado,Sí,2
+E01240,Anterior,11,29,Completado,Sí,4
+E01241,Anterior,5,28,Completado,Sí,3
+E01242,Anterior,12,38,Completado,No,2
+E01243,Anterior,8,21,Completado,Sí,4
+E01244,Anterior,13,28,Completado,Sí,2
+E01245,Anterior,8,14,Completado,Sí,4
+E01246,Anterior,7,25,Completado,Sí,4
+E01247,Anterior,7,27,Completado,Sí,3
+E01248,Anterior,11,28,Completado,Sí,4
+E01249,Anterior,12,21,Completado,Sí,4
+E01250,Anterior,11,23,Completado,Sí,4
+E01251,Anterior,9,22,Completado,Sí,3
+E01252,Anterior,10,34,Completado,No,2
+E01253,Anterior,8,20,Completado,Sí,2
+E01254,Anterior,9,27,Completado,Sí,2
+E01255,Anterior,5,28,Completado,Sí,3
+E01256,Anterior,10,26,Completado,Sí,4
+E01257,Anterior,10,31,Completado,No,5
+E01258,Anterior,8,31,Completado,No,2
+E01259,Anterior,12,37,Completado,No,3
+E01260,Anterior,6,18,Completado,Sí,4
+E01261,Anterior,7,27,Completado,Sí,4
+E01262,Anterior,6,6,Completado,Sí,5
+E01263,Anterior,12,15,Completado,Sí,3
+E01264,Anterior,5,6,Completado,Sí,3
+E01265,Anterior,9,4,Completado,Sí,3
+E01266,Anterior,11,40,Completado,No,2
+E01267,Anterior,5,15,Completado,Sí,2
+E01268,Anterior,14,17,Completado,Sí,4
+E01269,Anterior,14,14,Completado,Sí,4
+E01270,Anterior,8,31,Completado,No,3
+E01271,Anterior,9,20,Completado,Sí,3
+E01272,Anterior,4,5,Completado,Sí,4
+E01273,Anterior,12,17,Completado,Sí,3
+E01274,Anterior,10,29,Completado,Sí,1
+E01275,Anterior,9,15,Completado,Sí,4
+E01276,Anterior,10,14,Completado,Sí,3
+E01277,Anterior,6,34,Completado,No,2
+E01278,Anterior,5,32,Completado,No,3
+E01279,Anterior,12,27,Completado,Sí,4
+E01280,Anterior,6,25,Completado,Sí,3
+E01281,Anterior,12,,Baja antes de terminar,No,
+E01282,Anterior,10,22,Completado,Sí,4
+E01283,Anterior,9,26,Completado,Sí,3
+E01284,Anterior,7,32,Completado,No,3
+E01285,Anterior,10,23,Completado,Sí,5
+E01286,Anterior,6,25,Completado,Sí,3
+E01287,Anterior,8,16,Completado,Sí,3
+E01288,Anterior,8,19,Completado,Sí,2
+E01289,Anterior,5,18,Completado,Sí,3
+E01290,Anterior,9,12,Completado,Sí,3
+E01291,Anterior,4,30,Completado,Sí,3
+E01292,Anterior,6,3,Completado,Sí,3
+E01293,Anterior,8,29,Completado,Sí,3
+E01294,Anterior,8,30,Completado,Sí,4
+E01295,Anterior,16,26,Completado,Sí,3
+E01296,Anterior,12,23,Completado,Sí,1
+E01297,Anterior,9,32,Completado,No,2
+E01298,Anterior,3,20,Completado,Sí,4
+E01299,Anterior,11,17,Completado,Sí,2
+E01300,Anterior,10,29,Completado,Sí,4
+E01301,Anterior,11,19,Completado,Sí,3
+E01302,Anterior,17,37,Completado,No,2
+E01303,Anterior,8,34,Completado,No,2
+E01304,Anterior,9,25,Completado,Sí,4
+E01305,Anterior,12,31,Completado,No,3
+E01306,Anterior,6,32,Completado,No,3
+E01307,Anterior,12,28,Completado,Sí,3
+E01308,Anterior,12,34,Completado,No,3
+E01309,Anterior,13,20,Completado,Sí,3
+E01310,Anterior,8,25,Completado,Sí,4
+E01311,Anterior,7,15,Completado,Sí,3
+E01312,Anterior,8,22,Completado,Sí,3
+E01313,Anterior,5,34,Completado,No,3
+E01314,Anterior,9,21,Completado,Sí,3
+E01315,Anterior,13,25,Completado,Sí,3
+E01316,Anterior,14,16,Completado,Sí,2
+E01317,Anterior,6,33,Completado,No,4
+E01318,Anterior,2,19,Completado,Sí,4
+E01319,Anterior,11,20,Completado,Sí,3
+E01320,Anterior,10,33,Completado,No,5
+E01321,Anterior,15,26,Completado,Sí,4
+E01322,Anterior,9,29,Completado,Sí,2
+E01323,Anterior,6,28,Completado,Sí,3
+E01324,Anterior,6,29,Completado,Sí,4
+E01325,Anterior,12,16,Completado,Sí,3
+E01326,Anterior,8,32,Completado,No,2
+E01327,Anterior,16,22,Completado,Sí,5
+E01328,Anterior,11,37,Completado,No,4
+E01329,Anterior,6,41,Completado,No,5
+E01330,Anterior,8,15,Completado,Sí,3
+E01331,Anterior,12,29,Completado,Sí,4
+E01332,Anterior,10,34,Completado,No,4
+E01333,Anterior,10,38,Completado,No,3
+E01334,Anterior,12,3,Completado,Sí,4
+E01335,Anterior,8,35,Completado,No,4
+E01336,Anterior,5,20,Completado,Sí,2
+E01337,Anterior,11,11,Completado,Sí,1
+E01338,Anterior,12,43,Completado,No,2
+E01339,Anterior,11,36,Completado,No,4
+E01340,Anterior,7,29,Completado,Sí,1
+E01341,Anterior,6,17,Completado,Sí,2
+E01342,Anterior,6,7,Completado,Sí,4
+E01343,Anterior,5,23,Completado,Sí,4
+E01344,Anterior,11,30,Completado,Sí,4
+E01345,Anterior,10,29,Completado,Sí,3
+E01346,Anterior,3,18,Completado,Sí,2
+E01347,Anterior,10,26,Completado,Sí,3
+E01348,Anterior,11,24,Completado,Sí,3
+E01349,Anterior,9,18,Completado,Sí,4
+E01350,Anterior,12,15,Completado,Sí,4
+E01351,Anterior,9,32,Completado,No,5
+E01352,Anterior,13,27,Completado,Sí,2
+E01353,Anterior,10,32,Completado,No,3
+E01354,Anterior,5,26,Completado,Sí,3
+E01355,Anterior,2,27,Completado,Sí,3
+E01356,Anterior,8,29,Completado,Sí,3
+E01357,Anterior,10,19,Completado,Sí,5
+E01358,Anterior,6,18,Completado,Sí,2
+E01359,Anterior,8,27,Completado,Sí,4
+E01360,Anterior,9,22,Completado,Sí,4
+E01361,Anterior,9,21,Completado,Sí,4
+E01362,Anterior,6,24,Completado,Sí,3
+E01363,Anterior,6,24,Completado,Sí,3
+E01364,Anterior,9,39,Completado,No,4
+E01365,Anterior,7,22,Completado,Sí,3
+E01366,Anterior,11,20,Completado,Sí,5
+E01367,Anterior,10,24,Completado,Sí,3
+E01368,Anterior,11,27,Completado,Sí,3
+E01369,Anterior,9,29,Completado,Sí,2
+E01370,Anterior,6,20,Completado,Sí,3
+E01371,Anterior,9,23,Completado,Sí,4
+E01372,Anterior,11,11,Completado,Sí,3
+E01373,Anterior,8,35,Completado,No,4
+E01374,Anterior,7,18,Completado,Sí,2
+E01375,Anterior,1,18,Completado,Sí,4
+E01376,Anterior,8,19,Completado,Sí,4
+E01377,Anterior,10,34,Completado,No,5
+E01378,Anterior,8,30,Completado,Sí,4
+E01379,Anterior,12,21,Completado,Sí,5
+E01380,Anterior,9,28,Completado,Sí,3
+E01381,Anterior,8,20,Completado,Sí,5
+E01382,Anterior,13,26,Completado,Sí,4
+E01383,Anterior,11,26,Completado,Sí,3
+E01384,Anterior,6,22,Completado,Sí,1
+E01385,Anterior,7,21,Completado,Sí,3
+E01386,Anterior,8,19,Completado,Sí,3
+E01387,Anterior,6,24,Completado,Sí,3
+E01388,Anterior,11,35,Completado,No,2
+E01389,Anterior,9,19,Completado,Sí,3
+E01390,Anterior,13,29,Completado,Sí,4
+E01391,Anterior,13,36,Completado,No,4
+E01392,Anterior,9,27,Completado,Sí,3
+E01393,Anterior,12,26,Completado,Sí,4
+E01394,Anterior,6,31,Completado,No,2
+E01395,Anterior,11,33,Completado,No,3
+E01396,Anterior,9,39,Completado,No,3
+E01397,Anterior,5,29,Completado,Sí,4
+E01398,Anterior,6,43,Completado,No,3
+E01399,Anterior,10,33,Completado,No,3
+E01400,Anterior,6,35,Completado,No,3
+E01401,Anterior,6,12,Completado,Sí,1
+E01402,Anterior,12,34,Completado,No,3
+E01403,Anterior,8,18,Completado,Sí,3
+E01404,Anterior,9,18,Completado,Sí,3
+E01405,Anterior,6,23,Completado,Sí,3
+E01406,Anterior,6,26,Completado,Sí,3
+E01407,Anterior,13,16,Completado,Sí,4
+E01408,Anterior,10,36,Completado,No,3
+E01409,Anterior,3,17,Completado,Sí,4
+E01410,Anterior,7,25,Completado,Sí,4
+E01411,Anterior,8,24,Completado,Sí,2
+E01412,Anterior,6,36,Completado,No,3
+E01413,Anterior,12,34,Completado,No,1
+E01414,Anterior,12,41,Completado,No,3
+E01415,Anterior,11,21,Completado,Sí,4
+E01416,Anterior,9,30,Completado,Sí,3
+E01417,Anterior,13,25,Completado,Sí,1
+E01418,Anterior,8,29,Completado,Sí,4
+E01419,Anterior,10,14,Completado,Sí,3
+E01420,Anterior,11,28,Completado,Sí,4
+E01421,Anterior,9,29,Completado,Sí,3
+E01422,Anterior,12,18,Completado,Sí,4
+E01423,Anterior,7,25,Completado,Sí,4
+E01424,Anterior,5,39,Completado,No,2
+E01425,Anterior,9,14,Completado,Sí,5
+E01426,Anterior,10,17,Completado,Sí,1
+E01427,Anterior,9,25,Completado,Sí,3
+E01428,Anterior,12,15,Completado,Sí,4
+E01429,Anterior,9,33,Completado,No,4
+E01430,Anterior,13,33,Completado,No,3
+E01431,Anterior,10,32,Completado,No,5
+E01432,Anterior,8,43,Completado,No,3
+E01433,Anterior,9,41,Completado,No,4
+E01434,Anterior,3,18,Completado,Sí,4
+E01435,Anterior,10,25,Completado,Sí,4
+E01436,Anterior,10,15,Completado,Sí,5
+E01437,Anterior,12,19,Completado,Sí,2
+E01438,Anterior,8,14,Completado,Sí,3
+E01439,Anterior,10,20,Completado,Sí,3
+E01440,Anterior,12,11,Completado,Sí,3
+E01441,Anterior,1,34,Completado,No,3
+E01442,Anterior,14,41,Completado,No,4
+E01443,Anterior,6,31,Completado,No,2
+E01444,Anterior,9,33,Completado,No,3
+E01445,Anterior,8,23,Completado,Sí,2
+E01446,Anterior,7,26,Completado,Sí,4
+E01447,Anterior,11,22,Completado,Sí,4
+E01448,Anterior,13,21,Completado,Sí,4
+E01449,Anterior,7,24,Completado,Sí,3
+E01450,Anterior,13,10,Completado,Sí,5
+E01451,Anterior,9,31,Completado,No,2
+E01452,Anterior,8,26,Completado,Sí,5
+E01453,Anterior,13,30,Completado,Sí,4
+E01454,Anterior,13,32,Completado,No,4
+E01455,Anterior,14,21,Completado,Sí,4
+E01456,Anterior,1,20,Completado,Sí,4
+E01457,Anterior,12,25,Completado,Sí,3
+E01458,Anterior,9,7,Completado,Sí,1
+E01459,Anterior,6,33,Completado,No,1
+E01460,Anterior,11,22,Completado,Sí,4
+E01461,Anterior,7,27,Completado,Sí,2
+E01462,Anterior,12,30,Completado,Sí,2
+E01463,Anterior,5,35,Completado,No,4
+E01464,Anterior,15,28,Completado,Sí,5
+E01465,Anterior,9,18,Completado,Sí,3
+E01466,Anterior,8,45,Completado,No,2
+E01467,Anterior,14,9,Completado,Sí,3
+E01468,Anterior,12,18,Completado,Sí,5
+E01469,Anterior,7,18,Completado,Sí,4
+E01470,Anterior,10,23,Completado,Sí,3
+E01471,Anterior,8,22,Completado,Sí,5
+E01472,Anterior,13,20,Completado,Sí,4
+E01473,Anterior,6,34,Completado,No,4
+E01474,Anterior,9,33,Completado,No,3
+E01475,Anterior,10,22,Completado,Sí,4
+E01476,Anterior,2,30,Completado,Sí,4
+E01477,Anterior,6,32,Completado,No,2
+E01478,Anterior,11,28,Completado,Sí,4
+E01479,Anterior,10,34,Completado,No,5
+E01480,Anterior,8,,Baja antes de terminar,No,
+E01481,Anterior,3,20,Completado,Sí,3
+E01482,Anterior,7,31,Completado,No,1
+E01483,Anterior,7,29,Completado,Sí,4
+E01484,Anterior,13,26,Completado,Sí,4
+E01485,Anterior,12,24,Completado,Sí,3
+E01486,Anterior,11,25,Completado,Sí,4
+E01487,Anterior,8,28,Completado,Sí,2
+E01488,Anterior,11,10,Completado,Sí,2
+E01489,Anterior,10,19,Completado,Sí,3
+E01490,Anterior,13,22,Completado,Sí,5
+E01491,Anterior,10,20,Completado,Sí,4
+E01492,Anterior,6,29,Completado,Sí,2
+E01493,Anterior,10,32,Completado,No,4
+E01494,Anterior,9,23,Completado,Sí,3
+E01495,Anterior,10,27,Completado,Sí,4
+E01496,Anterior,4,17,Completado,Sí,3
+E01497,Anterior,9,29,Completado,Sí,4
+E01498,Anterior,12,32,Completado,No,4
+E01499,Anterior,6,23,Completado,Sí,4
+E01500,Anterior,10,39,Completado,No,2
+E01501,Anterior,9,33,Completado,No,3
+E01502,Anterior,7,24,Completado,Sí,3
+E01503,Anterior,4,23,Completado,Sí,4
+E01504,Anterior,7,26,Completado,Sí,3
+E01505,Anterior,7,20,Completado,Sí,3
+E01506,Anterior,11,21,Completado,Sí,3
+E01507,Anterior,10,30,Completado,Sí,3
+E01508,Anterior,11,6,Completado,Sí,2
+E01509,Anterior,10,27,Completado,Sí,3
+E01510,Anterior,6,42,Completado,No,2
+E01511,Anterior,15,30,Completado,Sí,4
+E01512,Anterior,6,,Baja antes de terminar,No,
+E01513,Anterior,17,15,Completado,Sí,3
+E01514,Anterior,7,34,Completado,No,4
+E01515,Anterior,9,18,Completado,Sí,3
+E01516,Anterior,9,28,Completado,Sí,3
+E01517,Anterior,10,13,Completado,Sí,4
+E01518,Anterior,8,29,Completado,Sí,4
+E01519,Anterior,14,7,Completado,Sí,2
+E01520,Anterior,13,32,Completado,No,3
+E01521,Anterior,8,21,Completado,Sí,3
+E01522,Anterior,12,40,Completado,No,4
+E01523,Anterior,9,30,Completado,Sí,3
+E01524,Anterior,10,25,Completado,Sí,5
+E01525,Anterior,8,35,Completado,No,1
+E01526,Anterior,6,31,Completado,No,5
+E01527,Anterior,4,26,Completado,Sí,3
+E01528,Anterior,9,40,Completado,No,2
+E01529,Anterior,12,27,Completado,Sí,4
+E01530,Anterior,8,22,Completado,Sí,4
+E01531,Anterior,10,13,Completado,Sí,4
+E01532,Anterior,15,23,Completado,Sí,3
+E01533,Anterior,8,26,Completado,Sí,2
+E01534,Anterior,8,30,Completado,Sí,4
+E01535,Anterior,12,20,Completado,Sí,4
+E01536,Anterior,8,34,Completado,No,4
+E01537,Anterior,11,21,Completado,Sí,4
+E01538,Anterior,9,30,Completado,Sí,3
+E01539,Anterior,8,34,Completado,No,2
+E01540,Anterior,10,18,Completado,Sí,3
+E01541,Anterior,9,23,Completado,Sí,2
+E01542,Anterior,9,18,Completado,Sí,4
+E01543,Anterior,7,9,Completado,Sí,4
+E01544,Anterior,8,14,Completado,Sí,3
+E01545,Anterior,3,23,Completado,Sí,5
+E01546,Anterior,9,23,Completado,Sí,4
+E01547,Anterior,4,38,Completado,No,5
+E01548,Anterior,13,19,Completado,Sí,3
+E01549,Anterior,13,15,Completado,Sí,4
+E01550,Anterior,11,15,Completado,Sí,4
+E01551,Anterior,10,16,Completado,Sí,4
+E01552,Anterior,14,32,Completado,No,4
+E01553,Anterior,7,32,Completado,No,3
+E01554,Anterior,11,13,Completado,Sí,4
+E01555,Anterior,5,25,Completado,Sí,4
+E01556,Anterior,9,30,Completado,Sí,4
+E01557,Nuevo (desde jul-2025),2,19,Completado,Sí,5
+E01558,Nuevo (desde jul-2025),2,22,Completado,Sí,3
+E01559,Nuevo (desde jul-2025),4,17,Completado,Sí,3
+E01560,Nuevo (desde jul-2025),3,3,Completado,Sí,5
+E01561,Nuevo (desde jul-2025),4,4,Completado,Sí,3
+E01562,Nuevo (desde jul-2025),2,24,Completado,Sí,5
+E01563,Nuevo (desde jul-2025),2,7,Completado,Sí,4
+E01564,Nuevo (desde jul-2025),4,6,Completado,Sí,2
+E01565,Nuevo (desde jul-2025),4,15,Completado,Sí,3
+E01566,Nuevo (desde jul-2025),4,14,Completado,Sí,3
+E01567,Nuevo (desde jul-2025),1,13,Completado,Sí,4
+E01568,Nuevo (desde jul-2025),2,9,Completado,Sí,3
+E01569,Nuevo (desde jul-2025),3,17,Completado,Sí,5
+E01570,Nuevo (desde jul-2025),1,13,Completado,Sí,4
+E01571,Nuevo (desde jul-2025),3,11,Completado,Sí,2
+E01572,Nuevo (desde jul-2025),4,9,Completado,Sí,5
+E01573,Nuevo (desde jul-2025),2,25,Completado,Sí,4
+E01574,Nuevo (desde jul-2025),5,25,Completado,Sí,5
+E01575,Nuevo (desde jul-2025),3,15,Completado,Sí,3
+E01576,Nuevo (desde jul-2025),1,7,Completado,Sí,2
+E01577,Nuevo (desde jul-2025),3,15,Completado,Sí,4
+E01578,Nuevo (desde jul-2025),3,5,Completado,Sí,4
+E01579,Nuevo (desde jul-2025),2,13,Completado,Sí,4
+E01580,Nuevo (desde jul-2025),2,6,Completado,Sí,4
+E01581,Nuevo (desde jul-2025),5,22,Completado,Sí,3
+E01582,Nuevo (desde jul-2025),3,15,Completado,Sí,4
+E01583,Nuevo (desde jul-2025),3,13,Completado,Sí,4
+E01584,Nuevo (desde jul-2025),3,9,Completado,Sí,5
+E01585,Nuevo (desde jul-2025),2,11,Completado,Sí,4
+E01586,Nuevo (desde jul-2025),4,17,Completado,Sí,5
+E01587,Nuevo (desde jul-2025),2,,Baja antes de terminar,No,
+E01588,Nuevo (desde jul-2025),4,22,Completado,Sí,3
+E01589,Nuevo (desde jul-2025),2,20,Completado,Sí,5
+E01590,Nuevo (desde jul-2025),3,20,Completado,Sí,4
+E01591,Nuevo (desde jul-2025),4,19,Completado,Sí,5
+E01592,Nuevo (desde jul-2025),4,24,Completado,Sí,4
+E01593,Nuevo (desde jul-2025),4,20,Completado,Sí,4
+E01594,Nuevo (desde jul-2025),4,13,Completado,Sí,3
+E01595,Nuevo (desde jul-2025),2,12,Completado,Sí,5
+E01596,Nuevo (desde jul-2025),3,15,Completado,Sí,4
+E01597,Nuevo (desde jul-2025),5,14,Completado,Sí,5
+E01598,Nuevo (desde jul-2025),3,7,Completado,Sí,4
+E01599,Nuevo (desde jul-2025),2,18,Completado,Sí,4
+E01600,Nuevo (desde jul-2025),3,16,Completado,Sí,5
+E01601,Nuevo (desde jul-2025),2,3,Completado,Sí,4
+E01602,Nuevo (desde jul-2025),2,3,Completado,Sí,2
+E01603,Nuevo (desde jul-2025),4,4,Completado,Sí,5
+E01604,Nuevo (desde jul-2025),1,3,Completado,Sí,5
+E01605,Nuevo (desde jul-2025),2,17,Completado,Sí,5
+E01606,Nuevo (desde jul-2025),2,22,Completado,Sí,5
+E01607,Nuevo (desde jul-2025),5,15,Completado,Sí,2
+E01608,Nuevo (desde jul-2025),2,13,Completado,Sí,5
+E01609,Nuevo (desde jul-2025),2,18,Completado,Sí,4
+E01610,Nuevo (desde jul-2025),2,10,Completado,Sí,3
+E01611,Nuevo (desde jul-2025),4,14,Completado,Sí,4
+E01612,Nuevo (desde jul-2025),4,5,Completado,Sí,4
+E01613,Nuevo (desde jul-2025),6,8,Completado,Sí,3
+E01614,Nuevo (desde jul-2025),1,12,Completado,Sí,3
+E01615,Nuevo (desde jul-2025),4,3,Completado,Sí,4
+E01616,Nuevo (desde jul-2025),5,25,Completado,Sí,5
+E01617,Nuevo (desde jul-2025),2,3,Completado,Sí,3
+E01618,Nuevo (desde jul-2025),3,16,Completado,Sí,4
+E01619,Nuevo (desde jul-2025),4,19,Completado,Sí,4
+E01620,Nuevo (desde jul-2025),2,9,Completado,Sí,4
+E01621,Nuevo (desde jul-2025),3,6,Completado,Sí,4
+E01622,Nuevo (desde jul-2025),4,9,Completado,Sí,4
+E01623,Nuevo (desde jul-2025),4,11,Completado,Sí,4
+E01624,Nuevo (desde jul-2025),2,13,Completado,Sí,4
+E01625,Nuevo (desde jul-2025),5,10,Completado,Sí,5
+E01626,Nuevo (desde jul-2025),4,3,Completado,Sí,4
+E01627,Nuevo (desde jul-2025),2,10,Completado,Sí,5
+E01628,Nuevo (desde jul-2025),3,20,Completado,Sí,5
+E01629,Nuevo (desde jul-2025),2,10,Completado,Sí,4
+E01630,Nuevo (desde jul-2025),3,9,Completado,Sí,3
+E01631,Nuevo (desde jul-2025),1,9,Completado,Sí,4
+E01632,Nuevo (desde jul-2025),3,13,Completado,Sí,4
+E01633,Nuevo (desde jul-2025),2,17,Completado,Sí,5
+E01634,Nuevo (desde jul-2025),3,13,Completado,Sí,4
+E01635,Nuevo (desde jul-2025),1,11,Completado,Sí,4
+E01636,Nuevo (desde jul-2025),3,13,Completado,Sí,5
+E01637,Nuevo (desde jul-2025),3,13,Completado,Sí,5
+E01638,Nuevo (desde jul-2025),3,14,Completado,Sí,3
+E01639,Nuevo (desde jul-2025),3,10,Completado,Sí,4
+E01640,Nuevo (desde jul-2025),4,17,Completado,Sí,4
+E01641,Nuevo (desde jul-2025),2,8,Completado,Sí,3
+E01642,Nuevo (desde jul-2025),1,10,Completado,Sí,5
+E01643,Nuevo (desde jul-2025),3,20,Completado,Sí,2
+E01644,Nuevo (desde jul-2025),4,4,Completado,Sí,5
+E01645,Nuevo (desde jul-2025),4,18,Completado,Sí,4
+E01646,Nuevo (desde jul-2025),1,12,Completado,Sí,5
+E01647,Nuevo (desde jul-2025),3,11,Completado,Sí,5
+E01648,Nuevo (desde jul-2025),2,14,Completado,Sí,4
+E01649,Nuevo (desde jul-2025),5,16,Completado,Sí,5
+E01650,Nuevo (desde jul-2025),4,4,Completado,Sí,5
+E01651,Nuevo (desde jul-2025),4,7,Completado,Sí,3
+E01652,Nuevo (desde jul-2025),3,14,Completado,Sí,4
+E01653,Nuevo (desde jul-2025),4,4,Completado,Sí,5
+E01654,Nuevo (desde jul-2025),2,17,Completado,Sí,5
+E01655,Nuevo (desde jul-2025),3,18,Completado,Sí,4
+E01656,Nuevo (desde jul-2025),5,15,Completado,Sí,4
+E01657,Nuevo (desde jul-2025),2,3,Completado,Sí,5
+E01658,Nuevo (desde jul-2025),1,9,Completado,Sí,3
+E01659,Nuevo (desde jul-2025),2,24,Completado,Sí,4
+E01660,Nuevo (desde jul-2025),2,6,Completado,Sí,4
+E01661,Nuevo (desde jul-2025),3,24,Completado,Sí,5
+E01662,Nuevo (desde jul-2025),2,4,Completado,Sí,5
+E01663,Nuevo (desde jul-2025),3,25,Completado,Sí,4
+E01664,Nuevo (desde jul-2025),3,12,Completado,Sí,5
+E01665,Nuevo (desde jul-2025),3,20,Completado,Sí,4
+E01666,Nuevo (desde jul-2025),2,14,Completado,Sí,3
+E01667,Nuevo (desde jul-2025),3,5,Completado,Sí,4
+E01668,Nuevo (desde jul-2025),3,25,Completado,Sí,2
+E01669,Nuevo (desde jul-2025),3,10,Completado,Sí,4
+E01670,Nuevo (desde jul-2025),5,3,Completado,Sí,4
+E01671,Nuevo (desde jul-2025),5,17,Completado,Sí,4
+E01672,Nuevo (desde jul-2025),4,8,Completado,Sí,4
+E01673,Nuevo (desde jul-2025),4,13,Completado,Sí,4
+E01674,Nuevo (desde jul-2025),3,13,Completado,Sí,5
+E01675,Nuevo (desde jul-2025),3,6,Completado,Sí,5
+E01676,Nuevo (desde jul-2025),5,3,Completado,Sí,5
+E01677,Nuevo (desde jul-2025),4,9,Completado,Sí,4
+E01678,Nuevo (desde jul-2025),3,13,Completado,Sí,5
+E01679,Nuevo (desde jul-2025),3,20,Completado,Sí,4
+E01680,Nuevo (desde jul-2025),4,13,Completado,Sí,2
+E01681,Nuevo (desde jul-2025),6,18,Completado,Sí,4
+E01682,Nuevo (desde jul-2025),2,18,Completado,Sí,4
+E01683,Nuevo (desde jul-2025),3,7,Completado,Sí,5
+E01684,Nuevo (desde jul-2025),5,14,Completado,Sí,3
+E01685,Nuevo (desde jul-2025),3,16,Completado,Sí,4
+E01686,Nuevo (desde jul-2025),5,7,Completado,Sí,4
+E01687,Nuevo (desde jul-2025),3,12,Completado,Sí,5
+E01688,Nuevo (desde jul-2025),3,18,Completado,Sí,4
+E01689,Nuevo (desde jul-2025),2,14,Completado,Sí,5
+E01690,Nuevo (desde jul-2025),3,13,Completado,Sí,2
+E01691,Nuevo (desde jul-2025),2,16,Completado,Sí,5
+E01692,Nuevo (desde jul-2025),2,17,Completado,Sí,5
+E01693,Nuevo (desde jul-2025),5,7,Completado,Sí,5
+E01694,Nuevo (desde jul-2025),4,14,Completado,Sí,4
+E01695,Nuevo (desde jul-2025),3,12,Completado,Sí,4
+E01696,Nuevo (desde jul-2025),3,15,Completado,Sí,2
+E01697,Nuevo (desde jul-2025),3,17,Completado,Sí,5
+E01698,Nuevo (desde jul-2025),4,10,Completado,Sí,5
+E01699,Nuevo (desde jul-2025),3,3,Completado,Sí,4
+E01700,Nuevo (desde jul-2025),2,13,Completado,Sí,4
+E01701,Nuevo (desde jul-2025),3,10,Completado,Sí,4
+E01702,Nuevo (desde jul-2025),3,14,Completado,Sí,4
+E01703,Nuevo (desde jul-2025),5,16,Completado,Sí,4
+E01704,Nuevo (desde jul-2025),2,26,Completado,Sí,4
+E01705,Nuevo (desde jul-2025),2,12,Completado,Sí,3
+E01706,Nuevo (desde jul-2025),1,25,Completado,Sí,5
+E01707,Nuevo (desde jul-2025),4,9,Completado,Sí,5
+E01708,Nuevo (desde jul-2025),5,12,Completado,Sí,4
+E01709,Nuevo (desde jul-2025),3,18,Completado,Sí,4
+E01710,Nuevo (desde jul-2025),2,4,Completado,Sí,4
+E01711,Nuevo (desde jul-2025),4,3,Completado,Sí,5
+E01712,Nuevo (desde jul-2025),4,8,Completado,Sí,5
+E01713,Nuevo (desde jul-2025),2,16,Completado,Sí,5
+E01714,Nuevo (desde jul-2025),4,8,Completado,Sí,4
+E01715,Nuevo (desde jul-2025),2,15,Completado,Sí,4
+E01716,Nuevo (desde jul-2025),3,12,Completado,Sí,4
+E01717,Nuevo (desde jul-2025),3,9,Completado,Sí,4
+E01718,Nuevo (desde jul-2025),4,12,Completado,Sí,5
+E01719,Nuevo (desde jul-2025),2,9,Completado,Sí,5
+E01720,Nuevo (desde jul-2025),4,8,Completado,Sí,5
+E01721,Nuevo (desde jul-2025),3,13,Completado,Sí,4
+E01722,Nuevo (desde jul-2025),2,8,Completado,Sí,4
+E01723,Nuevo (desde jul-2025),3,12,Completado,Sí,2
+E01724,Nuevo (desde jul-2025),2,12,Completado,Sí,4
+E01725,Nuevo (desde jul-2025),6,24,Completado,Sí,5
+E01726,Nuevo (desde jul-2025),2,12,Completado,Sí,5
+E01727,Nuevo (desde jul-2025),1,7,Completado,Sí,4
+E01728,Nuevo (desde jul-2025),3,3,Completado,Sí,4
+E01729,Nuevo (desde jul-2025),3,14,Completado,Sí,5
+E01730,Nuevo (desde jul-2025),3,9,Completado,Sí,4
+E01731,Nuevo (desde jul-2025),4,11,Completado,Sí,4
+E01732,Nuevo (desde jul-2025),4,12,Completado,Sí,4
+E01733,Nuevo (desde jul-2025),3,18,Completado,Sí,4
+E01734,Nuevo (desde jul-2025),5,10,Completado,Sí,4
+E01735,Nuevo (desde jul-2025),2,16,Completado,Sí,5
+E01736,Nuevo (desde jul-2025),3,9,Completado,Sí,5
+E01737,Nuevo (desde jul-2025),3,11,Completado,Sí,4
+E01738,Nuevo (desde jul-2025),4,16,Completado,Sí,4
+E01739,Nuevo (desde jul-2025),5,3,Completado,Sí,4
+E01740,Nuevo (desde jul-2025),3,8,Completado,Sí,4
+E01741,Nuevo (desde jul-2025),1,3,Completado,Sí,3
+E01742,Nuevo (desde jul-2025),2,23,Completado,Sí,2
+E01743,Nuevo (desde jul-2025),3,22,Completado,Sí,4
+E01744,Nuevo (desde jul-2025),3,8,Completado,Sí,4
+E01745,Nuevo (desde jul-2025),4,18,Completado,Sí,4
+E01746,Nuevo (desde jul-2025),5,10,Completado,Sí,4
+E01747,Nuevo (desde jul-2025),4,12,Completado,Sí,4
+E01748,Nuevo (desde jul-2025),2,28,Completado,Sí,4
+E01749,Nuevo (desde jul-2025),3,16,Completado,Sí,4
+E01750,Nuevo (desde jul-2025),5,12,Completado,Sí,5
+E01751,Nuevo (desde jul-2025),1,16,Completado,Sí,5
+E01752,Nuevo (desde jul-2025),3,3,Completado,Sí,5
+E01753,Nuevo (desde jul-2025),1,5,Completado,Sí,4
+E01754,Nuevo (desde jul-2025),4,14,Completado,Sí,5
+E01755,Nuevo (desde jul-2025),3,19,Completado,Sí,4
+E01756,Nuevo (desde jul-2025),5,10,Completado,Sí,5
+E01757,Nuevo (desde jul-2025),2,14,Completado,Sí,5
+E01758,Nuevo (desde jul-2025),2,27,Completado,Sí,4
+E01759,Nuevo (desde jul-2025),1,9,Completado,Sí,5
+E01760,Nuevo (desde jul-2025),4,12,Completado,Sí,4
+E01761,Nuevo (desde jul-2025),4,16,Completado,Sí,4
+E01762,Nuevo (desde jul-2025),2,12,Completado,Sí,5
+E01763,Nuevo (desde jul-2025),3,15,Completado,Sí,4
+E01764,Nuevo (desde jul-2025),3,12,Completado,Sí,4
+E01765,Nuevo (desde jul-2025),1,9,Completado,Sí,5
+E01766,Nuevo (desde jul-2025),3,15,Completado,Sí,4
+E01767,Nuevo (desde jul-2025),4,16,Completado,Sí,4
+E01768,Nuevo (desde jul-2025),4,14,Completado,Sí,3
+E01769,Nuevo (desde jul-2025),4,4,Completado,Sí,4
+E01770,Nuevo (desde jul-2025),4,11,Completado,Sí,5
+E01771,Nuevo (desde jul-2025),5,9,Completado,Sí,3
+E01772,Nuevo (desde jul-2025),2,8,Completado,Sí,4
+E01773,Nuevo (desde jul-2025),2,16,Completado,Sí,5
+E01774,Nuevo (desde jul-2025),1,13,Completado,Sí,5
+E01775,Nuevo (desde jul-2025),4,10,Completado,Sí,5
+E01776,Nuevo (desde jul-2025),4,10,Completado,Sí,4
+E01777,Nuevo (desde jul-2025),3,8,Completado,Sí,4
+E01778,Nuevo (desde jul-2025),2,4,Completado,Sí,2
+E01779,Nuevo (desde jul-2025),2,5,Completado,Sí,2
+E01780,Nuevo (desde jul-2025),4,5,Completado,Sí,2
+E01781,Nuevo (desde jul-2025),1,14,Completado,Sí,5
+E01782,Nuevo (desde jul-2025),4,15,Completado,Sí,4
+E01783,Nuevo (desde jul-2025),4,9,Completado,Sí,4
+E01784,Nuevo (desde jul-2025),4,13,Completado,Sí,4
+E01785,Nuevo (desde jul-2025),4,14,Completado,Sí,5
+E01786,Nuevo (desde jul-2025),2,16,Completado,Sí,5
+E01787,Nuevo (desde jul-2025),3,6,Completado,Sí,5
+E01788,Nuevo (desde jul-2025),3,16,Completado,Sí,4
+E01789,Nuevo (desde jul-2025),2,9,Completado,Sí,3
+E01790,Nuevo (desde jul-2025),3,17,Completado,Sí,5
+E01791,Nuevo (desde jul-2025),4,14,Completado,Sí,5
+E01792,Nuevo (desde jul-2025),3,6,Completado,Sí,3
+E01793,Nuevo (desde jul-2025),4,5,Completado,Sí,3
+E01794,Nuevo (desde jul-2025),2,14,Completado,Sí,4
+E01795,Nuevo (desde jul-2025),5,9,Completado,Sí,3
+E01796,Nuevo (desde jul-2025),3,13,Completado,Sí,3
+E01797,Nuevo (desde jul-2025),3,19,Completado,Sí,4
+E01798,Nuevo (desde jul-2025),3,13,Completado,Sí,5
+E01799,Nuevo (desde jul-2025),3,12,Completado,Sí,3
+E01800,Nuevo (desde jul-2025),2,16,Completado,Sí,5
+E01801,Nuevo (desde jul-2025),3,14,Completado,Sí,3
+E01802,Nuevo (desde jul-2025),4,13,Completado,Sí,5
+E01803,Nuevo (desde jul-2025),2,25,Completado,Sí,4
+E01804,Nuevo (desde jul-2025),3,14,Completado,Sí,3
+E01805,Nuevo (desde jul-2025),5,8,Completado,Sí,5
+E01806,Nuevo (desde jul-2025),3,9,Completado,Sí,5
+E01807,Nuevo (desde jul-2025),2,6,Completado,Sí,5
+E01808,Nuevo (desde jul-2025),3,17,Completado,Sí,2
+E01809,Nuevo (desde jul-2025),3,15,Completado,Sí,4
+E01810,Nuevo (desde jul-2025),4,14,Completado,Sí,4
+E01811,Nuevo (desde jul-2025),4,4,Completado,Sí,5
+E01812,Nuevo (desde jul-2025),2,13,Completado,Sí,5
+E01813,Nuevo (desde jul-2025),3,17,Completado,Sí,3
+E01814,Nuevo (desde jul-2025),2,18,Completado,Sí,5
+E01815,Nuevo (desde jul-2025),4,11,Completado,Sí,4
+E01816,Nuevo (desde jul-2025),3,22,Completado,Sí,4
+E01817,Nuevo (desde jul-2025),3,11,Completado,Sí,4
+E01818,Nuevo (desde jul-2025),4,10,Completado,Sí,5
+E01819,Nuevo (desde jul-2025),1,12,Completado,Sí,4
+E01820,Nuevo (desde jul-2025),3,8,Completado,Sí,2
+E01821,Nuevo (desde jul-2025),1,9,Completado,Sí,3
+E01822,Nuevo (desde jul-2025),5,15,Completado,Sí,4
+E01823,Nuevo (desde jul-2025),1,6,Completado,Sí,4
+E01824,Nuevo (desde jul-2025),3,11,Completado,Sí,4
+E01825,Nuevo (desde jul-2025),2,12,Completado,Sí,4
+E01826,Nuevo (desde jul-2025),3,7,Completado,Sí,5
+E01827,Nuevo (desde jul-2025),2,7,Completado,Sí,4
+E01828,Nuevo (desde jul-2025),3,19,Completado,Sí,5
+E01829,Nuevo (desde jul-2025),4,10,Completado,Sí,5
+E01830,Nuevo (desde jul-2025),2,10,Completado,Sí,4
+E01831,Nuevo (desde jul-2025),2,9,Completado,Sí,5
+E01832,Nuevo (desde jul-2025),4,3,Completado,Sí,5
+E01833,Nuevo (desde jul-2025),3,7,Completado,Sí,5
+E01834,Nuevo (desde jul-2025),1,3,Completado,Sí,5
+E01835,Nuevo (desde jul-2025),3,18,Completado,Sí,5
+E01836,Nuevo (desde jul-2025),3,16,Completado,Sí,5
+E01837,Nuevo (desde jul-2025),4,4,Completado,Sí,4
+E01838,Nuevo (desde jul-2025),1,3,Completado,Sí,4
+E01839,Nuevo (desde jul-2025),3,19,Completado,Sí,4
+E01840,Nuevo (desde jul-2025),4,3,Completado,Sí,4
+E01841,Nuevo (desde jul-2025),1,14,Completado,Sí,5
+E01842,Nuevo (desde jul-2025),4,17,Completado,Sí,5
+E01843,Nuevo (desde jul-2025),3,7,Completado,Sí,3
+E01844,Nuevo (desde jul-2025),3,10,Completado,Sí,4
+E01845,Nuevo (desde jul-2025),3,21,Completado,Sí,4
+E01846,Nuevo (desde jul-2025),1,10,Completado,Sí,5
+E01847,Nuevo (desde jul-2025),3,13,Completado,Sí,5
+E01848,Nuevo (desde jul-2025),4,9,Completado,Sí,5
+E01849,Nuevo (desde jul-2025),4,6,Completado,Sí,3
+E01850,Nuevo (desde jul-2025),5,,En curso,No,
+E01851,Nuevo (desde jul-2025),1,12,Completado,Sí,3
+E01852,Nuevo (desde jul-2025),4,,En curso,No,
+E01853,Nuevo (desde jul-2025),2,,En curso,No,
+E01854,Nuevo (desde jul-2025),5,,En curso,No,
+E01855,Nuevo (desde jul-2025),4,8,Completado,Sí,4
+E01856,Nuevo (desde jul-2025),4,,En curso,No,
+E01857,Nuevo (desde jul-2025),2,16,Completado,Sí,5
+E01858,Nuevo (desde jul-2025),4,6,Completado,Sí,4
+E01859,Nuevo (desde jul-2025),4,8,Completado,Sí,4
+E01860,Nuevo (desde jul-2025),3,10,Completado,Sí,4
+E01861,Nuevo (desde jul-2025),4,,En curso,No,
+E01862,Nuevo (desde jul-2025),2,,En curso,No,
+E01863,Nuevo (desde jul-2025),2,8,Completado,Sí,3
+E01864,Nuevo (desde jul-2025),4,11,Completado,Sí,4
+E01865,Nuevo (desde jul-2025),1,16,Completado,Sí,4
+E01866,Nuevo (desde jul-2025),2,12,Completado,Sí,4
