@@ -229,10 +229,10 @@ for (const ruta of Object.values(visuales('desempeno'))) {
   v = leer(r['22d84b']);
   etiquetasDatos(v, { unidades: 1 }); // 1D = sin unidades: muestra 1,221 y no "1 mil"
   objeto(v, 'valueAxis', { labelDisplayUnits: num(1) });
-  posicion(v, 646, 188, 614, 228);
+  posicion(v, 646, 188, 614, 208);
   guardar(r['22d84b'], v);
   v = leer(r.b904a7);
-  posicion(v, 20, 188, 612, 228);
+  posicion(v, 20, 188, 612, 208);
   guardar(r.b904a7, v);
 
   v = leer(r['19d3ce']);
@@ -241,13 +241,13 @@ for (const ruta of Object.values(visuales('desempeno'))) {
   renombrar(v, 'area', 'Área');
   renombrar(v, '% Objetivos capturados', '% Objetivos capturados');
   degradado(v, '% Objetivos capturados');
-  posicion(v, 20, 428, 612, 276);
+  posicion(v, 20, 406, 612, 298);
   guardar(r['19d3ce'], v);
   void q;
 
   v = leer(r.a094a2);
   etiquetasDatos(v);
-  posicion(v, 646, 428, 614, 276);
+  posicion(v, 646, 406, 614, 298);
   guardar(r.a094a2, v);
 }
 console.log('Reporte ajustado.');

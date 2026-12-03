@@ -8,12 +8,15 @@ Dashboard de Recursos Humanos para una empresa manufacturera con 4 sedes en Méx
 
 > **Datos ficticios.** "Grupo Alimentos del Golfo" no existe. Los datos los genera [`scripts/generar_datos.mjs`](scripts/generar_datos.mjs) con una simulación mensual de altas y bajas. Se usaron datos simulados porque los datasets públicos de RH (como el de IBM) son una foto de un solo día y no permiten medir la plantilla ni la rotación a lo largo del tiempo.
 
-<!-- Capturas: cuando estén listas en docs/img/, quita este comentario.
-![Resumen](docs/img/01-resumen.png)
-![Rotación](docs/img/02-rotacion.png)
-![Onboarding](docs/img/03-onboarding.png)
-![Desempeño](docs/img/04-desempeno.png)
--->
+## Vista del reporte de Power BI
+
+![Resumen](docs/img/01-resumen.jpg)
+
+![Rotación](docs/img/02-rotacion.jpg)
+
+![Onboarding](docs/img/03-onboarding.jpg)
+
+![Desempeño](docs/img/04-desempeno.jpg)
 
 ## Preguntas de negocio que responde
 
