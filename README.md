@@ -2,6 +2,8 @@
 
 Dashboard de Recursos Humanos para una empresa manufacturera con 4 sedes en México: plantilla, rotación, onboarding y gestión del desempeño de 2023 a noviembre de 2026. Incluye modelo dimensional, medidas DAX, seguridad a nivel de fila (RLS) y validación de las cifras en SQL.
 
+**[▶ Ver el dashboard interactivo en el navegador](https://yahirlc.github.io/people-analytics-powerbi/)**: es la versión web del reporte, con los mismos datos y las mismas medidas. Se puede filtrar por periodo, sede y área, y no hay que instalar nada.
+
 > **Datos ficticios.** "Grupo Alimentos del Golfo" no existe. Los datos los genera [`scripts/generar_datos.mjs`](scripts/generar_datos.mjs) con una simulación mensual de altas y bajas. Se usaron datos simulados porque los datasets públicos de RH (como el de IBM) son una foto de un solo día y no permiten medir la plantilla ni la rotación a lo largo del tiempo.
 
 <!-- Capturas: cuando estén listas en docs/img/, quita este comentario.
@@ -67,6 +69,7 @@ erDiagram
 - **Columnas calculadas:** edad, antigüedad, rangos, compa-ratio con `RELATED`.
 - **RLS dinámica:** con `USERPRINCIPALNAME()` y una tabla de seguridad; cada responsable de RH ve solo su sede y la dirección ve todas.
 - **SQL:** [`sql/analisis.sql`](sql/analisis.sql) usa CTE recursiva para generar los cierres de mes, funciones de ventana y análisis de cohortes. Se ejecuta en SQLite y sirve para validar las cifras del dashboard.
+- **Versión web** ([`index.html`](index.html), [`web/`](web/)): JavaScript sin librerías y gráficas SVG hechas a mano. Calcula en el navegador las mismas medidas del modelo DAX (headcount a una fecha, rotación anualizada, cohortes) y da las mismas cifras que el SQL.
 - **Tema** corporativo propio: [`powerbi/tema.json`](powerbi/tema.json).
 - **Paso a paso** para armar el reporte: [`docs/GUIA_POWERBI.md`](docs/GUIA_POWERBI.md).
 
@@ -85,6 +88,8 @@ Después abre `powerbi/people-analytics.pbix` en Power BI Desktop o ármalo desd
 
 ```
 data/       CSV del modelo
+index.html  versión web del dashboard (GitHub Pages)
+web/        código de la versión web
 scripts/    generador de datos y ejecutor de SQL
 sql/        consultas de análisis y validación
 powerbi/    DAX del modelo, tema y archivo .pbix

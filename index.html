@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>People Analytics · Dashboard de RH</title>
+  <meta name="description" content="Dashboard de People Analytics: plantilla, rotación, onboarding y desempeño. Versión web del reporte de Power BI, con datos ficticios.">
+  <link rel="stylesheet" href="web/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div>
+      <h1>People Analytics · Grupo Alimentos del Golfo</h1>
+      <p class="subtitulo-pagina">Plantilla, rotación, onboarding y desempeño · 4 sedes · ene-2023 a nov-2026 · <strong>empresa y datos ficticios</strong></p>
+    </div>
+    <nav class="enlaces">
+      <a href="https://github.com/yahirLC/people-analytics-powerbi">Código y modelo en GitHub</a>
+      <a href="https://www.linkedin.com/in/yahir-lagunes-ceballos/">Yahir Lagunes Ceballos</a>
+    </nav>
+  </header>
+
+  <div class="barra-filtros" role="group" aria-label="Filtros">
+    <label>Periodo <select id="anio"></select></label>
+    <label>Sede <select id="sede"></select></label>
+    <label>Área <select id="area"></select></label>
+    <button type="button" id="limpiar" class="boton-secundario">Quitar filtros</button>
+  </div>
+
+  <div class="pestanas" role="tablist" aria-label="Páginas del reporte">
+    <button role="tab" data-pagina="resumen" aria-selected="true">Resumen</button>
+    <button role="tab" data-pagina="rotacion" aria-selected="false">Rotación</button>
+    <button role="tab" data-pagina="onboarding" aria-selected="false">Onboarding</button>
+    <button role="tab" data-pagina="desempeno" aria-selected="false">Desempeño</button>
+  </div>
+
+  <main id="contenido" aria-live="polite">
+    <p id="cargando" class="vacio">Cargando datos…</p>
+  </main>
+
+  <footer class="pie">
+    Versión web del dashboard de Power BI del mismo repositorio: los mismos CSV y las mismas medidas que el modelo DAX, calculadas en el navegador.
+    La empresa y los datos son simulados con fines de portafolio.
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="status" hidden></div>
+  <script type="module" src="web/app.js"></script>
+</body>
+</html>
